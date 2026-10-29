@@ -117,7 +117,7 @@
           <div>
             <div style="display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-2);">
               <a href="shop.html?category=${encodeURIComponent(product.category)}" class="badge badge-sage">${Seedistry.escapeHtml(product.category)}</a>
-              <span class="badge badge-draft">${Seedistry.escapeHtml(product.verificationStatus)}</span>
+              <span class="badge badge-forest" style="color: #fff;">${Seedistry.escapeHtml(product.verificationStatus)}</span>
             </div>
 
             <h1 style="font-size: var(--text-2xl); margin-bottom: 4px;">${Seedistry.escapeHtml(product.name)}</h1>

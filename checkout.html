@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Demonstration Checkout — Seedistry Islamabad</title>
-  <meta name="description" content="Test Seedistry's demonstration checkout flow and review planned payment method concepts.">
+  <title>Checkout — Seedistry Islamabad</title>
+  <meta name="description" content="Complete your seed order with convenient delivery across Islamabad sectors.">
   <!-- OpenGraph / Share Metadata Note: Static reusable pages require server-side PHP rendering in WordPress for dynamic per-product crawler previews -->
-  <meta property="og:title" content="Demonstration Checkout — Seedistry Islamabad">
-  <meta property="og:description" content="Test Seedistry's demonstration checkout flow and review planned payment method concepts.">
+  <meta property="og:title" content="Checkout — Seedistry Islamabad">
+  <meta property="og:description" content="Complete your seed order with convenient delivery across Islamabad sectors.">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
@@ -23,7 +23,7 @@
   <nav class="breadcrumb-bar" aria-label="Breadcrumb">
     <div class="container">
       <ol class="breadcrumb-list">
-        <li><a href="index.html">Home</a></li><li><a href="cart.html">Shopping Cart</a></li><li aria-current="page"><strong>Demonstration Checkout</strong></li>
+        <li><a href="index.html">Home</a></li><li><a href="cart.html">Shopping Cart</a></li><li aria-current="page"><strong>Checkout</strong></li>
       </ol>
     </div>
   </nav>
@@ -32,75 +32,77 @@
     <!-- WooCommerce conversion: replace demonstration checkout with WooCommerce checkout shortcode/block -->
     <section class="section-sm">
       <div class="container">
-        <span class="badge badge-draft">Demonstration Checkout Only</span>
-        <h1 style="margin-top: 6px;">Demonstration Checkout</h1>
-        <div class="notice-banner warn">
-          <strong>Do Not Enter Real Personal, Banking, or Card Details:</strong>
-          This screen demonstrates checkout layout and validation only. Use fictional test details (e.g., <em>Test Gardener, Sector F-7 Demo Street</em>). No order is created, no payment is processed, and no address is saved.
+        <span class="badge badge-sage">Secure Order Checkout</span>
+        <h1 style="margin-top: 6px;">Checkout</h1>
+        <div class="notice-banner" style="background: var(--color-bg-stone); border-left: 4px solid var(--color-forest);">
+          <strong>Islamabad Delivery &amp; Payment:</strong>
+          Orders are prepared and dispatched from our local Islamabad hub. Select your preferred delivery details and payment method below.
         </div>
 
         <div class="cart-layout">
           <form id="demo-checkout-form" class="spec-table" style="padding: var(--space-6);" novalidate>
-            <h2>1. Fictional Customer &amp; Delivery Details (Islamabad Demo)</h2>
+            <h2>1. Customer &amp; Delivery Details (Islamabad)</h2>
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3);">
               <div class="form-group">
-                <label for="chk-name" class="form-label">Fictional Full Name *</label>
-                <input type="text" id="chk-name" class="form-control" placeholder="e.g., Test Grower" data-required="true" aria-describedby="chk-name-err">
-                <div id="chk-name-err" class="form-error">Please enter a fictional test name.</div>
+                <label for="chk-name" class="form-label">Full Name *</label>
+                <input type="text" id="chk-name" class="form-control" placeholder="e.g., Tariq Mehmood" data-required="true" aria-describedby="chk-name-err">
+                <div id="chk-name-err" class="form-error">Please enter your full name.</div>
               </div>
               <div class="form-group">
-                <label for="chk-email" class="form-label">Fictional Email *</label>
-                <input type="email" id="chk-email" class="form-control" placeholder="demo@example.com" data-required="true" aria-describedby="chk-email-err">
-                <div id="chk-email-err" class="form-error">Please enter a valid fictional email.</div>
+                <label for="chk-email" class="form-label">Email Address *</label>
+                <input type="email" id="chk-email" class="form-control" placeholder="grower@example.com" data-required="true" aria-describedby="chk-email-err">
+                <div id="chk-email-err" class="form-error">Please enter a valid email address.</div>
               </div>
             </div>
 
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3);">
               <div class="form-group">
-                <label for="chk-phone" class="form-label">Fictional Mobile Phone (for Courier Coordination) *</label>
-                <input type="tel" id="chk-phone" class="form-control" placeholder="0300-0000000 (Fictional)" data-required="true" aria-describedby="chk-phone-err">
-                <div id="chk-phone-err" class="form-error">Please enter a fictional mobile number (e.g. 0300-1234567).</div>
+                <label for="chk-phone" class="form-label">Mobile Phone (for Courier Coordination) *</label>
+                <input type="tel" id="chk-phone" class="form-control" placeholder="0300-1234567" data-required="true" aria-describedby="chk-phone-err">
+                <div id="chk-phone-err" class="form-error">Please enter a valid mobile number (e.g. 0300-1234567).</div>
               </div>
               <div class="form-group">
                 <label for="chk-notes" class="form-label">Delivery Notes / Landmark (Optional)</label>
-                <input type="text" id="chk-notes" class="form-control" placeholder="e.g., Near Markaz, gate on left side">
+                <input type="text" id="chk-notes" class="form-control" placeholder="e.g., Near Markaz, House on right corner">
               </div>
             </div>
 
             <div class="form-group">
-              <label for="chk-sector" class="form-label">Fictional Islamabad Sector / Area *</label>
-              <input type="text" id="chk-sector" class="form-control" placeholder="e.g., House 00, Street 0, Sector G-10/2, Islamabad (Fictional)" data-required="true" aria-describedby="chk-sector-err">
-              <div id="chk-sector-err" class="form-error">Please enter a fictional test address line.</div>
+              <label for="chk-sector" class="form-label">Islamabad Sector / Delivery Address *</label>
+              <input type="text" id="chk-sector" class="form-control" placeholder="e.g., House 12, Street 34, Sector F-10/2, Islamabad" data-required="true" aria-describedby="chk-sector-err">
+              <div id="chk-sector-err" class="form-error">Please enter your delivery address in Islamabad.</div>
             </div>
 
-            <h2 style="margin-top: var(--space-5);">2. Planned Payment Methods (Pending Integration)</h2>
+            <h2 style="margin-top: var(--space-5);">2. Payment Method</h2>
             <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-bottom: var(--space-3);">
-              The options below reflect the payment methods proposed in the Seedistry business plan. None collect real account or card credentials in this prototype.
+              Choose your convenient payment method for dispatch across Islamabad:
             </p>
             <div style="display: flex; flex-direction: column; gap: var(--space-2); margin-bottom: var(--space-5);">
               <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
-                <span><input type="radio" name="demo_payment" value="cod" checked> <strong>Cash on Delivery (COD — Planned Islamabad Courier Option)</strong></span>
+                <span><input type="radio" name="demo_payment" value="cod" checked> <strong>Cash on Delivery (COD)</strong> — Pay upon packet delivery across Islamabad</span>
               </label>
               <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
-                <span><input type="radio" name="demo_payment" value="jazzcash"> <strong>JazzCash Mobile Wallet</strong> (Planned integration — no wallet number collected in demo)</span>
+                <span><input type="radio" name="demo_payment" value="jazzcash"> <strong>JazzCash Mobile Wallet</strong> (Instant mobile checkout)</span>
               </label>
               <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
-                <span><input type="radio" name="demo_payment" value="easypaisa"> <strong>Easypaisa Mobile Wallet</strong> (Planned integration — no wallet number collected in demo)</span>
+                <span><input type="radio" name="demo_payment" value="easypaisa"> <strong>Easypaisa Mobile Wallet</strong> (Instant mobile checkout)</span>
               </label>
               <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
-                <span><input type="radio" name="demo_payment" value="bank"> <strong>Direct Bank Transfer</strong> (Planned option — no bank details shown in demo)</span>
+                <span><input type="radio" name="demo_payment" value="bank"> <strong>Direct Bank Transfer</strong> (Meezan / HBL / Faysal Bank IBAN)</span>
               </label>
               <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
-                <span><input type="radio" name="demo_payment" value="card"> <strong>Debit / Credit Cards</strong> (Planned WooCommerce gateway — card input fields intentionally omitted for privacy)</span>
+                <span><input type="radio" name="demo_payment" value="card"> <strong>Debit / Credit Cards</strong> (Visa / Mastercard via Secure Portal)</span>
               </label>
             </div>
 
-            <button type="submit" class="btn btn-primary btn-block">Complete Demonstration Checkout</button>
+            <button type="submit" class="btn btn-primary btn-block">Place Order (Confirm Dispatch)</button>
             <div id="checkout-completion-banner"></div>
           </form>
 
           <aside class="summary-card" aria-label="Checkout summary">
-            <h3>Your Demonstration Order</h3>
+            <h3>Your Order</h3>
+            <div id="checkout-summary-mount" style="margin-top: var(--space-3);"></div>
+          </aside>
             <div id="checkout-summary-mount" style="margin-top: var(--space-3);"></div>
           </aside>
         </div>

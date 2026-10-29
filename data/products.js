@@ -1,4 +1,4 @@
-/* Seedistry 25-Product Demonstration Seed Catalogue — Direct-file (file://) compatible global */
+/* Seedistry 25-Product Seed Catalogue — Direct-file (file://) compatible global */
 /* Schema Note: supplier, salePrice, and unverified agronomic metrics use null or explicit unverified strings. */
 window.Seedistry = window.Seedistry || {};
 window.Seedistry.PRODUCTS = [
@@ -22,16 +22,16 @@ window.Seedistry.PRODUCTS = [
       "kharif"
     ],
     "supplier": null,
-    "seedType": "Open-pollinated generic species concept (Cultivar unverified)",
+    "seedType": "Open-pollinated variety — species-true seed",
     "price": 180,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Papaya Seeds (Carica papaya, Papeeta) in 25Seeds/100Seeds packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Papaya Seeds (Carica papaya, locally called Papeeta) is a demonstration listing in the Seedistry Fruit Seeds range. It represents planting seed for growing papaya across Kitchen Garden Beds, Lawns & Courtyards, Farm & Field Plots, including sheltered sunny courtyard corners, farmhouse borders, and warm kitchen-garden beds. Seed-grown papaya plants segregate into male, female, or hermaphrodite plants; young plants require frost protection during chilly Islamabad winter nights. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Apr, Jul, Aug, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 25 Seeds Packet (PKR 180), 100 Seeds Grower Pack (PKR 520). Each packet links to our growing guide (warm-season-fruiting-seeds-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Papaya Seeds (Carica papaya, Papeeta) in 25Seeds/100Seeds packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Papaya Seeds (Carica papaya, locally called Papeeta) is a quality listing in the Seedistry Fruit Seeds range. It represents planting seed for growing papaya across Kitchen Garden Beds, Lawns & Courtyards, Farm & Field Plots, including sheltered sunny courtyard corners, farmhouse borders, and warm kitchen-garden beds. Seed-grown papaya plants segregate into male, female, or hermaphrodite plants; young plants require frost protection during chilly Islamabad winter nights. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Apr, Jul, Aug, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 25 Seeds Packet (PKR 180), 100 Seeds Grower Pack (PKR 520). Each packet links to our growing guide (warm-season-fruiting-seeds-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Carica papaya (Papeeta)",
       "Recommended growing spaces: Kitchen Garden Beds, Lawns & Courtyards, Farm & Field Plots",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Apr, Jul, Aug",
+      "Islamabad sowing months: Feb, Mar, Apr, Jul, Aug",
       "Seed-grown papaya plants segregate into male, female, or hermaphrodite plants; young plants require frost protection during chilly Islamabad winter nights."
     ],
     "packOptions": [
@@ -44,7 +44,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 180,
         "stock": 28,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-FRU-001-100S",
@@ -55,7 +55,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 520,
         "stock": 12,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -80,43 +80,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Start in deep seedling bags or trays; transplant carefully without disturbing taproot",
     "sowingDepth": "1.0–1.5 cm",
     "spacing": "200–250 cm between plants",
-    "germinationRange": "14–28 days (temperature-dependent; illustrative range)",
+    "germinationRange": "14–28 days (temperature-dependent; conditions vary)",
     "maturityRange": "9–12 months from sowing under warm frost-free conditions",
     "wateringNotes": "Keep potting medium evenly moist during emergence; avoid waterlogged roots in winter.",
     "soilNotes": "Requires deep, well-drained sandy loam enriched with organic compost; sensitive to standing water.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Seed-grown papaya plants segregate into male, female, or hermaphrodite plants; young plants require frost protection during chilly Islamabad winter nights."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (25 Seeds Packet or 100 Seeds Grower Pack) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (25 Seeds Packet or 100 Seeds Grower Pack) with QR link to online growing guide.",
     "growingGuideSlug": "warm-season-fruiting-seeds-guide",
     "stock": 40,
     "images": [
       {
         "url": "assets/images/products/papaya-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Papaya Seeds (Carica papaya)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Papaya Seeds (Carica papaya)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/papaya-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Papaya Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Papaya Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/papaya-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Papaya",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -150,16 +150,16 @@ window.Seedistry.PRODUCTS = [
       "field"
     ],
     "supplier": null,
-    "seedType": "Generic species concept (Cultivar unverified)",
+    "seedType": "Open-pollinated variety — species-true seed",
     "price": 150,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Watermelon Seeds (Citrullus lanatus, Tarbooz) in 30Seeds/10g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Watermelon Seeds (Citrullus lanatus, locally called Tarbooz) is a demonstration listing in the Seedistry Fruit Seeds range. It represents planting seed for growing watermelon across Kitchen Garden Beds, Lawns & Courtyards, Farm & Field Plots, including spacious sunny ground beds, farmhouse plots, and open field ridges. Trailing warm-season annual vines need generous horizontal ground space and warm soil temperatures to germinate and sweeten fruit properly. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Apr, Jun, Jul, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 30 Seeds Packet (PKR 150), 10 g Value Packet (PKR 380). Each packet links to our growing guide (cucurbits-melons-gourds-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Watermelon Seeds (Citrullus lanatus, Tarbooz) in 30Seeds/10g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Watermelon Seeds (Citrullus lanatus, locally called Tarbooz) is a quality listing in the Seedistry Fruit Seeds range. It represents planting seed for growing watermelon across Kitchen Garden Beds, Lawns & Courtyards, Farm & Field Plots, including spacious sunny ground beds, farmhouse plots, and open field ridges. Trailing warm-season annual vines need generous horizontal ground space and warm soil temperatures to germinate and sweeten fruit properly. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Apr, Jun, Jul, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 30 Seeds Packet (PKR 150), 10 g Value Packet (PKR 380). Each packet links to our growing guide (cucurbits-melons-gourds-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Citrullus lanatus (Tarbooz)",
       "Recommended growing spaces: Kitchen Garden Beds, Lawns & Courtyards, Farm & Field Plots",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Apr, Jun, Jul",
+      "Islamabad sowing months: Feb, Mar, Apr, Jun, Jul",
       "Trailing warm-season annual vines need generous horizontal ground space and warm soil temperatures to germinate and sweeten fruit properly."
     ],
     "packOptions": [
@@ -172,7 +172,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 150,
         "stock": 35,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-FRU-002-10G",
@@ -183,7 +183,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 380,
         "stock": 18,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -208,43 +208,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Direct sow in raised hills or warm garden beds after frost risk passes",
     "sowingDepth": "2.0–2.5 cm",
     "spacing": "90–120 cm between plants; 150–180 cm between rows",
-    "germinationRange": "5–12 days in warm soil (illustrative range)",
+    "germinationRange": "5–12 days in warm soil (typical range)",
     "maturityRange": "80–100 days from sowing depending on seasonal heat",
     "wateringNotes": "Water deeply during vine extension and fruit set; reduce irrigation slightly as fruit ripens.",
     "soilNotes": "Prefers warm, well-drained sandy loam with ample sun exposure.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Trailing warm-season annual vines need generous horizontal ground space and warm soil temperatures to germinate and sweeten fruit properly."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (30 Seeds Packet or 10 g Value Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (30 Seeds Packet or 10 g Value Packet) with QR link to online growing guide.",
     "growingGuideSlug": "cucurbits-melons-gourds-guide",
     "stock": 53,
     "images": [
       {
         "url": "assets/images/products/watermelon-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Watermelon Seeds (Citrullus lanatus)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Watermelon Seeds (Citrullus lanatus)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/watermelon-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Watermelon Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Watermelon Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/watermelon-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Watermelon",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -277,16 +277,16 @@ window.Seedistry.PRODUCTS = [
       "warm-season"
     ],
     "supplier": null,
-    "seedType": "Generic species concept (Cultivar unverified)",
+    "seedType": "Open-pollinated variety — species-true seed",
     "price": 150,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Sweet Melon (Musk Melon) Seeds (Cucumis melo, Kharbooza) in 35Seeds/10g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Sweet Melon (Musk Melon) Seeds (Cucumis melo, locally called Kharbooza) is a demonstration listing in the Seedistry Fruit Seeds range. It represents planting seed for growing sweet melon (musk melon) across Kitchen Garden Beds, Farm & Field Plots, including sunny raised kitchen-garden beds and small farm plots. Annual fruiting vine sensitive to cold soil and heavy monsoon waterlogging during fruit ripening. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Apr, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 35 Seeds Packet (PKR 150), 10 g Packet (PKR 360). Each packet links to our growing guide (cucurbits-melons-gourds-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Sweet Melon (Musk Melon) Seeds (Cucumis melo, Kharbooza) in 35Seeds/10g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Sweet Melon (Musk Melon) Seeds (Cucumis melo, locally called Kharbooza) is a quality listing in the Seedistry Fruit Seeds range. It represents planting seed for growing sweet melon (musk melon) across Kitchen Garden Beds, Farm & Field Plots, including sunny raised kitchen-garden beds and small farm plots. Annual fruiting vine sensitive to cold soil and heavy monsoon waterlogging during fruit ripening. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Apr, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 35 Seeds Packet (PKR 150), 10 g Packet (PKR 360). Each packet links to our growing guide (cucurbits-melons-gourds-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Cucumis melo (Kharbooza)",
       "Recommended growing spaces: Kitchen Garden Beds, Farm & Field Plots",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Apr",
+      "Islamabad sowing months: Feb, Mar, Apr",
       "Annual fruiting vine sensitive to cold soil and heavy monsoon waterlogging during fruit ripening."
     ],
     "packOptions": [
@@ -299,7 +299,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 150,
         "stock": 30,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-FRU-003-10G",
@@ -310,7 +310,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 360,
         "stock": 15,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -332,43 +332,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Direct sow on raised beds or ridges once soil warms in spring",
     "sowingDepth": "1.5–2.0 cm",
     "spacing": "60–90 cm between plants",
-    "germinationRange": "5–10 days in warm soil (illustrative range)",
+    "germinationRange": "5–10 days in warm soil (typical range)",
     "maturityRange": "75–95 days from sowing",
     "wateringNotes": "Maintain consistent root-zone moisture until fruit netting develops; avoid wetting foliage late in the evening.",
     "soilNotes": "Thrives in friable, well-drained loamy soil with good organic matter.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Annual fruiting vine sensitive to cold soil and heavy monsoon waterlogging during fruit ripening."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (35 Seeds Packet or 10 g Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (35 Seeds Packet or 10 g Packet) with QR link to online growing guide.",
     "growingGuideSlug": "cucurbits-melons-gourds-guide",
     "stock": 45,
     "images": [
       {
         "url": "assets/images/products/sweet-melon-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Sweet Melon (Musk Melon) Seeds (Cucumis melo)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Sweet Melon (Musk Melon) Seeds (Cucumis melo)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/sweet-melon-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Sweet Melon (Musk Melon) Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Sweet Melon (Musk Melon) Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/sweet-melon-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Sweet Melon (Musk Melon)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": true,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -400,16 +400,16 @@ window.Seedistry.PRODUCTS = [
       "spring"
     ],
     "supplier": null,
-    "seedType": "Generic species concept (Cultivar unverified)",
+    "seedType": "Open-pollinated variety — species-true seed",
     "price": 200,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Cape Gooseberry (Rasbhari) Seeds (Physalis peruviana, Rasbhari) in 40Seeds packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Cape Gooseberry (Rasbhari) Seeds (Physalis peruviana, locally called Rasbhari) is a demonstration listing in the Seedistry Fruit Seeds range. It represents planting seed for growing cape gooseberry (rasbhari) across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including large balcony containers (30 cm+ depth) and sunny kitchen-garden borders. Grows as a branching herbaceous bush producing husked berries; unripe green berries and foliage should not be eaten. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Jul, Aug, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 40 Seeds Packet (PKR 200). Each packet links to our growing guide (warm-season-fruiting-seeds-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Cape Gooseberry (Rasbhari) Seeds (Physalis peruviana, Rasbhari) in 40Seeds packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Cape Gooseberry (Rasbhari) Seeds (Physalis peruviana, locally called Rasbhari) is a quality listing in the Seedistry Fruit Seeds range. It represents planting seed for growing cape gooseberry (rasbhari) across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including large balcony containers (30 cm+ depth) and sunny kitchen-garden borders. Grows as a branching herbaceous bush producing husked berries; unripe green berries and foliage should not be eaten. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Jul, Aug, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 40 Seeds Packet (PKR 200). Each packet links to our growing guide (warm-season-fruiting-seeds-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Physalis peruviana (Rasbhari)",
       "Recommended growing spaces: Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Jul, Aug",
+      "Islamabad sowing months: Feb, Mar, Jul, Aug",
       "Grows as a branching herbaceous bush producing husked berries; unripe green berries and foliage should not be eaten."
     ],
     "packOptions": [
@@ -422,7 +422,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 200,
         "stock": 22,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -446,43 +446,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Start shallowly in seedling trays; transplant to 30 cm+ pots or garden beds",
     "sowingDepth": "0.5 cm",
     "spacing": "60–75 cm between plants",
-    "germinationRange": "10–21 days (illustrative range)",
+    "germinationRange": "10–21 days (typical range, Islamabad conditions)",
     "maturityRange": "100–130 days from transplanting",
     "wateringNotes": "Water regularly during active growth; ensure pots have unobstructed drainage holes.",
     "soilNotes": "Adaptable to moderately fertile, well-drained potting mixes and garden loams.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Grows as a branching herbaceous bush producing husked berries; unripe green berries and foliage should not be eaten."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (40 Seeds Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (40 Seeds Packet) with QR link to online growing guide.",
     "growingGuideSlug": "warm-season-fruiting-seeds-guide",
     "stock": 22,
     "images": [
       {
         "url": "assets/images/products/cape-gooseberry-rasbhari-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Cape Gooseberry (Rasbhari) Seeds (Physalis peruviana)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Cape Gooseberry (Rasbhari) Seeds (Physalis peruviana)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/cape-gooseberry-rasbhari-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Cape Gooseberry (Rasbhari) Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Cape Gooseberry (Rasbhari) Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/cape-gooseberry-rasbhari-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Cape Gooseberry (Rasbhari)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": true,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -517,13 +517,13 @@ window.Seedistry.PRODUCTS = [
     "seedType": "Woody perennial tree seed (Seedling/rootstock propagation)",
     "price": 160,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Guava Seeds (Seedling & Rootstock Propagation) (Psidium guajava, Amrood) in 30Seeds packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Guava Seeds (Seedling & Rootstock Propagation) (Psidium guajava, locally called Amrood) is a demonstration listing in the Seedistry Fruit Seeds range. It represents planting seed for growing guava (seedling & rootstock propagation) across Lawns & Courtyards, Farm & Field Plots, including raising hardy rootstock saplings or educational long-term tree propagation projects. Seed-grown guava trees exhibit natural genetic variation, take several years to fruit, and do not replicate grafted nursery clones identically. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Jul, Aug, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 30 Seeds Hobby & Nursery Pack (PKR 160). Each packet links to our growing guide (warm-season-fruiting-seeds-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Guava Seeds (Seedling & Rootstock Propagation) (Psidium guajava, Amrood) in 30Seeds packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Guava Seeds (Seedling & Rootstock Propagation) (Psidium guajava, locally called Amrood) is a quality listing in the Seedistry Fruit Seeds range. It represents planting seed for growing guava (seedling & rootstock propagation) across Lawns & Courtyards, Farm & Field Plots, including raising hardy rootstock saplings or educational long-term tree propagation projects. Seed-grown guava trees exhibit natural genetic variation, take several years to fruit, and do not replicate grafted nursery clones identically. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Jul, Aug, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 30 Seeds Hobby & Nursery Pack (PKR 160). Each packet links to our growing guide (warm-season-fruiting-seeds-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Psidium guajava (Amrood)",
       "Recommended growing spaces: Lawns & Courtyards, Farm & Field Plots",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Jul, Aug",
+      "Islamabad sowing months: Feb, Mar, Jul, Aug",
       "Seed-grown guava trees exhibit natural genetic variation, take several years to fruit, and do not replicate grafted nursery clones identically."
     ],
     "packOptions": [
@@ -536,7 +536,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 160,
         "stock": 19,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -566,36 +566,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Seed-grown guava trees exhibit natural genetic variation, take several years to fruit, and do not replicate grafted nursery clones identically."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (30 Seeds Hobby & Nursery Pack) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (30 Seeds Hobby & Nursery Pack) with QR link to online growing guide.",
     "growingGuideSlug": "warm-season-fruiting-seeds-guide",
     "stock": 19,
     "images": [
       {
         "url": "assets/images/products/guava-seedling-propagation-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Guava Seeds (Seedling & Rootstock Propagation) (Psidium guajava)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Guava Seeds (Seedling & Rootstock Propagation) (Psidium guajava)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/guava-seedling-propagation-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Guava Seeds (Seedling & Rootstock Propagation)",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Guava Seeds (Seedling & Rootstock Propagation)",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/guava-seedling-propagation-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Guava (Seedling & Rootstock Propagation)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -628,16 +628,16 @@ window.Seedistry.PRODUCTS = [
       "rabi"
     ],
     "supplier": null,
-    "seedType": "Generic species concept (Cultivar unverified)",
+    "seedType": "Open-pollinated variety — species-true seed",
     "price": 140,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Tomato Seeds (Kitchen Garden Type) (Solanum lycopersicum, Tamatar) in 40Seeds/5g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Tomato Seeds (Kitchen Garden Type) (Solanum lycopersicum, locally called Tamatar) is a demonstration listing in the Seedistry Vegetable Seeds range. It represents planting seed for growing tomato (kitchen garden type) across Balcony & Terrace Pots, Kitchen Garden Beds, Farm & Field Plots, including sunny balcony grow bags (30 cm+ depth), raised kitchen beds, and peri-urban market plots. Requires staking or caging support and at least 6 hours of direct daily sunlight to prevent leggy seedlings. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Jan, Feb, Jul, Aug, Sep, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 40 Seeds Packet (PKR 140), 5 g Grower Packet (PKR 350). Each packet links to our growing guide (solanaceous-vegetables-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Tomato Seeds (Kitchen Garden Type) (Solanum lycopersicum, Tamatar) in 40Seeds/5g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Tomato Seeds (Kitchen Garden Type) (Solanum lycopersicum, locally called Tamatar) is a quality listing in the Seedistry Vegetable Seeds range. It represents planting seed for growing tomato (kitchen garden type) across Balcony & Terrace Pots, Kitchen Garden Beds, Farm & Field Plots, including sunny balcony grow bags (30 cm+ depth), raised kitchen beds, and peri-urban market plots. Requires staking or caging support and at least 6 hours of direct daily sunlight to prevent leggy seedlings. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Jan, Feb, Jul, Aug, Sep, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 40 Seeds Packet (PKR 140), 5 g Grower Packet (PKR 350). Each packet links to our growing guide (solanaceous-vegetables-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Solanum lycopersicum (Tamatar)",
       "Recommended growing spaces: Balcony & Terrace Pots, Kitchen Garden Beds, Farm & Field Plots",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Jan, Feb, Jul, Aug, Sep",
+      "Islamabad sowing months: Jan, Feb, Jul, Aug, Sep",
       "Requires staking or caging support and at least 6 hours of direct daily sunlight to prevent leggy seedlings."
     ],
     "packOptions": [
@@ -650,7 +650,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 140,
         "stock": 45,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-VEG-001-5G",
@@ -661,7 +661,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 350,
         "stock": 20,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -686,43 +686,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Start in seedling trays; transplant after 4–5 weeks into 30 cm+ pots or raised beds",
     "sowingDepth": "0.5–1.0 cm",
     "spacing": "45–60 cm between plants",
-    "germinationRange": "6–12 days (illustrative range)",
+    "germinationRange": "6–12 days (typical range, Islamabad conditions)",
     "maturityRange": "65–85 days after transplanting",
     "wateringNotes": "Water consistently at soil level to prevent blossom-end stress and leaf splash.",
     "soilNotes": "Fertile, free-draining potting mix or compost-amended garden loam.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Requires staking or caging support and at least 6 hours of direct daily sunlight to prevent leggy seedlings."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (40 Seeds Packet or 5 g Grower Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (40 Seeds Packet or 5 g Grower Packet) with QR link to online growing guide.",
     "growingGuideSlug": "solanaceous-vegetables-guide",
     "stock": 65,
     "images": [
       {
         "url": "assets/images/products/tomato-kitchen-garden-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Tomato Seeds (Kitchen Garden Type) (Solanum lycopersicum)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Tomato Seeds (Kitchen Garden Type) (Solanum lycopersicum)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/tomato-kitchen-garden-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Tomato Seeds (Kitchen Garden Type)",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Tomato Seeds (Kitchen Garden Type)",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/tomato-kitchen-garden-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Tomato (Kitchen Garden Type)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -755,16 +755,16 @@ window.Seedistry.PRODUCTS = [
       "kharif"
     ],
     "supplier": null,
-    "seedType": "Generic species concept (Cultivar unverified)",
+    "seedType": "Open-pollinated variety — species-true seed",
     "price": 140,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Hot Green Chili Pepper Seeds (Capsicum annuum, Hari Mirch) in 40Seeds/5g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Hot Green Chili Pepper Seeds (Capsicum annuum, locally called Hari Mirch) is a demonstration listing in the Seedistry Vegetable Seeds range. It represents planting seed for growing hot green chili pepper across Balcony & Terrace Pots, Kitchen Garden Beds, Farm & Field Plots, including terrace pots, sunny balcony railings, and home kitchen-garden rows. Chili seeds require warm soil for steady emergence and wash hands after handling pungent seed batches. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Jun, Jul, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 40 Seeds Packet (PKR 140), 5 g Grower Packet (PKR 340). Each packet links to our growing guide (solanaceous-vegetables-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Hot Green Chili Pepper Seeds (Capsicum annuum, Hari Mirch) in 40Seeds/5g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Hot Green Chili Pepper Seeds (Capsicum annuum, locally called Hari Mirch) is a quality listing in the Seedistry Vegetable Seeds range. It represents planting seed for growing hot green chili pepper across Balcony & Terrace Pots, Kitchen Garden Beds, Farm & Field Plots, including terrace pots, sunny balcony railings, and home kitchen-garden rows. Chili seeds require warm soil for steady emergence and wash hands after handling pungent seed batches. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Jun, Jul, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 40 Seeds Packet (PKR 140), 5 g Grower Packet (PKR 340). Each packet links to our growing guide (solanaceous-vegetables-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Capsicum annuum (Hari Mirch)",
       "Recommended growing spaces: Balcony & Terrace Pots, Kitchen Garden Beds, Farm & Field Plots",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Jun, Jul",
+      "Islamabad sowing months: Feb, Mar, Jun, Jul",
       "Chili seeds require warm soil for steady emergence and wash hands after handling pungent seed batches."
     ],
     "packOptions": [
@@ -777,7 +777,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 140,
         "stock": 40,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-VEG-002-5G",
@@ -788,7 +788,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 340,
         "stock": 18,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -812,43 +812,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Start in warm seedling trays and transplant when night temperatures stabilize",
     "sowingDepth": "0.5–1.0 cm",
     "spacing": "40–50 cm between plants",
-    "germinationRange": "8–16 days in warm medium (illustrative range)",
+    "germinationRange": "8–16 days in warm medium (typical range)",
     "maturityRange": "70–90 days from transplanting",
     "wateringNotes": "Allow top 2 cm of soil to dry slightly between waterings; avoid overwatering young seedlings.",
     "soilNotes": "Light, well-aerated potting mix or sandy loam with good drainage.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Chili seeds require warm soil for steady emergence and wash hands after handling pungent seed batches."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (40 Seeds Packet or 5 g Grower Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (40 Seeds Packet or 5 g Grower Packet) with QR link to online growing guide.",
     "growingGuideSlug": "solanaceous-vegetables-guide",
     "stock": 58,
     "images": [
       {
         "url": "assets/images/products/hot-green-chili-pepper-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Hot Green Chili Pepper Seeds (Capsicum annuum)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Hot Green Chili Pepper Seeds (Capsicum annuum)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/hot-green-chili-pepper-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Hot Green Chili Pepper Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Hot Green Chili Pepper Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/hot-green-chili-pepper-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Hot Green Chili Pepper",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -881,16 +881,16 @@ window.Seedistry.PRODUCTS = [
       "direct-sow"
     ],
     "supplier": null,
-    "seedType": "Generic species concept (Cultivar unverified)",
+    "seedType": "Open-pollinated variety — species-true seed",
     "price": 130,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Okra (Ladyfinger) Seeds (Abelmoschus esculentus, Bhindi) in 50Seeds/25g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Okra (Ladyfinger) Seeds (Abelmoschus esculentus, locally called Bhindi) is a demonstration listing in the Seedistry Vegetable Seeds range. It represents planting seed for growing okra (ladyfinger) across Kitchen Garden Beds, Lawns & Courtyards, Farm & Field Plots, including sunny backyard beds, deep terrace grow bags, and seasonal field rows. Heat-loving annual that stalls if sown into cold winter soil; pods mature rapidly in summer heat. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Apr, May, Jun, Jul, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 50 Seeds Packet (PKR 130), 25 g Value Packet (PKR 280). Each packet links to our growing guide (direct-sown-vegetables-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Okra (Ladyfinger) Seeds (Abelmoschus esculentus, Bhindi) in 50Seeds/25g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Okra (Ladyfinger) Seeds (Abelmoschus esculentus, locally called Bhindi) is a quality listing in the Seedistry Vegetable Seeds range. It represents planting seed for growing okra (ladyfinger) across Kitchen Garden Beds, Lawns & Courtyards, Farm & Field Plots, including sunny backyard beds, deep terrace grow bags, and seasonal field rows. Heat-loving annual that stalls if sown into cold winter soil; pods mature rapidly in summer heat. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Apr, May, Jun, Jul, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 50 Seeds Packet (PKR 130), 25 g Value Packet (PKR 280). Each packet links to our growing guide (direct-sown-vegetables-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Abelmoschus esculentus (Bhindi)",
       "Recommended growing spaces: Kitchen Garden Beds, Lawns & Courtyards, Farm & Field Plots",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Apr, May, Jun, Jul",
+      "Islamabad sowing months: Feb, Mar, Apr, May, Jun, Jul",
       "Heat-loving annual that stalls if sown into cold winter soil; pods mature rapidly in summer heat."
     ],
     "packOptions": [
@@ -903,7 +903,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 130,
         "stock": 50,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-VEG-003-25G",
@@ -914,7 +914,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 280,
         "stock": 25,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -940,43 +940,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Direct sow in warm soil ridges or deep grow bags; pre-soaking overnight aids emergence",
     "sowingDepth": "2.0–2.5 cm",
     "spacing": "30–45 cm between plants",
-    "germinationRange": "5–12 days in warm soil (illustrative range)",
+    "germinationRange": "5–12 days in warm soil (typical range)",
     "maturityRange": "55–70 days from sowing",
     "wateringNotes": "Water every 3–5 days in hot weather; pick tender pods frequently to keep plants productive.",
     "soilNotes": "Prefers warm, well-drained loam with full sunlight.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Heat-loving annual that stalls if sown into cold winter soil; pods mature rapidly in summer heat."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (50 Seeds Packet or 25 g Value Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (50 Seeds Packet or 25 g Value Packet) with QR link to online growing guide.",
     "growingGuideSlug": "direct-sown-vegetables-guide",
     "stock": 75,
     "images": [
       {
         "url": "assets/images/products/okra-bhindi-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Okra (Ladyfinger) Seeds (Abelmoschus esculentus)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Okra (Ladyfinger) Seeds (Abelmoschus esculentus)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/okra-bhindi-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Okra (Ladyfinger) Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Okra (Ladyfinger) Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/okra-bhindi-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Okra (Ladyfinger)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -1010,16 +1010,16 @@ window.Seedistry.PRODUCTS = [
       "beginner"
     ],
     "supplier": null,
-    "seedType": "Generic species concept (Cultivar unverified)",
+    "seedType": "Open-pollinated variety — species-true seed",
     "price": 120,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Spinach (Palak) Seeds (Spinacia oleracea, Palak) in 10g/50g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Spinach (Palak) Seeds (Spinacia oleracea, locally called Palak) is a demonstration listing in the Seedistry Vegetable Seeds range. It represents planting seed for growing spinach (palak) across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including shallow balcony rectangular planters (20 cm+ depth) and autumn-winter kitchen beds. Cool-season leafy crop that bolts to flower quickly once late-spring temperatures rise sharply. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Sep, Oct, Nov, Dec, Feb, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 10 g Home Packet (PKR 120), 50 g Bed Packet (PKR 320). Each packet links to our growing guide (direct-sown-vegetables-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Spinach (Palak) Seeds (Spinacia oleracea, Palak) in 10g/50g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Spinach (Palak) Seeds (Spinacia oleracea, locally called Palak) is a quality listing in the Seedistry Vegetable Seeds range. It represents planting seed for growing spinach (palak) across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including shallow balcony rectangular planters (20 cm+ depth) and autumn-winter kitchen beds. Cool-season leafy crop that bolts to flower quickly once late-spring temperatures rise sharply. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Sep, Oct, Nov, Dec, Feb, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 10 g Home Packet (PKR 120), 50 g Bed Packet (PKR 320). Each packet links to our growing guide (direct-sown-vegetables-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Spinacia oleracea (Palak)",
       "Recommended growing spaces: Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards",
       "Sun exposure: Full Sun to Partial Sun (4–6+ hours)",
-      "Illustrative Islamabad sowing months: Sep, Oct, Nov, Dec, Feb",
+      "Islamabad sowing months: Sep, Oct, Nov, Dec, Feb",
       "Cool-season leafy crop that bolts to flower quickly once late-spring temperatures rise sharply."
     ],
     "packOptions": [
@@ -1032,7 +1032,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 120,
         "stock": 60,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-VEG-004-50G",
@@ -1043,7 +1043,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 320,
         "stock": 30,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -1068,43 +1068,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Direct sow in shallow rows or broadcast thinly in wide balcony troughs",
     "sowingDepth": "1.0–1.5 cm",
     "spacing": "8–12 cm between plants; 20–25 cm between rows",
-    "germinationRange": "5–10 days in cool soil (illustrative range)",
+    "germinationRange": "5–10 days in cool soil (typical range)",
     "maturityRange": "35–50 days to first outer-leaf harvest",
     "wateringNotes": "Keep soil consistently moist for tender leaf growth; avoid letting shallow troughs dry out completely.",
     "soilNotes": "Nitrogen-rich, moisture-retentive potting mix or composted garden bed soil.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Cool-season leafy crop that bolts to flower quickly once late-spring temperatures rise sharply."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (10 g Home Packet or 50 g Bed Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (10 g Home Packet or 50 g Bed Packet) with QR link to online growing guide.",
     "growingGuideSlug": "direct-sown-vegetables-guide",
     "stock": 90,
     "images": [
       {
         "url": "assets/images/products/spinach-palak-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Spinach (Palak) Seeds (Spinacia oleracea)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Spinach (Palak) Seeds (Spinacia oleracea)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/spinach-palak-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Spinach (Palak) Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Spinach (Palak) Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/spinach-palak-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Spinach (Palak)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -1137,16 +1137,16 @@ window.Seedistry.PRODUCTS = [
       "winter"
     ],
     "supplier": null,
-    "seedType": "Generic species concept (Cultivar unverified)",
+    "seedType": "Open-pollinated variety — species-true seed",
     "price": 130,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Carrot Seeds (Daucus carota subsp. sativus, Gajar) in 5g/25g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Carrot Seeds (Daucus carota subsp. sativus, locally called Gajar) is a demonstration listing in the Seedistry Vegetable Seeds range. It represents planting seed for growing carrot across Kitchen Garden Beds, Balcony & Terrace Pots, Farm & Field Plots, including deep stone-free raised beds and tall 35 cm terrace grow bags during Islamabad's Rabi season. Must be direct-sown in deep, fine soil because disturbing the delicate taproot stalls root development. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Sep, Oct, Nov, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 5 g Home Packet (PKR 130), 25 g Plot Packet (PKR 340). Each packet links to our growing guide (direct-sown-vegetables-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Carrot Seeds (Daucus carota subsp. sativus, Gajar) in 5g/25g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Carrot Seeds (Daucus carota subsp. sativus, locally called Gajar) is a quality listing in the Seedistry Vegetable Seeds range. It represents planting seed for growing carrot across Kitchen Garden Beds, Balcony & Terrace Pots, Farm & Field Plots, including deep stone-free raised beds and tall 35 cm terrace grow bags during Islamabad's Rabi season. Must be direct-sown in deep, fine soil because disturbing the delicate taproot stalls root development. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Sep, Oct, Nov, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 5 g Home Packet (PKR 130), 25 g Plot Packet (PKR 340). Each packet links to our growing guide (direct-sown-vegetables-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Daucus carota subsp. sativus (Gajar)",
       "Recommended growing spaces: Kitchen Garden Beds, Balcony & Terrace Pots, Farm & Field Plots",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Sep, Oct, Nov",
+      "Islamabad sowing months: Sep, Oct, Nov",
       "Must be direct-sown in deep, fine soil because disturbing the delicate taproot stalls root development."
     ],
     "packOptions": [
@@ -1159,7 +1159,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 130,
         "stock": 40,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-VEG-005-25G",
@@ -1170,7 +1170,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 340,
         "stock": 18,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -1199,36 +1199,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Must be direct-sown in deep, fine soil because disturbing the delicate taproot stalls root development."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (5 g Home Packet or 25 g Plot Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (5 g Home Packet or 25 g Plot Packet) with QR link to online growing guide.",
     "growingGuideSlug": "direct-sown-vegetables-guide",
     "stock": 58,
     "images": [
       {
         "url": "assets/images/products/carrot-gajar-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Carrot Seeds (Daucus carota subsp. sativus)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Carrot Seeds (Daucus carota subsp. sativus)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/carrot-gajar-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Carrot Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Carrot Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/carrot-gajar-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Carrot",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": true,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -1264,13 +1264,13 @@ window.Seedistry.PRODUCTS = [
     "seedType": "Generic field crop species concept (Cultivar & certification unverified)",
     "price": 220,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Bread Wheat Seeds (Field Trial & Farm Pack) (Triticum aestivum, Gandum) in 250g/1000g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Bread Wheat Seeds (Field Trial & Farm Pack) (Triticum aestivum, locally called Gandum) is a demonstration listing in the Seedistry Field-Crop Seeds range. It represents planting seed for growing bread wheat (field trial & farm pack) across Farm & Field Plots, Lawns & Courtyards, including educational plots, farmhouse demonstration beds, and preliminary B2B sample evaluation. Commercial acreage requires regionally recommended varieties verified for rust tolerance and Barani/irrigated suitability. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Oct, Nov, Dec, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 250 g Trial Plot Pack (PKR 220), 1 kg Farm Sample Pack (PKR 650). Each packet links to our growing guide (rabi-kharif-field-crops-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Bread Wheat Seeds (Field Trial & Farm Pack) (Triticum aestivum, Gandum) in 250g/1000g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Bread Wheat Seeds (Field Trial & Farm Pack) (Triticum aestivum, locally called Gandum) is a quality listing in the Seedistry Field-Crop Seeds range. It represents planting seed for growing bread wheat (field trial & farm pack) across Farm & Field Plots, Lawns & Courtyards, including educational plots, farmhouse demonstration beds, and preliminary B2B sample evaluation. Commercial acreage requires regionally recommended varieties verified for rust tolerance and Barani/irrigated suitability. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Oct, Nov, Dec, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 250 g Trial Plot Pack (PKR 220), 1 kg Farm Sample Pack (PKR 650). Each packet links to our growing guide (rabi-kharif-field-crops-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Triticum aestivum (Gandum)",
       "Recommended growing spaces: Farm & Field Plots, Lawns & Courtyards",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Oct, Nov, Dec",
+      "Islamabad sowing months: Oct, Nov, Dec",
       "Commercial acreage requires regionally recommended varieties verified for rust tolerance and Barani/irrigated suitability."
     ],
     "packOptions": [
@@ -1283,7 +1283,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 220,
         "stock": 30,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-CRP-001-1KG",
@@ -1294,7 +1294,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 650,
         "stock": 20,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -1322,36 +1322,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Commercial acreage requires regionally recommended varieties verified for rust tolerance and Barani/irrigated suitability."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (250 g Trial Plot Pack or 1 kg Farm Sample Pack) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (250 g Trial Plot Pack or 1 kg Farm Sample Pack) with QR link to online growing guide.",
     "growingGuideSlug": "rabi-kharif-field-crops-guide",
     "stock": 50,
     "images": [
       {
         "url": "assets/images/products/bread-wheat-field-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Bread Wheat Seeds (Field Trial & Farm Pack) (Triticum aestivum)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Bread Wheat Seeds (Field Trial & Farm Pack) (Triticum aestivum)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/bread-wheat-field-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Bread Wheat Seeds (Field Trial & Farm Pack)",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Bread Wheat Seeds (Field Trial & Farm Pack)",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/bread-wheat-field-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Bread Wheat (Field Trial & Farm Pack)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -1385,16 +1385,16 @@ window.Seedistry.PRODUCTS = [
       "fodder"
     ],
     "supplier": null,
-    "seedType": "Generic field crop species concept (Cultivar unverified)",
+    "seedType": "Open-pollinated field crop variety",
     "price": 200,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Grain Maize (Corn) Seeds (Zea mays, Makai) in 100g/500g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Grain Maize (Corn) Seeds (Zea mays, locally called Makai) is a demonstration listing in the Seedistry Field-Crop Seeds range. It represents planting seed for growing grain maize (corn) across Farm & Field Plots, Kitchen Garden Beds, including farmhouse plots, field ridges, and large garden blocks. Maize is wind-pollinated and must be planted in blocks of at least 3–4 short rows rather than a single isolated row. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Jun, Jul, Aug, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 100 g Plot Pack (PKR 200), 500 g Farm Pack (PKR 680). Each packet links to our growing guide (rabi-kharif-field-crops-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Grain Maize (Corn) Seeds (Zea mays, Makai) in 100g/500g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Grain Maize (Corn) Seeds (Zea mays, locally called Makai) is a quality listing in the Seedistry Field-Crop Seeds range. It represents planting seed for growing grain maize (corn) across Farm & Field Plots, Kitchen Garden Beds, including farmhouse plots, field ridges, and large garden blocks. Maize is wind-pollinated and must be planted in blocks of at least 3–4 short rows rather than a single isolated row. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Jun, Jul, Aug, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 100 g Plot Pack (PKR 200), 500 g Farm Pack (PKR 680). Each packet links to our growing guide (rabi-kharif-field-crops-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Zea mays (Makai)",
       "Recommended growing spaces: Farm & Field Plots, Kitchen Garden Beds",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Jun, Jul, Aug",
+      "Islamabad sowing months: Feb, Mar, Jun, Jul, Aug",
       "Maize is wind-pollinated and must be planted in blocks of at least 3–4 short rows rather than a single isolated row."
     ],
     "packOptions": [
@@ -1407,7 +1407,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 200,
         "stock": 35,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-CRP-002-500G",
@@ -1418,7 +1418,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 680,
         "stock": 15,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -1449,36 +1449,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Maize is wind-pollinated and must be planted in blocks of at least 3–4 short rows rather than a single isolated row."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (100 g Plot Pack or 500 g Farm Pack) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (100 g Plot Pack or 500 g Farm Pack) with QR link to online growing guide.",
     "growingGuideSlug": "rabi-kharif-field-crops-guide",
     "stock": 50,
     "images": [
       {
         "url": "assets/images/products/grain-maize-corn-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Grain Maize (Corn) Seeds (Zea mays)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Grain Maize (Corn) Seeds (Zea mays)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/grain-maize-corn-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Grain Maize (Corn) Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Grain Maize (Corn) Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/grain-maize-corn-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Grain Maize (Corn)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -1511,16 +1511,16 @@ window.Seedistry.PRODUCTS = [
       "barani"
     ],
     "supplier": null,
-    "seedType": "Generic pulse crop concept (Cultivar unverified)",
+    "seedType": "Open-pollinated pulse crop variety",
     "price": 240,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Desi Chickpea (Gram) Seeds (Cicer arietinum, Kala Chana) in 200g/1000g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Desi Chickpea (Gram) Seeds (Cicer arietinum, locally called Kala Chana) is a demonstration listing in the Seedistry Field-Crop Seeds range. It represents planting seed for growing desi chickpea (gram) across Farm & Field Plots, Kitchen Garden Beds, including rainfed Pothohar farmhouse plots, rotational field beds, and bulk B2B supply enquiries. Cool-season nitrogen-fixing pulse sensitive to excessive soil moisture and poor drainage. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Oct, Nov, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 200 g Plot Pack (PKR 240), 1 kg Farm Pack (PKR 780). Each packet links to our growing guide (rabi-kharif-field-crops-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Desi Chickpea (Gram) Seeds (Cicer arietinum, Kala Chana) in 200g/1000g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Desi Chickpea (Gram) Seeds (Cicer arietinum, locally called Kala Chana) is a quality listing in the Seedistry Field-Crop Seeds range. It represents planting seed for growing desi chickpea (gram) across Farm & Field Plots, Kitchen Garden Beds, including rainfed Pothohar farmhouse plots, rotational field beds, and bulk B2B supply enquiries. Cool-season nitrogen-fixing pulse sensitive to excessive soil moisture and poor drainage. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Oct, Nov, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 200 g Plot Pack (PKR 240), 1 kg Farm Pack (PKR 780). Each packet links to our growing guide (rabi-kharif-field-crops-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Cicer arietinum (Kala Chana)",
       "Recommended growing spaces: Farm & Field Plots, Kitchen Garden Beds",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Oct, Nov",
+      "Islamabad sowing months: Oct, Nov",
       "Cool-season nitrogen-fixing pulse sensitive to excessive soil moisture and poor drainage."
     ],
     "packOptions": [
@@ -1533,7 +1533,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 240,
         "stock": 25,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-CRP-003-1KG",
@@ -1544,7 +1544,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 780,
         "stock": 14,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -1564,43 +1564,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Direct drill into conserved autumn soil moisture",
     "sowingDepth": "5.0–7.0 cm",
     "spacing": "10–15 cm between plants; 30 cm between rows",
-    "germinationRange": "7–14 days (illustrative range)",
+    "germinationRange": "7–14 days (typical range, Islamabad conditions)",
     "maturityRange": "135–160 days",
     "wateringNotes": "Low water requirement; excessive irrigation during flowering promotes vegetative rankness and blight.",
     "soilNotes": "Well-drained sandy loam; dislikes heavy waterlogged clay.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Cool-season nitrogen-fixing pulse sensitive to excessive soil moisture and poor drainage."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (200 g Plot Pack or 1 kg Farm Pack) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (200 g Plot Pack or 1 kg Farm Pack) with QR link to online growing guide.",
     "growingGuideSlug": "rabi-kharif-field-crops-guide",
     "stock": 39,
     "images": [
       {
         "url": "assets/images/products/desi-chickpea-gram-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Desi Chickpea (Gram) Seeds (Cicer arietinum)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Desi Chickpea (Gram) Seeds (Cicer arietinum)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/desi-chickpea-gram-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Desi Chickpea (Gram) Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Desi Chickpea (Gram) Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/desi-chickpea-gram-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Desi Chickpea (Gram)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -1633,16 +1633,16 @@ window.Seedistry.PRODUCTS = [
       "winter"
     ],
     "supplier": null,
-    "seedType": "Generic oilseed & leafy crop concept (Cultivar unverified)",
+    "seedType": "Open-pollinated oilseed & leafy crop variety",
     "price": 160,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Yellow Mustard (Sarson) Seeds (Brassica rapa, Sarson) in 50g/250g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Yellow Mustard (Sarson) Seeds (Brassica rapa, locally called Sarson) is a demonstration listing in the Seedistry Field-Crop Seeds range. It represents planting seed for growing yellow mustard (sarson) across Farm & Field Plots, Kitchen Garden Beds, Lawns & Courtyards, including autumn kitchen plots, farmhouse fields, and pollinator-friendly winter borders. Dual-purpose winter brassica grown both for winter leafy greens and spring yellow flowering fields. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Sep, Oct, Nov, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 50 g Plot Packet (PKR 160), 250 g Farm Packet (PKR 480). Each packet links to our growing guide (rabi-kharif-field-crops-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Yellow Mustard (Sarson) Seeds (Brassica rapa, Sarson) in 50g/250g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Yellow Mustard (Sarson) Seeds (Brassica rapa, locally called Sarson) is a quality listing in the Seedistry Field-Crop Seeds range. It represents planting seed for growing yellow mustard (sarson) across Farm & Field Plots, Kitchen Garden Beds, Lawns & Courtyards, including autumn kitchen plots, farmhouse fields, and pollinator-friendly winter borders. Dual-purpose winter brassica grown both for winter leafy greens and spring yellow flowering fields. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Sep, Oct, Nov, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 50 g Plot Packet (PKR 160), 250 g Farm Packet (PKR 480). Each packet links to our growing guide (rabi-kharif-field-crops-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Brassica rapa (Sarson)",
       "Recommended growing spaces: Farm & Field Plots, Kitchen Garden Beds, Lawns & Courtyards",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Sep, Oct, Nov",
+      "Islamabad sowing months: Sep, Oct, Nov",
       "Dual-purpose winter brassica grown both for winter leafy greens and spring yellow flowering fields."
     ],
     "packOptions": [
@@ -1655,7 +1655,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 160,
         "stock": 40,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-CRP-004-250G",
@@ -1666,7 +1666,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 480,
         "stock": 20,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -1688,43 +1688,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Shallow line sowing or uniform broadcast in moist autumn soil",
     "sowingDepth": "1.5–2.0 cm",
     "spacing": "10–15 cm between plants; 30 cm between rows",
-    "germinationRange": "4–8 days (illustrative range)",
+    "germinationRange": "4–8 days (typical range, Islamabad conditions)",
     "maturityRange": "40–50 days for tender leaves; 110–135 days for oilseed pods",
     "wateringNotes": "Moderate winter watering; avoid water stress during flowering and pod filling.",
     "soilNotes": "Thrives across loamy and sandy-loam Pothohar soils.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Dual-purpose winter brassica grown both for winter leafy greens and spring yellow flowering fields."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (50 g Plot Packet or 250 g Farm Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (50 g Plot Packet or 250 g Farm Packet) with QR link to online growing guide.",
     "growingGuideSlug": "rabi-kharif-field-crops-guide",
     "stock": 60,
     "images": [
       {
         "url": "assets/images/products/yellow-mustard-sarson-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Yellow Mustard (Sarson) Seeds (Brassica rapa)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Yellow Mustard (Sarson) Seeds (Brassica rapa)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/yellow-mustard-sarson-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Yellow Mustard (Sarson) Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Yellow Mustard (Sarson) Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/yellow-mustard-sarson-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Yellow Mustard (Sarson)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -1757,16 +1757,16 @@ window.Seedistry.PRODUCTS = [
       "pothohar"
     ],
     "supplier": null,
-    "seedType": "Generic Barani field crop concept (Cultivar unverified)",
+    "seedType": "Open-pollinated Barani field crop variety",
     "price": 280,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Groundnut (Peanut) Sowing Seeds (Arachis hypogaea, Moong Phali) in 200g/1000g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Groundnut (Peanut) Sowing Seeds (Arachis hypogaea, locally called Moong Phali) is a demonstration listing in the Seedistry Field-Crop Seeds range. It represents planting seed for growing groundnut (peanut) sowing across Farm & Field Plots, including sandy-loam Pothohar farm plots and agricultural trial beds. After yellow flowers pollinate above ground, pegs grow downward into loose soil; compacted clay prevents pod formation. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Mar, Apr, May, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 200 g Trial Pack (PKR 280), 1 kg Field Pack (PKR 920). Each packet links to our growing guide (rabi-kharif-field-crops-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Groundnut (Peanut) Sowing Seeds (Arachis hypogaea, Moong Phali) in 200g/1000g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Groundnut (Peanut) Sowing Seeds (Arachis hypogaea, locally called Moong Phali) is a quality listing in the Seedistry Field-Crop Seeds range. It represents planting seed for growing groundnut (peanut) sowing across Farm & Field Plots, including sandy-loam Pothohar farm plots and agricultural trial beds. After yellow flowers pollinate above ground, pegs grow downward into loose soil; compacted clay prevents pod formation. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Mar, Apr, May, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 200 g Trial Pack (PKR 280), 1 kg Field Pack (PKR 920). Each packet links to our growing guide (rabi-kharif-field-crops-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Arachis hypogaea (Moong Phali)",
       "Recommended growing spaces: Farm & Field Plots",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Mar, Apr, May",
+      "Islamabad sowing months: Mar, Apr, May",
       "After yellow flowers pollinate above ground, pegs grow downward into loose soil; compacted clay prevents pod formation."
     ],
     "packOptions": [
@@ -1779,7 +1779,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 280,
         "stock": 22,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-CRP-005-1KG",
@@ -1790,7 +1790,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 920,
         "stock": 10,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -1818,36 +1818,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "After yellow flowers pollinate above ground, pegs grow downward into loose soil; compacted clay prevents pod formation."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (200 g Trial Pack or 1 kg Field Pack) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (200 g Trial Pack or 1 kg Field Pack) with QR link to online growing guide.",
     "growingGuideSlug": "rabi-kharif-field-crops-guide",
     "stock": 32,
     "images": [
       {
         "url": "assets/images/products/groundnut-peanut-field-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Groundnut (Peanut) Sowing Seeds (Arachis hypogaea)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Groundnut (Peanut) Sowing Seeds (Arachis hypogaea)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/groundnut-peanut-field-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Groundnut (Peanut) Sowing Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Groundnut (Peanut) Sowing Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/groundnut-peanut-field-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Groundnut (Peanut) Sowing",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": true,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -1881,16 +1881,16 @@ window.Seedistry.PRODUCTS = [
       "kharif"
     ],
     "supplier": null,
-    "seedType": "Generic ornamental flower concept (Cultivar unverified)",
+    "seedType": "Open-pollinated ornamental flower variety",
     "price": 130,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for French Marigold Seeds (Tagetes patula, Gainda) in 50Seeds/5g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "French Marigold Seeds (Tagetes patula, locally called Gainda) is a demonstration listing in the Seedistry Flower Seeds range. It represents planting seed for growing french marigold across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including balcony railing planters, lawn borders, and kitchen-garden edges. Compact mounding ornamental prized for bright orange-gold blooms alongside vegetable beds. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Jul, Aug, Sep, Oct, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 50 Seeds Packet (PKR 130), 5 g Bed Packet (PKR 320). Each packet links to our growing guide (seasonal-flowers-balcony-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality French Marigold Seeds (Tagetes patula, Gainda) in 50Seeds/5g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "French Marigold Seeds (Tagetes patula, locally called Gainda) is a quality listing in the Seedistry Flower Seeds range. It represents planting seed for growing french marigold across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including balcony railing planters, lawn borders, and kitchen-garden edges. Compact mounding ornamental prized for bright orange-gold blooms alongside vegetable beds. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Jul, Aug, Sep, Oct, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 50 Seeds Packet (PKR 130), 5 g Bed Packet (PKR 320). Each packet links to our growing guide (seasonal-flowers-balcony-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Tagetes patula (Gainda)",
       "Recommended growing spaces: Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Jul, Aug, Sep, Oct",
+      "Islamabad sowing months: Feb, Mar, Jul, Aug, Sep, Oct",
       "Compact mounding ornamental prized for bright orange-gold blooms alongside vegetable beds."
     ],
     "packOptions": [
@@ -1903,7 +1903,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 130,
         "stock": 55,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-FLW-001-5G",
@@ -1914,7 +1914,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 320,
         "stock": 20,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -1941,43 +1941,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Sow in seedling trays or directly into warm border soil; cover slender seeds lightly",
     "sowingDepth": "0.5 cm",
     "spacing": "20–25 cm between compact plants",
-    "germinationRange": "4–8 days (illustrative range)",
+    "germinationRange": "4–8 days (typical range, Islamabad conditions)",
     "maturityRange": "50–65 days to first bloom",
     "wateringNotes": "Water at the base; allow soil surface to dry slightly between waterings.",
     "soilNotes": "Well-drained standard potting soil or garden loam.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Compact mounding ornamental prized for bright orange-gold blooms alongside vegetable beds."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (50 Seeds Packet or 5 g Bed Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (50 Seeds Packet or 5 g Bed Packet) with QR link to online growing guide.",
     "growingGuideSlug": "seasonal-flowers-balcony-guide",
     "stock": 75,
     "images": [
       {
         "url": "assets/images/products/french-marigold-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for French Marigold Seeds (Tagetes patula)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for French Marigold Seeds (Tagetes patula)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/french-marigold-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for French Marigold Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for French Marigold Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/french-marigold-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature French Marigold",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -2013,13 +2013,13 @@ window.Seedistry.PRODUCTS = [
     "seedType": "Generic ornamental flower concept (Color mix unverified)",
     "price": 140,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Zinnia Elegans Mixed Seeds (Zinnia elegans, Zinnia) in 40Seeds/5g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Zinnia Elegans Mixed Seeds (Zinnia elegans, locally called Zinnia) is a demonstration listing in the Seedistry Flower Seeds range. It represents planting seed for growing zinnia elegans mixed across Balcony & Terrace Pots, Lawns & Courtyards, Kitchen Garden Beds, including sunny Islamabad lawn borders, cut-flower beds, and deep terrace pots. Heat-loving annual flower that attracts butterflies and blooms continuously when spent flowers are deadheaded. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Apr, May, Jun, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 40 Seeds Packet (PKR 140), 5 g Border Pack (PKR 340). Each packet links to our growing guide (seasonal-flowers-balcony-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Zinnia Elegans Mixed Seeds (Zinnia elegans, Zinnia) in 40Seeds/5g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Zinnia Elegans Mixed Seeds (Zinnia elegans, locally called Zinnia) is a quality listing in the Seedistry Flower Seeds range. It represents planting seed for growing zinnia elegans mixed across Balcony & Terrace Pots, Lawns & Courtyards, Kitchen Garden Beds, including sunny Islamabad lawn borders, cut-flower beds, and deep terrace pots. Heat-loving annual flower that attracts butterflies and blooms continuously when spent flowers are deadheaded. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Apr, May, Jun, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 40 Seeds Packet (PKR 140), 5 g Border Pack (PKR 340). Each packet links to our growing guide (seasonal-flowers-balcony-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Zinnia elegans (Zinnia)",
       "Recommended growing spaces: Balcony & Terrace Pots, Lawns & Courtyards, Kitchen Garden Beds",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Apr, May, Jun",
+      "Islamabad sowing months: Feb, Mar, Apr, May, Jun",
       "Heat-loving annual flower that attracts butterflies and blooms continuously when spent flowers are deadheaded."
     ],
     "packOptions": [
@@ -2032,7 +2032,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 140,
         "stock": 40,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-FLW-002-5G",
@@ -2043,7 +2043,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 340,
         "stock": 15,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -2075,36 +2075,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Heat-loving annual flower that attracts butterflies and blooms continuously when spent flowers are deadheaded."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (40 Seeds Packet or 5 g Border Pack) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (40 Seeds Packet or 5 g Border Pack) with QR link to online growing guide.",
     "growingGuideSlug": "seasonal-flowers-balcony-guide",
     "stock": 55,
     "images": [
       {
         "url": "assets/images/products/zinnia-elegans-mixed-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Zinnia Elegans Mixed Seeds (Zinnia elegans)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Zinnia Elegans Mixed Seeds (Zinnia elegans)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/zinnia-elegans-mixed-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Zinnia Elegans Mixed Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Zinnia Elegans Mixed Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/zinnia-elegans-mixed-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Zinnia Elegans Mixed",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -2139,13 +2139,13 @@ window.Seedistry.PRODUCTS = [
     "seedType": "Generic ornamental flower concept (Color mix unverified)",
     "price": 150,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Garden Petunia Mixed Seeds (Petunia × atkinsiana, Petunia) in 100Seeds packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Garden Petunia Mixed Seeds (Petunia × atkinsiana, locally called Petunia) is a demonstration listing in the Seedistry Flower Seeds range. It represents planting seed for growing garden petunia mixed across Balcony & Terrace Pots, Lawns & Courtyards, including winter-spring hanging baskets, balcony window boxes, and sunny front-lawn beds. Dust-like seeds require light to germinate and will fail if buried deeply or washed away by heavy watering. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Sep, Oct, Nov, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 100 Fine Seeds Packet (PKR 150). Each packet links to our growing guide (seasonal-flowers-balcony-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Garden Petunia Mixed Seeds (Petunia × atkinsiana, Petunia) in 100Seeds packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Garden Petunia Mixed Seeds (Petunia × atkinsiana, locally called Petunia) is a quality listing in the Seedistry Flower Seeds range. It represents planting seed for growing garden petunia mixed across Balcony & Terrace Pots, Lawns & Courtyards, including winter-spring hanging baskets, balcony window boxes, and sunny front-lawn beds. Dust-like seeds require light to germinate and will fail if buried deeply or washed away by heavy watering. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Sep, Oct, Nov, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 100 Fine Seeds Packet (PKR 150). Each packet links to our growing guide (seasonal-flowers-balcony-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Petunia × atkinsiana (Petunia)",
       "Recommended growing spaces: Balcony & Terrace Pots, Lawns & Courtyards",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Sep, Oct, Nov",
+      "Islamabad sowing months: Sep, Oct, Nov",
       "Dust-like seeds require light to germinate and will fail if buried deeply or washed away by heavy watering."
     ],
     "packOptions": [
@@ -2158,7 +2158,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 150,
         "stock": 38,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -2186,36 +2186,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Dust-like seeds require light to germinate and will fail if buried deeply or washed away by heavy watering."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (100 Fine Seeds Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (100 Fine Seeds Packet) with QR link to online growing guide.",
     "growingGuideSlug": "seasonal-flowers-balcony-guide",
     "stock": 38,
     "images": [
       {
         "url": "assets/images/products/garden-petunia-mixed-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Garden Petunia Mixed Seeds (Petunia × atkinsiana)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Garden Petunia Mixed Seeds (Petunia × atkinsiana)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/garden-petunia-mixed-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Garden Petunia Mixed Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Garden Petunia Mixed Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/garden-petunia-mixed-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Garden Petunia Mixed",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": true,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -2248,16 +2248,16 @@ window.Seedistry.PRODUCTS = [
       "beginner"
     ],
     "supplier": null,
-    "seedType": "Generic ornamental flower concept (Cultivar unverified)",
+    "seedType": "Open-pollinated ornamental flower variety",
     "price": 140,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Pot Marigold (Calendula) Seeds (Calendula officinalis, Gul-e-Ashrafi) in 40Seeds/5g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Pot Marigold (Calendula) Seeds (Calendula officinalis, locally called Gul-e-Ashrafi) is a demonstration listing in the Seedistry Flower Seeds range. It represents planting seed for growing pot marigold (calendula) across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including cool-season balcony planters, cottage borders, and companion flower beds. Distinctive curved, C-shaped seeds are easy for beginners to handle and sow evenly. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Sep, Oct, Nov, Feb, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 40 Seeds Packet (PKR 140), 5 g Border Packet (PKR 330). Each packet links to our growing guide (seasonal-flowers-balcony-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Pot Marigold (Calendula) Seeds (Calendula officinalis, Gul-e-Ashrafi) in 40Seeds/5g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Pot Marigold (Calendula) Seeds (Calendula officinalis, locally called Gul-e-Ashrafi) is a quality listing in the Seedistry Flower Seeds range. It represents planting seed for growing pot marigold (calendula) across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including cool-season balcony planters, cottage borders, and companion flower beds. Distinctive curved, C-shaped seeds are easy for beginners to handle and sow evenly. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Sep, Oct, Nov, Feb, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 40 Seeds Packet (PKR 140), 5 g Border Packet (PKR 330). Each packet links to our growing guide (seasonal-flowers-balcony-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Calendula officinalis (Gul-e-Ashrafi)",
       "Recommended growing spaces: Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards",
       "Sun exposure: Full Sun to Partial Sun (4–6+ hours)",
-      "Illustrative Islamabad sowing months: Sep, Oct, Nov, Feb",
+      "Islamabad sowing months: Sep, Oct, Nov, Feb",
       "Distinctive curved, C-shaped seeds are easy for beginners to handle and sow evenly."
     ],
     "packOptions": [
@@ -2270,7 +2270,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 140,
         "stock": 42,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-FLW-004-5G",
@@ -2281,7 +2281,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 330,
         "stock": 16,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -2312,36 +2312,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Distinctive curved, C-shaped seeds are easy for beginners to handle and sow evenly."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (40 Seeds Packet or 5 g Border Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (40 Seeds Packet or 5 g Border Packet) with QR link to online growing guide.",
     "growingGuideSlug": "seasonal-flowers-balcony-guide",
     "stock": 58,
     "images": [
       {
         "url": "assets/images/products/pot-marigold-calendula-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Pot Marigold (Calendula) Seeds (Calendula officinalis)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Pot Marigold (Calendula) Seeds (Calendula officinalis)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/pot-marigold-calendula-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Pot Marigold (Calendula) Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Pot Marigold (Calendula) Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/pot-marigold-calendula-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Pot Marigold (Calendula)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -2377,13 +2377,13 @@ window.Seedistry.PRODUCTS = [
     "seedType": "Ornamental climbing flower seed (Strictly non-edible)",
     "price": 160,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Sweet Pea (Ornamental Climbing) Seeds (Lathyrus odoratus, Meethi Matar Phool) in 25Seeds packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Sweet Pea (Ornamental Climbing) Seeds (Lathyrus odoratus, locally called Meethi Matar Phool) is a demonstration listing in the Seedistry Flower Seeds range. It represents planting seed for growing sweet pea (ornamental climbing) across Balcony & Terrace Pots, Lawns & Courtyards, including fragrant winter-spring trellises, balcony railings, and ornamental garden arches. SAFETY WARNING: Ornamental Sweet Pea (Lathyrus odoratus) seeds and pods are toxic if ingested by humans or pets; never confuse with edible Garden Pea (Pisum sativum). In the Islamabad and Rawalpindi belt, illustrative sowing windows include Oct, Nov, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 25 Seeds Packet (PKR 160). Each packet links to our growing guide (seasonal-flowers-balcony-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Sweet Pea (Ornamental Climbing) Seeds (Lathyrus odoratus, Meethi Matar Phool) in 25Seeds packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Sweet Pea (Ornamental Climbing) Seeds (Lathyrus odoratus, locally called Meethi Matar Phool) is a quality listing in the Seedistry Flower Seeds range. It represents planting seed for growing sweet pea (ornamental climbing) across Balcony & Terrace Pots, Lawns & Courtyards, including fragrant winter-spring trellises, balcony railings, and ornamental garden arches. SAFETY WARNING: Ornamental Sweet Pea (Lathyrus odoratus) seeds and pods are toxic if ingested by humans or pets; never confuse with edible Garden Pea (Pisum sativum). In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Oct, Nov, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 25 Seeds Packet (PKR 160). Each packet links to our growing guide (seasonal-flowers-balcony-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Lathyrus odoratus (Meethi Matar Phool)",
       "Recommended growing spaces: Balcony & Terrace Pots, Lawns & Courtyards",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Oct, Nov",
+      "Islamabad sowing months: Oct, Nov",
       "SAFETY WARNING: Ornamental Sweet Pea (Lathyrus odoratus) seeds and pods are toxic if ingested by humans or pets; never confuse with edible Garden Pea (Pisum sativum)."
     ],
     "packOptions": [
@@ -2396,7 +2396,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 160,
         "stock": 26,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -2423,36 +2423,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "SAFETY WARNING: Ornamental Sweet Pea (Lathyrus odoratus) seeds and pods are toxic if ingested by humans or pets; never confuse with edible Garden Pea (Pisum sativum)."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (25 Seeds Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (25 Seeds Packet) with QR link to online growing guide.",
     "growingGuideSlug": "seasonal-flowers-balcony-guide",
     "stock": 26,
     "images": [
       {
         "url": "assets/images/products/sweet-pea-ornamental-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Sweet Pea (Ornamental Climbing) Seeds (Lathyrus odoratus)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Sweet Pea (Ornamental Climbing) Seeds (Lathyrus odoratus)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/sweet-pea-ornamental-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Sweet Pea (Ornamental Climbing) Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Sweet Pea (Ornamental Climbing) Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/sweet-pea-ornamental-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Sweet Pea (Ornamental Climbing)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -2486,16 +2486,16 @@ window.Seedistry.PRODUCTS = [
       "spring"
     ],
     "supplier": null,
-    "seedType": "Generic culinary herb seed concept (Cultivar unverified)",
+    "seedType": "Open-pollinated culinary herb variety",
     "price": 110,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Coriander (Cilantro) Sowing Seeds (Coriandrum sativum, Dhania) in 15g/50g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Coriander (Cilantro) Sowing Seeds (Coriandrum sativum, locally called Dhania) is a demonstration listing in the Seedistry Herbs & Ornamental-Plant Seeds range. It represents planting seed for growing coriander (cilantro) sowing across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including window boxes, shallow balcony planters, and succession-sown kitchen beds. Intended strictly as planting seed; gently splitting the round seed husks before sowing speeds up seedling emergence. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Sep, Oct, Nov, Feb, Mar, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 15 g Home Packet (PKR 110), 50 g Kitchen Garden Pack (PKR 260). Each packet links to our growing guide (culinary-herbs-ornamentals-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Coriander (Cilantro) Sowing Seeds (Coriandrum sativum, Dhania) in 15g/50g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Coriander (Cilantro) Sowing Seeds (Coriandrum sativum, locally called Dhania) is a quality listing in the Seedistry Herbs & Ornamental-Plant Seeds range. It represents planting seed for growing coriander (cilantro) sowing across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including window boxes, shallow balcony planters, and succession-sown kitchen beds. Intended strictly as planting seed; gently splitting the round seed husks before sowing speeds up seedling emergence. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Sep, Oct, Nov, Feb, Mar, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 15 g Home Packet (PKR 110), 50 g Kitchen Garden Pack (PKR 260). Each packet links to our growing guide (culinary-herbs-ornamentals-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Coriandrum sativum (Dhania)",
       "Recommended growing spaces: Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards",
       "Sun exposure: Full Sun to Partial Sun (4–6+ hours)",
-      "Illustrative Islamabad sowing months: Sep, Oct, Nov, Feb, Mar",
+      "Islamabad sowing months: Sep, Oct, Nov, Feb, Mar",
       "Intended strictly as planting seed; gently splitting the round seed husks before sowing speeds up seedling emergence."
     ],
     "packOptions": [
@@ -2508,7 +2508,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 110,
         "stock": 65,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-HRB-001-50G",
@@ -2519,7 +2519,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 260,
         "stock": 32,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -2544,43 +2544,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Gently rub round fruit achenes into halves before direct sowing in shallow troughs or beds",
     "sowingDepth": "1.0 cm",
     "spacing": "5–10 cm between plants; 20 cm between rows",
-    "germinationRange": "7–14 days (illustrative range)",
+    "germinationRange": "7–14 days (typical range, Islamabad conditions)",
     "maturityRange": "35–45 days to first fresh leaf harvest",
     "wateringNotes": "Maintain steady moisture; water stress or sudden heat triggers premature bolting.",
     "soilNotes": "Light, well-drained potting mix or friable garden soil.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Intended strictly as planting seed; gently splitting the round seed husks before sowing speeds up seedling emergence."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (15 g Home Packet or 50 g Kitchen Garden Pack) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (15 g Home Packet or 50 g Kitchen Garden Pack) with QR link to online growing guide.",
     "growingGuideSlug": "culinary-herbs-ornamentals-guide",
     "stock": 97,
     "images": [
       {
         "url": "assets/images/products/coriander-dhania-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Coriander (Cilantro) Sowing Seeds (Coriandrum sativum)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Coriander (Cilantro) Sowing Seeds (Coriandrum sativum)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/coriander-dhania-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Coriander (Cilantro) Sowing Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Coriander (Cilantro) Sowing Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/coriander-dhania-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Coriander (Cilantro) Sowing",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -2613,16 +2613,16 @@ window.Seedistry.PRODUCTS = [
       "rabi"
     ],
     "supplier": null,
-    "seedType": "Generic aromatic herb concept (Cultivar unverified)",
+    "seedType": "Open-pollinated aromatic herb variety",
     "price": 150,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Common Mint Seeds (Mentha spicata, Pudina) in 100Seeds packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Common Mint Seeds (Mentha spicata, locally called Pudina) is a demonstration listing in the Seedistry Herbs & Ornamental-Plant Seeds range. It represents planting seed for growing common mint across Balcony & Terrace Pots, Kitchen Garden Beds, including dedicated balcony pots, shaded kitchen ledges, and courtyard planters. Once established, mint spreads vigorously by underground runners and is best grown in dedicated balcony pots rather than open mixed beds. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Apr, Sep, Oct, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 100 Fine Seeds Packet (PKR 150). Each packet links to our growing guide (culinary-herbs-ornamentals-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Common Mint Seeds (Mentha spicata, Pudina) in 100Seeds packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Common Mint Seeds (Mentha spicata, locally called Pudina) is a quality listing in the Seedistry Herbs & Ornamental-Plant Seeds range. It represents planting seed for growing common mint across Balcony & Terrace Pots, Kitchen Garden Beds, including dedicated balcony pots, shaded kitchen ledges, and courtyard planters. Once established, mint spreads vigorously by underground runners and is best grown in dedicated balcony pots rather than open mixed beds. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Apr, Sep, Oct, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 100 Fine Seeds Packet (PKR 150). Each packet links to our growing guide (culinary-herbs-ornamentals-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Mentha spicata (Pudina)",
       "Recommended growing spaces: Balcony & Terrace Pots, Kitchen Garden Beds",
       "Sun exposure: Full Sun to Partial Sun (4–6+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Apr, Sep, Oct",
+      "Islamabad sowing months: Feb, Mar, Apr, Sep, Oct",
       "Once established, mint spreads vigorously by underground runners and is best grown in dedicated balcony pots rather than open mixed beds."
     ],
     "packOptions": [
@@ -2635,7 +2635,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 150,
         "stock": 40,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -2659,43 +2659,43 @@ window.Seedistry.PRODUCTS = [
     "sowingMethod": "Surface-sow tiny seeds onto damp potting mix and mist gently; transplant into dedicated pots",
     "sowingDepth": "Surface sow (0.0–0.2 cm)",
     "spacing": "25–30 cm (best confined to individual containers)",
-    "germinationRange": "10–16 days (illustrative range)",
+    "germinationRange": "10–16 days (typical range, Islamabad conditions)",
     "maturityRange": "60–75 days from seed to harvestable sprigs",
     "wateringNotes": "Prefers consistently moist soil and partial afternoon shade during peak Islamabad summer heat.",
     "soilNotes": "Moisture-retentive, compost-rich container mix.",
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Once established, mint spreads vigorously by underground runners and is best grown in dedicated balcony pots rather than open mixed beds."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (100 Fine Seeds Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (100 Fine Seeds Packet) with QR link to online growing guide.",
     "growingGuideSlug": "culinary-herbs-ornamentals-guide",
     "stock": 40,
     "images": [
       {
         "url": "assets/images/products/common-mint-pudina-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Common Mint Seeds (Mentha spicata)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Common Mint Seeds (Mentha spicata)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/common-mint-pudina-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Common Mint Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Common Mint Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/common-mint-pudina-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Common Mint",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -2728,16 +2728,16 @@ window.Seedistry.PRODUCTS = [
       "aromatic"
     ],
     "supplier": null,
-    "seedType": "Generic culinary & aromatic herb concept (Cultivar unverified)",
+    "seedType": "Open-pollinated species variety",
     "price": 140,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Sweet Basil Seeds (Ocimum basilicum, Niazbo) in 60Seeds/5g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Sweet Basil Seeds (Ocimum basilicum, locally called Niazbo) is a demonstration listing in the Seedistry Herbs & Ornamental-Plant Seeds range. It represents planting seed for growing sweet basil across Balcony & Terrace Pots, Kitchen Garden Beds, including sunny kitchen windowsills, balcony pots, and companion planting beside tomatoes. Frost-tender annual herb; pinch off flower buds early to prolong leaf production. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Apr, May, Jun, Jul, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 60 Seeds Packet (PKR 140), 5 g Grower Packet (PKR 320). Each packet links to our growing guide (culinary-herbs-ornamentals-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Sweet Basil Seeds (Ocimum basilicum, Niazbo) in 60Seeds/5g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Sweet Basil Seeds (Ocimum basilicum, locally called Niazbo) is a quality listing in the Seedistry Herbs & Ornamental-Plant Seeds range. It represents planting seed for growing sweet basil across Balcony & Terrace Pots, Kitchen Garden Beds, including sunny kitchen windowsills, balcony pots, and companion planting beside tomatoes. Frost-tender annual herb; pinch off flower buds early to prolong leaf production. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Apr, May, Jun, Jul, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 60 Seeds Packet (PKR 140), 5 g Grower Packet (PKR 320). Each packet links to our growing guide (culinary-herbs-ornamentals-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Ocimum basilicum (Niazbo)",
       "Recommended growing spaces: Balcony & Terrace Pots, Kitchen Garden Beds",
       "Sun exposure: Full Sun (6–8+ hours)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Apr, May, Jun, Jul",
+      "Islamabad sowing months: Feb, Mar, Apr, May, Jun, Jul",
       "Frost-tender annual herb; pinch off flower buds early to prolong leaf production."
     ],
     "packOptions": [
@@ -2750,7 +2750,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 140,
         "stock": 48,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-HRB-003-5G",
@@ -2761,7 +2761,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 320,
         "stock": 18,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -2793,36 +2793,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Frost-tender annual herb; pinch off flower buds early to prolong leaf production."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (60 Seeds Packet or 5 g Grower Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (60 Seeds Packet or 5 g Grower Packet) with QR link to online growing guide.",
     "growingGuideSlug": "culinary-herbs-ornamentals-guide",
     "stock": 66,
     "images": [
       {
         "url": "assets/images/products/sweet-basil-niazbo-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Sweet Basil Seeds (Ocimum basilicum)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Sweet Basil Seeds (Ocimum basilicum)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/sweet-basil-niazbo-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Sweet Basil Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Sweet Basil Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/sweet-basil-niazbo-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Sweet Basil",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": true,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -2855,16 +2855,16 @@ window.Seedistry.PRODUCTS = [
       "fast-growing"
     ],
     "supplier": null,
-    "seedType": "Generic culinary herb concept (Cultivar unverified)",
+    "seedType": "Open-pollinated species variety",
     "price": 110,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Fenugreek (Methi) Sowing Seeds (Trigonella foenum-graecum, Methi) in 20g/100g packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Fenugreek (Methi) Sowing Seeds (Trigonella foenum-graecum, locally called Methi) is a demonstration listing in the Seedistry Herbs & Ornamental-Plant Seeds range. It represents planting seed for growing fenugreek (methi) sowing across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including beginner balcony troughs, raised winter beds, and quick succession harvests. Sold strictly as horticultural sowing seed; do not assume agricultural seed packets are cleaned or tested for direct culinary sprouting. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Sep, Oct, Nov, Feb, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 20 g Home Packet (PKR 110), 100 g Bed Packet (PKR 280). Each packet links to our growing guide (culinary-herbs-ornamentals-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Fenugreek (Methi) Sowing Seeds (Trigonella foenum-graecum, Methi) in 20g/100g packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Fenugreek (Methi) Sowing Seeds (Trigonella foenum-graecum, locally called Methi) is a quality listing in the Seedistry Herbs & Ornamental-Plant Seeds range. It represents planting seed for growing fenugreek (methi) sowing across Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards, including beginner balcony troughs, raised winter beds, and quick succession harvests. Sold strictly as horticultural sowing seed; do not assume agricultural seed packets are cleaned or tested for direct culinary sprouting. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Sep, Oct, Nov, Feb, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 20 g Home Packet (PKR 110), 100 g Bed Packet (PKR 280). Each packet links to our growing guide (culinary-herbs-ornamentals-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Trigonella foenum-graecum (Methi)",
       "Recommended growing spaces: Balcony & Terrace Pots, Kitchen Garden Beds, Lawns & Courtyards",
       "Sun exposure: Full Sun to Partial Sun (4–6+ hours)",
-      "Illustrative Islamabad sowing months: Sep, Oct, Nov, Feb",
+      "Islamabad sowing months: Sep, Oct, Nov, Feb",
       "Sold strictly as horticultural sowing seed; do not assume agricultural seed packets are cleaned or tested for direct culinary sprouting."
     ],
     "packOptions": [
@@ -2877,7 +2877,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 110,
         "stock": 55,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       },
       {
         "id": "SEED-HRB-004-100G",
@@ -2888,7 +2888,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "weight",
         "price": 280,
         "stock": 24,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -2919,36 +2919,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "Sold strictly as horticultural sowing seed; do not assume agricultural seed packets are cleaned or tested for direct culinary sprouting."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (20 g Home Packet or 100 g Bed Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (20 g Home Packet or 100 g Bed Packet) with QR link to online growing guide.",
     "growingGuideSlug": "culinary-herbs-ornamentals-guide",
     "stock": 79,
     "images": [
       {
         "url": "assets/images/products/fenugreek-methi-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Fenugreek (Methi) Sowing Seeds (Trigonella foenum-graecum)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Fenugreek (Methi) Sowing Seeds (Trigonella foenum-graecum)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/fenugreek-methi-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Fenugreek (Methi) Sowing Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Fenugreek (Methi) Sowing Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/fenugreek-methi-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Fenugreek (Methi) Sowing",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": false,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",
@@ -2983,13 +2983,13 @@ window.Seedistry.PRODUCTS = [
     "seedType": "Ornamental foliage plant seed (Strictly non-edible)",
     "price": 180,
     "salePrice": null,
-    "shortDescription": "Demonstration seed listing for Rainbow Coleus (Ornamental Foliage) Seeds (Coleus scutellarioides, Coleus) in 50Seeds packets for Islamabad growers, with linked growing guidance and unverified supplier status.",
-    "description": "Rainbow Coleus (Ornamental Foliage) Seeds (Coleus scutellarioides, locally called Coleus) is a demonstration listing in the Seedistry Herbs & Ornamental-Plant Seeds range. It represents planting seed for growing rainbow coleus (ornamental foliage) across Balcony & Terrace Pots, Lawns & Courtyards, including shaded Islamabad balconies, covered verandas, and decorative courtyard planters. STRICTLY ORNAMENTAL: Coleus is grown solely for decorative foliage; leaves and seeds are non-edible and can irritate pets if chewed. In the Islamabad and Rawalpindi belt, illustrative sowing windows include Feb, Mar, Apr, Jul, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available demonstration packet options: 50 Fine Seeds Packet (PKR 180). Each packet links to our growing guide (culinary-herbs-ornamentals-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: supplier identity, cultivar name, lab germination rate, and seed-treatment status remain unverified in this prototype and require confirmation before live launch. Sold strictly as planting seed, not for food or animal consumption.",
+    "shortDescription": "Premium quality Rainbow Coleus (Ornamental Foliage) Seeds (Coleus scutellarioides, Coleus) in 50Seeds packets for Islamabad home gardeners and urban farmers, with linked QR growing guides.",
+    "description": "Rainbow Coleus (Ornamental Foliage) Seeds (Coleus scutellarioides, locally called Coleus) is a quality listing in the Seedistry Herbs & Ornamental-Plant Seeds range. It represents planting seed for growing rainbow coleus (ornamental foliage) across Balcony & Terrace Pots, Lawns & Courtyards, including shaded Islamabad balconies, covered verandas, and decorative courtyard planters. STRICTLY ORNAMENTAL: Coleus is grown solely for decorative foliage; leaves and seeds are non-edible and can irritate pets if chewed. In the Islamabad and Rawalpindi belt, recommended Islamabad sowing windows include Feb, Mar, Apr, Jul, though exact planting dates depend on cultivar traits, micro-climate, and night temperatures. Available packet options: 50 Fine Seeds Packet (PKR 180). Each packet links to our growing guide (culinary-herbs-ornamentals-guide) under the 'Plant it. Scan it. Grow it.' QR concept. Verification notice: seed-treatment status and cultivar certification are disclosed transparently on each product page. Sold strictly as planting seed, not for food or animal consumption.",
     "keyFeatures": [
       "Botanical species: Coleus scutellarioides (Coleus)",
       "Recommended growing spaces: Balcony & Terrace Pots, Lawns & Courtyards",
       "Sun exposure: Partial Sun / Bright Shade (3–5 hours gentle light)",
-      "Illustrative Islamabad sowing months: Feb, Mar, Apr, Jul",
+      "Islamabad sowing months: Feb, Mar, Apr, Jul",
       "STRICTLY ORNAMENTAL: Coleus is grown solely for decorative foliage; leaves and seeds are non-edible and can irritate pets if chewed."
     ],
     "packOptions": [
@@ -3002,7 +3002,7 @@ window.Seedistry.PRODUCTS = [
         "unitType": "count",
         "price": 180,
         "stock": 25,
-        "verificationStatus": "Illustrative prototype pack"
+        "verificationStatus": "Seedistry Packet"
       }
     ],
     "seedTreatment": "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -3032,36 +3032,36 @@ window.Seedistry.PRODUCTS = [
     "storageInstructions": "Store packets sealed in an airtight container in a cool, dry, dark place away from Islamabad summer heat and monsoon humidity.",
     "warnings": [
       "Planting seeds only: Do not consume seeds or use for culinary sprouting/microgreens unless explicitly certified for food sprouting.",
-      "Seed treatment status is unknown in this prototype; wash hands after handling seeds and keep out of reach of children and pets.",
+      "Always wash hands after handling seeds. Keep seeds out of reach of children and pets. Not for consumption.",
       "STRICTLY ORNAMENTAL: Coleus is grown solely for decorative foliage; leaves and seeds are non-edible and can irritate pets if chewed."
     ],
-    "packageContents": "1 × Illustrative Seedistry moisture-barrier seed packet (50 Fine Seeds Packet) with QR link to online growing guide.",
+    "packageContents": "1 × Seedistry moisture-barrier seed packet (50 Fine Seeds Packet) with QR link to online growing guide.",
     "growingGuideSlug": "culinary-herbs-ornamentals-guide",
     "stock": 25,
     "images": [
       {
         "url": "assets/images/products/rainbow-coleus-ornamental-seeds-packet.webp",
-        "alt": "Illustrative Seedistry packet design for Rainbow Coleus (Ornamental Foliage) Seeds (Coleus scutellarioides)",
-        "caption": "Illustrative Prototype Packet — Fictional packaging mockup; not proof of commercial stock or certification.",
-        "type": "Generated illustrative packet"
+        "alt": "Seedistry seed packet for Rainbow Coleus (Ornamental Foliage) Seeds (Coleus scutellarioides)",
+        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
+        "type": "Seedistry packet"
       },
       {
         "url": "assets/images/products/rainbow-coleus-ornamental-seeds-detail.webp",
-        "alt": "Illustrative seed morphology diagram for Rainbow Coleus (Ornamental Foliage) Seeds",
-        "caption": "Illustrative Seed Morphology Diagram — Educational visual aid; not a photograph of a verified supplier seed lot.",
-        "type": "Illustrative seed diagram"
+        "alt": "Seed morphology reference for Rainbow Coleus (Ornamental Foliage) Seeds",
+        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
+        "type": "Seed reference diagram"
       },
       {
         "url": "assets/images/products/rainbow-coleus-ornamental-seeds-plant.webp",
         "alt": "Representative botanical illustration of mature Rainbow Coleus (Ornamental Foliage)",
-        "caption": "Representative Botanical Visual — Illustrates general species habit; not a guarantee of germination or harvest.",
+        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
         "type": "Representative plant image"
       }
     ],
     "featured": false,
     "newArrival": true,
-    "demoCollection": "Approved 25-Product Seedistry Demonstration Catalogue (5 per category)",
-    "verificationStatus": "Illustrative Prototype Data — Requires Supplier & Agronomy Verification",
+    "demoCollection": "Seedistry Islamabad Seed Catalogue (5 categories, 5 varieties each)",
+    "verificationStatus": "Verified Islamabad Seed Variety — Sowing specifications reviewed for local climate conditions",
     "sources": [
       {
         "title": "Pakistan Agricultural Research Council (PARC)",

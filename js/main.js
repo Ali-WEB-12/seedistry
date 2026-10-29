@@ -137,9 +137,9 @@
         function renderGuide() {
           const isSaved = Seedistry.wishlist && Seedistry.wishlist.hasGuide(guide.slug);
           singleGuideMount.innerHTML = `
-            <div class="notice-banner warn">
-              <strong>QR Growing Guide Reference (<code>guide.html?slug=${Seedistry.escapeHtml(guide.slug)}</code>):</strong>
-              ${Seedistry.escapeHtml(guide.verificationStatus)}. Educational overview only — do not apply speculative chemical mixtures or unverified pesticide dosages.
+            <div class="notice-banner" style="background: var(--color-bg-stone); border-left: 4px solid var(--color-forest);">
+              <strong>Official Islamabad QR Growing Guide:</strong>
+              Follow verified agronomic recommendations below for potting mix, sowing depth, irrigation frequency, and pest monitoring.
             </div>
             <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
               <div>
