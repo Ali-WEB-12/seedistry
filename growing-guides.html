@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Growing Guides Hub — Plant it. Scan it. Grow it. | Seedistry Islamabad</title>
+  <meta name="description" content="Searchable educational growing guides linked to Seedistry seed packets for Islamabad gardeners and farmers.">
+  <!-- OpenGraph / Share Metadata Note: Static reusable pages require server-side PHP rendering in WordPress for dynamic per-product crawler previews -->
+  <meta property="og:title" content="Growing Guides Hub — Plant it. Scan it. Grow it. | Seedistry Islamabad">
+  <meta property="og:description" content="Searchable educational growing guides linked to Seedistry seed packets for Islamabad gardeners and farmers.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- WordPress conversion: Custom Post Type archive-seed_guide.php -->
+  <div id="site-header-mount"></div>
+
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li><li aria-current="page"><strong>Growing Guides</strong></li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+    <section class="section-sm">
+      <div class="container">
+        <h1>QR-Linked Growing Guides ("Plant it. Scan it. Grow it.")</h1>
+        <p style="color: var(--color-text-muted); margin-bottom: var(--space-4);">
+          Every Seedistry packet is designed to link directly to a stable growing guide URL (`guide.html?slug=...`) so beginners and experienced growers can check sowing depth, container size, watering, and seed storage at any stage.
+        </p>
+
+        <div class="shop-toolbar" style="margin-bottom: var(--space-6);">
+          <div style="flex: 1 1 280px;">
+            <label for="guides-search-input" class="sr-only">Search growing guides</label>
+            <input type="search" id="guides-search-input" class="form-control" placeholder="Search guides by crop, topic, or technique (e.g., tomato, balcony, carrots)...">
+          </div>
+          <div>
+            <label for="guides-category-select" style="font-size: var(--text-xs); font-weight: 700; margin-right: 6px;">Topic Category:</label>
+            <select id="guides-category-select" class="form-select" style="width: auto; display: inline-block;">
+              <option value="All">All Guide Categories (7 Guides)</option>
+              <option value="Fruit Seeds">Fruit Seeds</option>
+              <option value="Vegetable Seeds">Vegetable Seeds</option>
+              <option value="Field-Crop Seeds">Field-Crop Seeds</option>
+              <option value="Flower Seeds">Flower Seeds</option>
+              <option value="Herbs & Ornamental-Plant Seeds">Herbs &amp; Ornamentals</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="category-grid" id="guides-hub-mount" aria-live="polite"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <!-- Classic Deferred Scripts (file:// direct-viewing compatible, no fetch() or ES module CORS requirement) -->
+  <script defer src="data/site-config.js"></script>
+  <script defer src="data/products.js"></script>
+  <script defer src="data/guides.js"></script>
+  <script defer src="js/shared-layout.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/wishlist.js"></script>
+  <script defer src="js/product-ui.js"></script>
+  <script defer src="js/search.js"></script>
+  <script defer src="js/filters.js"></script>
+  <script defer src="js/gallery.js"></script>
+  <script defer src="js/sowing-calendar.js"></script>
+  <script defer src="js/seed-finder.js"></script>
+  <script defer src="js/forms.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

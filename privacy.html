@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Privacy Policy (Draft Prototype Notice) — Seedistry Islamabad</title>
+  <meta name="description" content="Prototype localStorage disclosure and draft privacy policy for Seedistry.">
+  <!-- OpenGraph / Share Metadata Note: Static reusable pages require server-side PHP rendering in WordPress for dynamic per-product crawler previews -->
+  <meta property="og:title" content="Privacy Policy (Draft Prototype Notice) — Seedistry Islamabad">
+  <meta property="og:description" content="Prototype localStorage disclosure and draft privacy policy for Seedistry.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- WordPress conversion: privacy-policy.php -->
+  <div id="site-header-mount"></div>
+
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li><li aria-current="page"><strong>Privacy Notice</strong></li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+    <section class="section-sm">
+      <div class="container-narrow">
+        <span class="badge badge-draft">Prototype Privacy Notice &amp; Production Draft</span>
+        <h1 style="margin-top: 6px;">Privacy Policy (Prototype &amp; Production Draft)</h1>
+        <div class="spec-table" style="padding: var(--space-6);">
+          <h2>1. How This Front-End Prototype Handles Data</h2>
+          <p>
+            This static HTML/CSS/JS prototype operates entirely inside your web browser with <strong>zero backend server, zero database, and zero live analytics tracking scripts</strong>:
+          </p>
+          <ul>
+            <li><strong>No Personal or Payment Data Stored:</strong> Forms on Contact, Bulk Supply, Starter Kits, and Checkout pages perform client-side validation only and discard input immediately upon completion.</li>
+            <li><strong>Non-Sensitive Browser <code>localStorage</code> Keys Only:</strong> We store only demonstration cart item IDs/quantities (<code>seedistry_cart_v1</code>), wishlist product IDs (<code>seedistry_wishlist_v1</code>), and bookmarked guide slugs (<code>seedistry_guides_v1</code>).</li>
+            <li><strong>One-Click Reset:</strong> You can clear all browser demonstration storage at any time using the "Reset Demo Storage" button in the footer or on the My Account page.</li>
+          </ul>
+
+          <h2 style="margin-top: var(--space-5);">2. Items Requiring Legal &amp; Production Review Before Launch</h2>
+          <p>
+            When migrating to WordPress and WooCommerce on <code>seedistry.store</code>, the production privacy policy must be updated to document WooCommerce order retention, payment gateway processors (Cash on Delivery couriers, JazzCash, Easypaisa, bank transfer, card processors), and cookie consent for planned Google Analytics 4 (GA4) and Meta Pixel tags.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <!-- Classic Deferred Scripts (file:// direct-viewing compatible, no fetch() or ES module CORS requirement) -->
+  <script defer src="data/site-config.js"></script>
+  <script defer src="data/products.js"></script>
+  <script defer src="data/guides.js"></script>
+  <script defer src="js/shared-layout.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/wishlist.js"></script>
+  <script defer src="js/product-ui.js"></script>
+  <script defer src="js/search.js"></script>
+  <script defer src="js/filters.js"></script>
+  <script defer src="js/gallery.js"></script>
+  <script defer src="js/sowing-calendar.js"></script>
+  <script defer src="js/seed-finder.js"></script>
+  <script defer src="js/forms.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

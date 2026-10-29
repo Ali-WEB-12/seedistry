@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Demonstration Checkout — Seedistry Islamabad</title>
+  <meta name="description" content="Test Seedistry's demonstration checkout flow and review planned payment method concepts.">
+  <!-- OpenGraph / Share Metadata Note: Static reusable pages require server-side PHP rendering in WordPress for dynamic per-product crawler previews -->
+  <meta property="og:title" content="Demonstration Checkout — Seedistry Islamabad">
+  <meta property="og:description" content="Test Seedistry's demonstration checkout flow and review planned payment method concepts.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- WooCommerce conversion: replace demonstration checkout -->
+  <div id="site-header-mount"></div>
+
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li><li><a href="cart.html">Shopping Cart</a></li><li aria-current="page"><strong>Demonstration Checkout</strong></li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+    <!-- WooCommerce conversion: replace demonstration checkout with WooCommerce checkout shortcode/block -->
+    <section class="section-sm">
+      <div class="container">
+        <span class="badge badge-draft">Demonstration Checkout Only</span>
+        <h1 style="margin-top: 6px;">Demonstration Checkout</h1>
+        <div class="notice-banner warn">
+          <strong>Do Not Enter Real Personal, Banking, or Card Details:</strong>
+          This screen demonstrates checkout layout and validation only. Use fictional test details (e.g., <em>Test Gardener, Sector F-7 Demo Street</em>). No order is created, no payment is processed, and no address is saved.
+        </div>
+
+        <div class="cart-layout">
+          <form id="demo-checkout-form" class="spec-table" style="padding: var(--space-6);" novalidate>
+            <h2>1. Fictional Customer &amp; Delivery Details (Islamabad Demo)</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3);">
+              <div class="form-group">
+                <label for="chk-name" class="form-label">Fictional Full Name *</label>
+                <input type="text" id="chk-name" class="form-control" placeholder="e.g., Test Grower" data-required="true" aria-describedby="chk-name-err">
+                <div id="chk-name-err" class="form-error">Please enter a fictional test name.</div>
+              </div>
+              <div class="form-group">
+                <label for="chk-email" class="form-label">Fictional Email *</label>
+                <input type="email" id="chk-email" class="form-control" placeholder="demo@example.com" data-required="true" aria-describedby="chk-email-err">
+                <div id="chk-email-err" class="form-error">Please enter a valid fictional email.</div>
+              </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3);">
+              <div class="form-group">
+                <label for="chk-phone" class="form-label">Fictional Mobile Phone (for Courier Coordination) *</label>
+                <input type="tel" id="chk-phone" class="form-control" placeholder="0300-0000000 (Fictional)" data-required="true" aria-describedby="chk-phone-err">
+                <div id="chk-phone-err" class="form-error">Please enter a fictional mobile number (e.g. 0300-1234567).</div>
+              </div>
+              <div class="form-group">
+                <label for="chk-notes" class="form-label">Delivery Notes / Landmark (Optional)</label>
+                <input type="text" id="chk-notes" class="form-control" placeholder="e.g., Near Markaz, gate on left side">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="chk-sector" class="form-label">Fictional Islamabad Sector / Area *</label>
+              <input type="text" id="chk-sector" class="form-control" placeholder="e.g., House 00, Street 0, Sector G-10/2, Islamabad (Fictional)" data-required="true" aria-describedby="chk-sector-err">
+              <div id="chk-sector-err" class="form-error">Please enter a fictional test address line.</div>
+            </div>
+
+            <h2 style="margin-top: var(--space-5);">2. Planned Payment Methods (Pending Integration)</h2>
+            <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-bottom: var(--space-3);">
+              The options below reflect the payment methods proposed in the Seedistry business plan. None collect real account or card credentials in this prototype.
+            </p>
+            <div style="display: flex; flex-direction: column; gap: var(--space-2); margin-bottom: var(--space-5);">
+              <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
+                <span><input type="radio" name="demo_payment" value="cod" checked> <strong>Cash on Delivery (COD — Planned Islamabad Courier Option)</strong></span>
+              </label>
+              <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
+                <span><input type="radio" name="demo_payment" value="jazzcash"> <strong>JazzCash Mobile Wallet</strong> (Planned integration — no wallet number collected in demo)</span>
+              </label>
+              <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
+                <span><input type="radio" name="demo_payment" value="easypaisa"> <strong>Easypaisa Mobile Wallet</strong> (Planned integration — no wallet number collected in demo)</span>
+              </label>
+              <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
+                <span><input type="radio" name="demo_payment" value="bank"> <strong>Direct Bank Transfer</strong> (Planned option — no bank details shown in demo)</span>
+              </label>
+              <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
+                <span><input type="radio" name="demo_payment" value="card"> <strong>Debit / Credit Cards</strong> (Planned WooCommerce gateway — card input fields intentionally omitted for privacy)</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Complete Demonstration Checkout</button>
+            <div id="checkout-completion-banner"></div>
+          </form>
+
+          <aside class="summary-card" aria-label="Checkout summary">
+            <h3>Your Demonstration Order</h3>
+            <div id="checkout-summary-mount" style="margin-top: var(--space-3);"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <!-- Classic Deferred Scripts (file:// direct-viewing compatible, no fetch() or ES module CORS requirement) -->
+  <script defer src="data/site-config.js"></script>
+  <script defer src="data/products.js"></script>
+  <script defer src="data/guides.js"></script>
+  <script defer src="js/shared-layout.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/wishlist.js"></script>
+  <script defer src="js/product-ui.js"></script>
+  <script defer src="js/search.js"></script>
+  <script defer src="js/filters.js"></script>
+  <script defer src="js/gallery.js"></script>
+  <script defer src="js/sowing-calendar.js"></script>
+  <script defer src="js/seed-finder.js"></script>
+  <script defer src="js/forms.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

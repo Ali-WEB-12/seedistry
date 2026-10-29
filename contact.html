@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Contact Seedistry (Demo Validation) — Islamabad Online Seed Store</title>
+  <meta name="description" content="Test Seedistry's accessible contact form validation or find links for B2B bulk seed supply enquiries in Islamabad.">
+  <!-- OpenGraph / Share Metadata Note: Static reusable pages require server-side PHP rendering in WordPress for dynamic per-product crawler previews -->
+  <meta property="og:title" content="Contact Seedistry (Demo Validation) — Islamabad Online Seed Store">
+  <meta property="og:description" content="Test Seedistry's accessible contact form validation or find links for B2B bulk seed supply enquiries in Islamabad.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- WordPress conversion: page-contact.php -->
+  <div id="site-header-mount"></div>
+
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li><li aria-current="page"><strong>Contact</strong></li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+    <section class="section-sm">
+      <div class="container">
+        <h1>Contact &amp; Grower Enquiries (Demonstration)</h1>
+        <div class="notice-banner warn">
+          <strong>Demonstration Contact Screen:</strong> Official business phone numbers, WhatsApp broadcast lines, and physical office/dispatch coordinates require owner confirmation before live publication. This form validates input locally in your browser and never transmits or stores messages.
+        </div>
+
+        <div class="pdp-grid">
+          <div class="spec-table" style="padding: var(--space-6);">
+            <h2>Send a Demonstration Message</h2>
+            <form data-demo-form="contact" novalidate>
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Your Name (Use Fictional Test Name) *</label>
+                <input type="text" id="contact-name" class="form-control" placeholder="e.g., Ayesha Khan (Demo)" data-required="true" aria-describedby="contact-name-err">
+                <div id="contact-name-err" class="form-error">Please enter a test name.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email Address (Fictional Test Email) *</label>
+                <input type="email" id="contact-email" class="form-control" placeholder="test-gardener@example.com" data-required="true" aria-describedby="contact-email-err">
+                <div id="contact-email-err" class="form-error">Please enter a valid fictional email address.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-topic" class="form-label">Enquiry Topic *</label>
+                <select id="contact-topic" class="form-select" data-required="true" aria-describedby="contact-topic-err">
+                  <option value="">Choose a topic...</option>
+                  <option value="seed-selection">Seed Selection &amp; Sowing Window Question</option>
+                  <option value="packet-order">B2C Seed Packet Order Question</option>
+                  <option value="bulk-b2b">B2B Bulk Seed Supply Enquiry</option>
+                  <option value="germination-policy">Draft Germination Promise Feedback</option>
+                </select>
+                <div id="contact-topic-err" class="form-error">Please select an enquiry topic.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-msg" class="form-label">Message *</label>
+                <textarea id="contact-msg" class="form-textarea" rows="4" placeholder="Enter a sample question to test client-side validation..." data-required="true" aria-describedby="contact-msg-err"></textarea>
+                <div id="contact-msg-err" class="form-error">Please enter a sample message.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Validate Demo Enquiry</button>
+              <div class="demo-form-feedback" style="margin-top: var(--space-3);"></div>
+            </form>
+          </div>
+
+          <div>
+            <div class="category-tile" style="margin-bottom: var(--space-4);">
+              <h3>Planned Store Details</h3>
+              <p style="font-size: var(--text-sm);">
+                <strong>Initial Service Area:</strong> Islamabad Capital Territory (with future Phase 3 expansion to Rawalpindi and other cities).<br>
+                <strong>Planned Domain:</strong> <code>seedistry.store</code><br>
+                <strong>Official Email / WhatsApp:</strong> <em>To be confirmed by owner prior to launch</em>
+              </p>
+            </div>
+            <div class="category-tile">
+              <h3>Looking for Bulk Seed Supply?</h3>
+              <p style="font-size: var(--text-sm);">
+                For farm, nursery, or institutional seed volume requests, use our dedicated B2B Bulk Seed Supply form to specify quantities and measurement units.
+              </p>
+              <a href="bulk-business.html" class="btn btn-sm btn-terracotta">Go to Bulk Seed Enquiry →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <!-- Classic Deferred Scripts (file:// direct-viewing compatible, no fetch() or ES module CORS requirement) -->
+  <script defer src="data/site-config.js"></script>
+  <script defer src="data/products.js"></script>
+  <script defer src="data/guides.js"></script>
+  <script defer src="js/shared-layout.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/wishlist.js"></script>
+  <script defer src="js/product-ui.js"></script>
+  <script defer src="js/search.js"></script>
+  <script defer src="js/filters.js"></script>
+  <script defer src="js/gallery.js"></script>
+  <script defer src="js/sowing-calendar.js"></script>
+  <script defer src="js/seed-finder.js"></script>
+  <script defer src="js/forms.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

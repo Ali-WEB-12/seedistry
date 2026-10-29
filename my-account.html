@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>My Account (Demonstration Screen) — Seedistry Islamabad</title>
+  <meta name="description" content="Prototype account screen explaining future WooCommerce customer account integration.">
+  <!-- OpenGraph / Share Metadata Note: Static reusable pages require server-side PHP rendering in WordPress for dynamic per-product crawler previews -->
+  <meta property="og:title" content="My Account (Demonstration Screen) — Seedistry Islamabad">
+  <meta property="og:description" content="Prototype account screen explaining future WooCommerce customer account integration.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- WooCommerce conversion: Account becomes woocommerce/myaccount/my-account.php -->
+  <div id="site-header-mount"></div>
+
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li><li aria-current="page"><strong>My Account (Demo)</strong></li>
+      </ol>
+    </div>
+  </nav>
+  <main id="main-content">
+
+    <!-- WooCommerce conversion: Account becomes woocommerce/myaccount/my-account.php -->
+    <section class="section-sm">
+      <div class="container-narrow">
+        <span class="badge badge-draft">Demonstration Account Screen</span>
+        <h1 style="margin-top: 6px;">My Account (Prototype Overview)</h1>
+        <div class="notice-banner warn">
+          <strong>No Live Customer Accounts or Password Storage:</strong>
+          Customer registration, authentication, password management, order tracking, and saved addresses will be handled by <strong>WordPress and WooCommerce</strong> (`my-account`) in production. In compliance with prototype privacy rules, this front-end build never collects or stores passwords or personal profiles.
+        </div>
+
+        <div class="category-grid">
+          <div class="category-tile">
+            <div>
+              <h3>Demonstration Cart</h3>
+              <p style="font-size: var(--text-sm);">Review packets currently added to your browser's demonstration shopping cart.</p>
+            </div>
+            <a href="cart.html" class="btn btn-sm btn-primary">Open Demo Cart →</a>
+          </div>
+
+          <div class="category-tile">
+            <div>
+              <h3>Saved Wishlist &amp; Guides</h3>
+              <p style="font-size: var(--text-sm);">View your bookmarked growing guides and saved seed varieties.</p>
+            </div>
+            <a href="wishlist.html" class="btn btn-sm btn-primary">Open Saved Items →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <!-- Classic Deferred Scripts (file:// direct-viewing compatible, no fetch() or ES module CORS requirement) -->
+  <script defer src="data/site-config.js"></script>
+  <script defer src="data/products.js"></script>
+  <script defer src="data/guides.js"></script>
+  <script defer src="js/shared-layout.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/wishlist.js"></script>
+  <script defer src="js/product-ui.js"></script>
+  <script defer src="js/search.js"></script>
+  <script defer src="js/filters.js"></script>
+  <script defer src="js/gallery.js"></script>
+  <script defer src="js/sowing-calendar.js"></script>
+  <script defer src="js/seed-finder.js"></script>
+  <script defer src="js/forms.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
