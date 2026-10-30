@@ -407,6 +407,14 @@
   gap: var(--space-3);
 }
 
+#mobile-filter-drawer-btn {
+  display: none;
+}
+
+#mobile-filter-close-btn {
+  display: none;
+}
+
 .active-filters-bar {
   display: flex;
   flex-wrap: wrap;

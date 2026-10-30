@@ -11,13 +11,56 @@
     if (Seedistry.cart) Seedistry.cart.updateHeaderCount();
     if (Seedistry.wishlist) Seedistry.wishlist.updateHeaderCount();
 
-    /* 2. Mobile Navigation Toggle */
+    /* 2. Mobile Navigation Toggle & Drawer Controller */
     const navToggle = document.getElementById('mobile-nav-toggle');
     const navBar = document.getElementById('primary-navigation-bar');
+    const navBackdrop = document.getElementById('mobile-nav-backdrop');
+    const navClose = document.getElementById('mobile-nav-close');
+
+    function openMobileNav() {
+      if (navBar) navBar.classList.add('is-open');
+      if (navBackdrop) navBackdrop.classList.add('is-open');
+      if (navToggle) {
+        navToggle.setAttribute('aria-expanded', 'true');
+        navToggle.classList.add('is-active');
+      }
+      document.body.classList.add('nav-open');
+    }
+
+    function closeMobileNav() {
+      if (navBar) navBar.classList.remove('is-open');
+      if (navBackdrop) navBackdrop.classList.remove('is-open');
+      if (navToggle) {
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.classList.remove('is-active');
+      }
+      document.body.classList.remove('nav-open');
+    }
+
     if (navToggle && navBar) {
       navToggle.addEventListener('click', function () {
-        const isOpen = navBar.classList.toggle('is-open');
-        navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        if (navBar.classList.contains('is-open')) {
+          closeMobileNav();
+        } else {
+          openMobileNav();
+        }
+      });
+    }
+
+    if (navClose) {
+      navClose.addEventListener('click', closeMobileNav);
+    }
+
+    if (navBackdrop) {
+      navBackdrop.addEventListener('click', closeMobileNav);
+    }
+
+    // Auto-close menu when a navigation item is clicked
+    if (navBar) {
+      navBar.querySelectorAll('.main-nav-link, .nav-dropdown-menu a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          closeMobileNav();
+        });
       });
     }
 

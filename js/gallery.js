@@ -164,6 +164,10 @@
             <table class="spec-table" aria-label="Seed specifications summary" style="margin-bottom: var(--space-5);">
               <tbody>
                 <tr>
+                  <th>Botanical Name</th>
+                  <td><em>${Seedistry.escapeHtml(product.botanicalName)}</em> (${Seedistry.escapeHtml(product.romanUrdu)})</td>
+                </tr>
+                <tr>
                   <th>Seed Type</th>
                   <td>${Seedistry.escapeHtml(product.seedType)}</td>
                 </tr>

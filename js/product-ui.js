@@ -15,7 +15,7 @@
 
     document.getElementById('variant-modal-title').textContent = 'Select Packet Size — ' + product.name;
     document.getElementById('variant-modal-subtitle').textContent =
-      product.botanicalName + ' (' + product.romanUrdu + ') • Please select a packet format before adding to cart.';
+      product.name + ' (' + product.romanUrdu + ') • Please select a packet size before adding to cart.';
 
     const optsMount = document.getElementById('variant-modal-options');
     function drawOptions() {
@@ -118,7 +118,8 @@
               <a href="product.html?slug=${encodeURIComponent(p.slug)}">${Seedistry.escapeHtml(p.name)}</a>
             </h3>
             <div class="product-card-botanical">
-              ${Seedistry.escapeHtml(p.botanicalName)} • <span class="urdu-text">${Seedistry.escapeHtml(p.urduName)}</span>
+              <span class="urdu-text" style="font-size: 0.95rem; font-weight: 600; color: var(--color-leaf-dark);">${Seedistry.escapeHtml(p.urduName)}</span>
+              <span style="color: var(--color-text-muted); font-size: var(--text-xs); margin-left: 6px;">(${Seedistry.escapeHtml(p.romanUrdu)})</span>
             </div>
             <div class="product-card-meta">
               <span class="badge badge-sage">${Seedistry.escapeHtml(p.growingSpaces[0])}</span>

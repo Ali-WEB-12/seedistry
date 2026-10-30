@@ -156,15 +156,24 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
               <span class="action-label">Account</span>
             </a>
-            <button type="button" class="mobile-menu-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="primary-navigation-bar">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            <button type="button" class="mobile-menu-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="primary-navigation-bar" aria-label="Toggle navigation menu">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
               <span>Menu</span>
             </button>
           </div>
         </div>
 
+        <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" aria-hidden="true"></div>
+
         <nav class="header-nav-bar" id="primary-navigation-bar" aria-label="Main navigation">
           <div class="container">
+            <div class="mobile-nav-header">
+              <div class="mobile-nav-title">
+                <strong>Seedistry Navigation</strong>
+                <span>Islamabad Sowing Standard</span>
+              </div>
+              <button type="button" class="mobile-nav-close-btn" id="mobile-nav-close" aria-label="Close navigation menu">✕</button>
+            </div>
             <ul class="main-nav-list">
               <li class="main-nav-item">
                 <a href="index.html" class="main-nav-link ${activeClass('index.html')}">Home</a>

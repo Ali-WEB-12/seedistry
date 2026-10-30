@@ -248,6 +248,15 @@
   flex-shrink: 0;
 }
 
+.mobile-nav-header {
+  display: none;
+}
+
+.mobile-nav-backdrop,
+.drawer-backdrop {
+  display: none;
+}
+
 /* Primary Nav Bar */
 .header-nav-bar {
   background-color: var(--color-bg-stone);
@@ -723,6 +732,12 @@
 }
 
 /* 7. Forms & Inputs */
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
 .form-group {
   margin-bottom: var(--space-4);
 }

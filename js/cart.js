@@ -177,7 +177,7 @@
                   <a href="product.html?slug=${encodeURIComponent(p.slug)}">${Seedistry.escapeHtml(p.name)}</a>
                 </h3>
                 <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-bottom: 4px;">
-                  <em>${Seedistry.escapeHtml(p.botanicalName)}</em> • Packet: <strong>${Seedistry.escapeHtml(v.label)}</strong> (SKU: ${Seedistry.escapeHtml(v.sku)})
+                  Packet: <strong>${Seedistry.escapeHtml(v.label)}</strong> • <span class="urdu-text">${Seedistry.escapeHtml(p.urduName)}</span> (SKU: ${Seedistry.escapeHtml(v.sku)})
                 </p>
                 <p style="font-size: var(--text-xs); color: var(--color-forest);">
                   Unit Price: <strong>${Seedistry.formatPKR(line.unitPricePKR)}</strong> • In Stock: ${v.stock}

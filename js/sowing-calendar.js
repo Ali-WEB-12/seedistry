@@ -92,7 +92,7 @@
                   <a href="product.html?slug=${encodeURIComponent(p.slug)}">${Seedistry.escapeHtml(p.name)}</a>
                 </h3>
                 <p style="font-size: var(--text-xs); color: var(--color-text-muted);">
-                  <em>${Seedistry.escapeHtml(p.botanicalName)}</em> (${Seedistry.escapeHtml(p.romanUrdu)})
+                  <span class="urdu-text" style="font-size: 0.95rem; color: var(--color-leaf-dark);">${Seedistry.escapeHtml(p.urduName)}</span> (${Seedistry.escapeHtml(p.romanUrdu)})
                 </p>
                 <p style="font-size: var(--text-sm); margin-top: 6px;">
                   <strong>Sowing Months:</strong> ${p.sowingMonths ? Seedistry.escapeHtml(p.sowingMonths.join(', ')) : 'To be confirmed'}<br>
@@ -123,7 +123,7 @@
             <td>
               <strong><a href="product.html?slug=${encodeURIComponent(p.slug)}">${Seedistry.escapeHtml(p.name)}</a></strong>
               <div style="font-size: 0.72rem; color: var(--color-text-muted);">
-                <em>${Seedistry.escapeHtml(p.botanicalName)}</em> • ${Seedistry.escapeHtml(p.romanUrdu)}
+                <span class="urdu-text" style="color: var(--color-leaf-dark);">${Seedistry.escapeHtml(p.urduName)}</span> • ${Seedistry.escapeHtml(p.romanUrdu)}
               </div>
             </td>
             <td><span class="badge badge-sage">${Seedistry.escapeHtml(p.category.replace(' Seeds', ''))}</span></td>

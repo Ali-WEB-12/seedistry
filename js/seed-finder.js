@@ -94,7 +94,7 @@
                       <a href="product.html?slug=${encodeURIComponent(p.slug)}">${Seedistry.escapeHtml(p.name)}</a>
                     </h3>
                     <div style="font-size: var(--text-xs); color: var(--color-text-muted);">
-                      <em>${Seedistry.escapeHtml(p.botanicalName)}</em> • From <strong>${Seedistry.formatPKR(p.price)}</strong>
+                      <span class="urdu-text" style="font-size: 0.92rem; color: var(--color-leaf-dark);">${Seedistry.escapeHtml(p.urduName)}</span> (${Seedistry.escapeHtml(p.romanUrdu)}) • From <strong>${Seedistry.formatPKR(p.price)}</strong>
                     </div>
                   </div>
                 </div>

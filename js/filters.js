@@ -331,15 +331,28 @@
     const mobileFilterBtn = document.getElementById('mobile-filter-drawer-btn');
     const mobileFilterClose = document.getElementById('mobile-filter-close-btn');
     const sidebar = document.getElementById('shop-filter-sidebar');
-    if (mobileFilterBtn && sidebar) {
-      mobileFilterBtn.addEventListener('click', function () {
-        sidebar.classList.add('is-open');
-      });
+    const filterBackdrop = document.getElementById('filter-drawer-backdrop');
+
+    function openFilterDrawer() {
+      if (sidebar) sidebar.classList.add('is-open');
+      if (filterBackdrop) filterBackdrop.classList.add('is-open');
+      document.body.classList.add('drawer-open');
     }
-    if (mobileFilterClose && sidebar) {
-      mobileFilterClose.addEventListener('click', function () {
-        sidebar.classList.remove('is-open');
-      });
+
+    function closeFilterDrawer() {
+      if (sidebar) sidebar.classList.remove('is-open');
+      if (filterBackdrop) filterBackdrop.classList.remove('is-open');
+      document.body.classList.remove('drawer-open');
+    }
+
+    if (mobileFilterBtn) {
+      mobileFilterBtn.addEventListener('click', openFilterDrawer);
+    }
+    if (mobileFilterClose) {
+      mobileFilterClose.addEventListener('click', closeFilterDrawer);
+    }
+    if (filterBackdrop) {
+      filterBackdrop.addEventListener('click', closeFilterDrawer);
     }
 
     syncCheckboxesFromState();

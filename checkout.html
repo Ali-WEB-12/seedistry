@@ -44,7 +44,7 @@
         <div class="cart-layout">
           <form id="checkout-form" class="spec-table" style="padding: var(--space-6);" novalidate>
             <h2>1. Customer &amp; Delivery Details (Islamabad)</h2>
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3);">
+            <div class="form-grid-2">
               <div class="form-group">
                 <label for="chk-name" class="form-label">Full Name *</label>
                 <input type="text" id="chk-name" class="form-control" placeholder="e.g., Tariq Mehmood" data-required="true" aria-describedby="chk-name-err">
@@ -57,7 +57,7 @@
               </div>
             </div>
 
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3);">
+            <div class="form-grid-2">
               <div class="form-group">
                 <label for="chk-phone" class="form-label">Mobile Phone (for Courier Coordination) *</label>
                 <input type="tel" id="chk-phone" class="form-control" placeholder="0300-1234567" data-required="true" aria-describedby="chk-phone-err">
@@ -103,8 +103,6 @@
 
           <aside class="summary-card" aria-label="Checkout summary">
             <h3>Your Order</h3>
-            <div id="checkout-summary-mount" style="margin-top: var(--space-3);"></div>
-          </aside>
             <div id="checkout-summary-mount" style="margin-top: var(--space-3);"></div>
           </aside>
         </div>
