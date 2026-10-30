@@ -1,53 +1,77 @@
 /* ==========================================================================
-   Seedistry Design System Tokens — Direction A: Local Botanical Market
-   Palette: Warm Cream (#FAF7EF), Forest Green (#173F35), Leaf Green (#427A4B),
-            Pale Sage (#DFE9D8), Terracotta (#BC6545), Harvest Yellow (#E8BF58),
-            Charcoal (#27332E), Soft Stone (#F2ECE1)
+   Seedistry Design System Tokens — Direction A: Modern Crisp Botanical
+   Palette: Porcelain Snow (#FAFBF9), Deep Alpine Emerald (#0D3B2E),
+            Fresh Foliage Green (#247A46), Soft Dew Mist (#EAF2EC),
+            Vibrant Terracotta (#E05A47), Honey Harvest (#E5A93C),
+            Obsidian Peat (#15241F), Cool Stone (#F0F4F1)
    ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
 :root {
   /* Core Surfaces */
-  --color-bg-cream: #FAF7EF;
-  --color-bg-stone: #F2ECE1;
-  --color-bg-sage: #DFE9D8;
+  --color-bg-cream: #FAFBF9;
+  --color-bg-stone: #F0F4F1;
+  --color-bg-sage: #E2EDE6;
   --color-bg-white: #FFFFFF;
-  --color-bg-forest: #173F35;
-  --color-bg-forest-deep: #102D26;
+  --color-bg-forest: #0D3B2E;
+  --color-bg-forest-deep: #07261D;
 
   /* Brand & Semantic Accents */
-  --color-forest: #173F35;
-  --color-leaf: #427A4B;
-  --color-leaf-dark: #2F5C37;
-  --color-sprout: #8FB339;
-  --color-terracotta: #BC6545;
-  --color-terracotta-dark: #9B4E31;
-  --color-harvest: #E8BF58;
-  --color-harvest-soft: #F9EED0;
+  --color-forest: #0D3B2E;
+  --color-leaf: #247A46;
+  --color-leaf-dark: #1A5E35;
+  --color-sprout: #3DAE6A;
+  --color-terracotta: #E05A47;
+  --color-terracotta-dark: #C64534;
+  --color-harvest: #E5A93C;
+  --color-harvest-soft: #FDF5E6;
 
-  /* Text Hierarchy (WCAG 2.2 AA verified against cream/white) */
-  --color-text-primary: #27332E;
-  --color-text-heading: #173F35;
-  --color-text-muted: #4E5E57;
-  --color-text-inverse: #FAF7EF;
-  --color-text-inverse-muted: #DFE9D8;
+  /* Category Identity Accents (WCAG AA Compliant) */
+  --cat-veg-color: #C64534;
+  --cat-veg-bg: #FDF0ED;
+  --cat-veg-border: #F7C4BA;
+
+  --cat-fruit-color: #92400E;
+  --cat-fruit-bg: #FEF7EB;
+  --cat-fruit-border: #FCDAA3;
+
+  --cat-herb-color: #1A5E35;
+  --cat-herb-bg: #EAF6EE;
+  --cat-herb-border: #B6DFC4;
+
+  --cat-flower-color: #86285A;
+  --cat-flower-bg: #FAF0F5;
+  --cat-flower-border: #EDBBD2;
+
+  --cat-crop-color: #874E18;
+  --cat-crop-bg: #FDF6EE;
+  --cat-crop-border: #E8C8A3;
+
+  /* Text Hierarchy (WCAG 2.2 AA verified) */
+  --color-text-primary: #15241F;
+  --color-text-heading: #0D3B2E;
+  --color-text-muted: #4A5E55;
+  --color-text-inverse: #FFFFFF;
+  --color-text-inverse-muted: #CFE2D6;
 
   /* Status & Feedback */
-  --color-status-success-bg: #E3F2E6;
-  --color-status-success-text: #1B5E20;
-  --color-status-warn-bg: #FDF3DC;
-  --color-status-warn-text: #7A4B0A;
-  --color-status-danger-bg: #FBE9E7;
-  --color-status-danger-text: #8C2318;
-  --color-status-info-bg: #E6F0EC;
-  --color-status-info-text: #173F35;
+  --color-status-success-bg: #E6F7EC;
+  --color-status-success-text: #15803D;
+  --color-status-warn-bg: #FEF3C7;
+  --color-status-warn-text: #92400E;
+  --color-status-danger-bg: #FEE2E2;
+  --color-status-danger-text: #B91C1C;
+  --color-status-info-bg: #E0F2FE;
+  --color-status-info-text: #0369A1;
 
   /* Borders & Dividers */
-  --color-border: #D8D0C1;
-  --color-border-strong: #B5AA96;
-  --color-border-sage: #BDD1B3;
+  --color-border: #D7E3DC;
+  --color-border-strong: #B3C7BC;
+  --color-border-sage: #BFD7C8;
 
   /* Typography */
-  --font-heading: Georgia, 'Playfair Display', 'Times New Roman', serif;
-  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
   --font-urdu: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Jameel Noori Nastaleeq', Tahoma, sans-serif;
 
@@ -88,12 +112,12 @@
   --radius-pill: 999px;
 
   /* Shadows */
-  --shadow-sm: 0 2px 6px rgba(23, 63, 53, 0.06);
-  --shadow-md: 0 8px 24px rgba(23, 63, 53, 0.09);
-  --shadow-lg: 0 16px 40px rgba(23, 63, 53, 0.14);
+  --shadow-sm: 0 2px 6px rgba(13, 59, 46, 0.05);
+  --shadow-md: 0 8px 24px rgba(13, 59, 46, 0.08);
+  --shadow-lg: 0 16px 40px rgba(13, 59, 46, 0.12);
 
   /* Accessibility Focus Ring */
-  --focus-ring: 0 0 0 3px #E8BF58, 0 0 0 5px #173F35;
+  --focus-ring: 0 0 0 3px #E5A93C, 0 0 0 5px #0D3B2E;
 
   /* Transitions & Z-Index Layers */
   --transition-fast: 150ms cubic-bezier(0.2, 0, 0, 1);

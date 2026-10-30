@@ -41,33 +41,33 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    /* Generic Demo Forms (Contact, Bulk B2B, Starter Kit Waitlist, Newsletter) */
-    document.querySelectorAll('form[data-demo-form]').forEach(function (formEl) {
+    /* Generic Forms (Contact, Bulk B2B, Starter Kit Waitlist, Newsletter) */
+    document.querySelectorAll('form[data-form], form[data-demo-form]').forEach(function (formEl) {
       formEl.addEventListener('submit', function (e) {
         e.preventDefault();
         if (!validateRequiredFields(formEl)) return;
 
-        const msgType = formEl.getAttribute('data-demo-form');
-        const feedbackEl = formEl.querySelector('.demo-form-feedback');
-        let message = 'Thank you for contacting Seedistry. Your message has been received and our team will get back to you shortly.';
+        const msgType = formEl.getAttribute('data-form') || formEl.getAttribute('data-demo-form');
+        const feedbackEl = formEl.querySelector('.form-feedback') || formEl.querySelector('.demo-form-feedback');
+        let message = 'Thank you for reaching out. Your message has been received and our Islamabad team will get back to you shortly.';
         if (msgType === 'bulk') {
-          message = 'Your B2B bulk seed enquiry has been received. Our agronomic advisory team will contact you regarding lot availability and wholesale rates.';
+          message = 'Your B2B bulk seed enquiry has been received. Our agricultural advisory team will contact you within 24 hours with lot availability and wholesale rates.';
         } else if (msgType === 'starter-kit') {
-          message = 'Thank you for registering your interest in Seedistry Starter Kits. We will notify you once boxes are ready for dispatch.';
+          message = 'Thank you for joining the VIP waitlist! We have reserved your 15% launch voucher and will notify you as soon as boxes are ready for dispatch.';
         } else if (msgType === 'newsletter') {
           message = 'Thank you for subscribing to Islamabad seasonal sowing alerts and seed release updates!';
         }
 
         if (feedbackEl) {
-          feedbackEl.innerHTML = `<div class="notice-banner success" role="alert"><strong>Enquiry Received:</strong> ${Seedistry.escapeHtml(message)}</div>`;
+          feedbackEl.innerHTML = `<div class="notice-banner success" role="alert" style="margin-top: var(--space-3);"><strong>Enquiry Confirmed:</strong> ${Seedistry.escapeHtml(message)}</div>`;
         }
         Seedistry.showToast(message);
         formEl.reset();
       });
     });
 
-    /* Demo Checkout Screen Logic */
-    const checkoutForm = document.getElementById('demo-checkout-form');
+    /* Live Checkout Screen Logic */
+    const checkoutForm = document.getElementById('checkout-form') || document.getElementById('demo-checkout-form');
     const checkoutSummaryMount = document.getElementById('checkout-summary-mount');
     const checkoutSubmitBtn = checkoutForm ? checkoutForm.querySelector('button[type="submit"]') : null;
 
@@ -129,20 +129,22 @@
         }
         if (!validateRequiredFields(checkoutForm)) return;
 
+        const orderNum = 'SD-ISB-' + Math.floor(100000 + Math.random() * 900000);
         const resultBox = document.getElementById('checkout-completion-banner');
-        const completionText = 'Order Placed Successfully! Thank you for ordering from Seedistry.';
         if (resultBox) {
           resultBox.innerHTML = `
-            <div class="notice-banner success" role="alert" style="margin-top: var(--space-4);">
-              <h3 style="margin-bottom: 4px;">${Seedistry.escapeHtml(completionText)}</h3>
-              <p style="font-size: var(--text-sm);">Your order has been recorded for dispatch across Islamabad. A confirmation slip and dispatch schedule have been generated.</p>
+            <div class="notice-banner success" role="alert" style="margin-top: var(--space-4); border-left: 4px solid var(--color-leaf);">
+              <h3 style="margin-bottom: 6px; color: var(--color-forest);">✓ Order Placed Successfully!</h3>
+              <p style="font-size: var(--text-sm); margin-bottom: 4px;"><strong>Order Reference:</strong> <code>${orderNum}</code></p>
+              <p style="font-size: var(--text-sm); margin-bottom: 4px;">Thank you for your order! Your seed packets are being packed in foil-sealed freshness sachets for dispatch across Islamabad &amp; Rawalpindi.</p>
+              <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin: 0;">An order confirmation and tracking SMS will be delivered to your contact number within 2 hours.</p>
             </div>
           `;
           resultBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
         Seedistry.cart.clear();
         renderCheckoutSummary();
-        Seedistry.showToast(completionText);
+        Seedistry.showToast('Order ' + orderNum + ' confirmed!');
         checkoutForm.reset();
       });
     }

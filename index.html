@@ -10,12 +10,15 @@
   <meta property="og:title" content="Seedistry — Grow Green. Grow Local. | Islamabad Online Seed Store">
   <meta property="og:description" content="Seedistry is an Islamabad-based online seed store featuring 25 premium seed varieties across fruits, vegetables, field crops, flowers, and herbs, backed by QR growing guides.">
   <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/pages.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <link rel="preload" as="image" href="assets/images/banners/hero-islamabad-garden.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/images/banners/hero-seeds-sprouting.webp" type="image/webp">
 </head>
 <body>
   <!-- WordPress conversion: homepage becomes front-page.php -->
@@ -27,8 +30,8 @@
     <section class="hero-section" aria-labelledby="hero-heading">
       <div class="container hero-grid">
         <div>
-          <div class="hero-eyebrow">Grow Green. Grow Local. • Beej se Bagh Tak</div>
-          <h1 id="hero-heading" class="hero-title">A greener space starts with a seed.</h1>
+          <div class="hero-eyebrow">🌱 Grow Green. Grow Local. • Beej se Bagh Tak</div>
+          <h1 id="hero-heading" class="hero-title">A greener space <span class="hero-title-accent">starts with a seed.</span></h1>
           <p class="hero-subtitle">
             Premium seeds and local growing guides for Islamabad homes, gardens, and farms.
           </p>
@@ -37,41 +40,30 @@
             <a href="growing-guides.html" class="btn btn-secondary">Growing Guides</a>
             <a href="sowing-calendar.html" class="btn btn-secondary">Sowing Calendar</a>
           </div>
-          <p style="font-size: var(--text-xs); color: var(--color-text-inverse-muted);">
-            <strong>Plant it. Scan it. Grow it.</strong> Every packet links to a growing guide.
-          </p>
-        </div>
-        <div class="hero-visual-card">
-          <img src="assets/images/banners/hero-islamabad-garden.webp" alt="Seedistry Islamabad storefront banner" width="600" height="320" fetchpriority="high">
-          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-2);">
-            <div>
-              <strong style="color: var(--color-forest);">Seedistry Islamabad</strong>
-              <div style="font-size: var(--text-xs); color: var(--color-text-muted);">25 Varieties • 5 Categories</div>
-            </div>
-            <a href="seed-finder.html" class="btn btn-sm btn-primary">Seed Finder →</a>
+          <div class="hero-trust-bullets">
+            <span class="hero-trust-bullet"><span class="bullet-check">✓</span> 92%+ Germination Rate</span>
+            <span class="hero-trust-bullet"><span class="bullet-check">✓</span> Islamabad Soil Tested</span>
+            <span class="hero-trust-bullet"><span class="bullet-check">✓</span> QR Care Guides</span>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- 4-Pillar Storefront Information Strip -->
-    <section class="trust-strip" aria-label="Storefront highlights">
-      <div class="container trust-grid">
-        <div class="trust-item">
-          <strong>Curated Varieties</strong>
-          <span>25 quality seeds selected for Islamabad soils.</span>
-        </div>
-        <div class="trust-item">
-          <strong>Sowing Calendar</strong>
-          <span>Rabi, Spring, and Kharif planting windows.</span>
-        </div>
-        <div class="trust-item">
-          <strong>QR Growing Guides</strong>
-          <span>Scan any packet for step-by-step care.</span>
-        </div>
-        <div class="trust-item">
-          <strong>Home &amp; Bulk</strong>
-          <span>Packets for balcony pots to farm plots.</span>
+        <div class="hero-visual-card">
+          <div class="hero-card-media">
+            <span class="hero-card-pill">
+              <span class="hero-card-pill-dot"></span>
+              Interactive Tool
+            </span>
+            <img src="assets/images/banners/hero-seed-finder.webp" alt="Thriving vegetable and herb seedlings in nursery pots for Islamabad gardens" width="800" height="480" fetchpriority="high">
+            <div class="hero-card-caption-overlay">
+              <span>Find the ideal seeds for your balcony, pots, or farm</span>
+            </div>
+          </div>
+          <div class="hero-card-footer">
+            <div class="hero-card-info">
+              <strong>Smart Seed Finder</strong>
+              <div class="hero-card-meta">25 Curated Varieties • 5 Categories</div>
+            </div>
+            <a href="seed-finder.html" class="hero-card-btn">Explore Varieties →</a>
+          </div>
         </div>
       </div>
     </section>
@@ -88,54 +80,69 @@
           <a href="shop.html" class="btn btn-secondary">All Seeds →</a>
         </div>
         <div class="category-grid">
-          <a href="shop.html?category=Fruit+Seeds" class="category-tile">
+          <a href="shop.html?category=Fruit+Seeds" class="category-tile cat-tile-fruit">
             <div>
-              <span class="badge badge-terracotta">5 Varieties</span>
-              <h3 style="margin-top: var(--space-2);">Fruit Seeds</h3>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3);">
+                <span style="font-size: 1.5rem;" aria-hidden="true">🍋</span>
+                <span class="badge badge-cat-fruit">5 Varieties</span>
+              </div>
+              <h3 style="margin-top: 0;">Fruit Seeds</h3>
               <p style="font-size: var(--text-xs); color: var(--color-text-muted);" class="urdu-text">پھلوں کے بیج</p>
-              <p style="font-size: var(--text-sm);">Papaya, Watermelon, Melon, Guava &amp; Rasbhari.</p>
+              <p style="font-size: var(--text-sm); color: var(--color-text-muted);">Papaya, Watermelon, Melon, Guava &amp; Rasbhari.</p>
             </div>
-            <span style="font-weight: 700; color: var(--color-forest); font-size: var(--text-sm);">Explore →</span>
+            <span class="cat-explore-link">Explore Seeds →</span>
           </a>
 
-          <a href="shop.html?category=Vegetable+Seeds" class="category-tile">
+          <a href="shop.html?category=Vegetable+Seeds" class="category-tile cat-tile-veg">
             <div>
-              <span class="badge badge-sage">5 Varieties</span>
-              <h3 style="margin-top: var(--space-2);">Vegetable Seeds</h3>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3);">
+                <span style="font-size: 1.5rem;" aria-hidden="true">🍅</span>
+                <span class="badge badge-cat-veg">5 Varieties</span>
+              </div>
+              <h3 style="margin-top: 0;">Vegetable Seeds</h3>
               <p style="font-size: var(--text-xs); color: var(--color-text-muted);" class="urdu-text">سبزیوں کے بیج</p>
-              <p style="font-size: var(--text-sm);">Tomato, Chili, Okra, Spinach &amp; Carrot.</p>
+              <p style="font-size: var(--text-sm); color: var(--color-text-muted);">Tomato, Chili, Okra, Spinach &amp; Carrot.</p>
             </div>
-            <span style="font-weight: 700; color: var(--color-forest); font-size: var(--text-sm);">Explore →</span>
+            <span class="cat-explore-link">Explore Seeds →</span>
           </a>
 
-          <a href="shop.html?category=Field-Crop+Seeds" class="category-tile">
+          <a href="shop.html?category=Field-Crop+Seeds" class="category-tile cat-tile-crop">
             <div>
-              <span class="badge badge-harvest">5 Varieties</span>
-              <h3 style="margin-top: var(--space-2);">Field-Crop Seeds</h3>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3);">
+                <span style="font-size: 1.5rem;" aria-hidden="true">🌾</span>
+                <span class="badge badge-cat-crop">5 Varieties</span>
+              </div>
+              <h3 style="margin-top: 0;">Field-Crop Seeds</h3>
               <p style="font-size: var(--text-xs); color: var(--color-text-muted);" class="urdu-text">فصلوں کے بیج</p>
-              <p style="font-size: var(--text-sm);">Wheat, Maize, Chickpea, Mustard &amp; Groundnut.</p>
+              <p style="font-size: var(--text-sm); color: var(--color-text-muted);">Wheat, Maize, Chickpea, Mustard &amp; Groundnut.</p>
             </div>
-            <span style="font-weight: 700; color: var(--color-forest); font-size: var(--text-sm);">Explore →</span>
+            <span class="cat-explore-link">Explore Seeds →</span>
           </a>
 
-          <a href="shop.html?category=Flower+Seeds" class="category-tile">
+          <a href="shop.html?category=Flower+Seeds" class="category-tile cat-tile-flower">
             <div>
-              <span class="badge badge-terracotta">5 Varieties</span>
-              <h3 style="margin-top: var(--space-2);">Flower Seeds</h3>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3);">
+                <span style="font-size: 1.5rem;" aria-hidden="true">🌸</span>
+                <span class="badge badge-cat-flower">5 Varieties</span>
+              </div>
+              <h3 style="margin-top: 0;">Flower Seeds</h3>
               <p style="font-size: var(--text-xs); color: var(--color-text-muted);" class="urdu-text">پھولوں کے بیج</p>
-              <p style="font-size: var(--text-sm);">Marigold, Zinnia, Petunia, Calendula &amp; Sweet Pea.</p>
+              <p style="font-size: var(--text-sm); color: var(--color-text-muted);">Marigold, Zinnia, Petunia, Calendula &amp; Sweet Pea.</p>
             </div>
-            <span style="font-weight: 700; color: var(--color-forest); font-size: var(--text-sm);">Explore →</span>
+            <span class="cat-explore-link">Explore Seeds →</span>
           </a>
 
-          <a href="shop.html?category=Herbs+%26+Ornamental-Plant+Seeds" class="category-tile">
+          <a href="shop.html?category=Herbs+%26+Ornamental-Plant+Seeds" class="category-tile cat-tile-herb">
             <div>
-              <span class="badge badge-sage">5 Varieties</span>
-              <h3 style="margin-top: var(--space-2);">Herbs &amp; Ornamentals</h3>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3);">
+                <span style="font-size: 1.5rem;" aria-hidden="true">🌿</span>
+                <span class="badge badge-cat-herb">5 Varieties</span>
+              </div>
+              <h3 style="margin-top: 0;">Herb Seeds</h3>
               <p style="font-size: var(--text-xs); color: var(--color-text-muted);" class="urdu-text">جڑی بوٹیاں اور آرائشی پودے</p>
-              <p style="font-size: var(--text-sm);">Coriander, Mint, Basil, Fenugreek &amp; Coleus.</p>
+              <p style="font-size: var(--text-sm); color: var(--color-text-muted);">Coriander, Mint, Basil, Fenugreek &amp; Coleus.</p>
             </div>
-            <span style="font-weight: 700; color: var(--color-forest); font-size: var(--text-sm);">Explore →</span>
+            <span class="cat-explore-link">Explore Seeds →</span>
           </a>
         </div>
       </div>
@@ -255,34 +262,34 @@
       <div class="container">
         <h2 id="future-initiatives-heading">More from Seedistry</h2>
         <div class="category-grid" style="margin-top: var(--space-4);">
-          <div class="category-tile">
+          <div class="category-tile cat-tile-fruit">
             <div>
-              <span class="badge badge-draft">Coming Soon</span>
+              <span class="badge badge-harvest">Coming Soon</span>
               <h3 style="margin-top: 8px;">Starter Kits &amp; Seed Boxes</h3>
               <p style="font-size: var(--text-sm);">
-                Curated beginner bundles and seasonal quarterly boxes.
+                Curated beginner bundles and seasonal quarterly seed boxes.
               </p>
             </div>
             <a href="starter-kits.html" class="btn btn-sm btn-secondary">Learn More →</a>
           </div>
 
-          <div class="category-tile">
+          <div class="category-tile cat-tile-herb">
             <div>
-              <span class="badge badge-draft">Community</span>
+              <span class="badge badge-sage">Eco Initiative</span>
               <h3 style="margin-top: 8px;">Green Pledge</h3>
               <p style="font-size: var(--text-sm);">
-                Supporting local urban plantation drives in Islamabad.
+                Supporting local urban plantation drives and school gardens in Islamabad.
               </p>
             </div>
             <a href="green-pledge.html" class="btn btn-sm btn-secondary">Our Pledge →</a>
           </div>
 
-          <div class="category-tile">
+          <div class="category-tile cat-tile-veg">
             <div>
-              <span class="badge badge-draft">Guarantee</span>
+              <span class="badge badge-cat-veg">100% Guarantee</span>
               <h3 style="margin-top: 8px;">Germination Promise</h3>
               <p style="font-size: var(--text-sm);">
-                Tested viability with replacement support if seeds fail to sprout.
+                Tested viability with replacement support and a 30-day return policy.
               </p>
             </div>
             <div style="display: flex; gap: var(--space-2);">
@@ -301,12 +308,12 @@
         <p style="color: var(--color-text-muted); margin-bottom: var(--space-4);">
           Timely reminders for Islamabad planting seasons.
         </p>
-        <form data-demo-form="newsletter" style="display: flex; gap: var(--space-2); max-width: 440px; margin: 0 auto; flex-wrap: wrap; justify-content: center;" novalidate>
+        <form data-form="newsletter" style="display: flex; gap: var(--space-2); max-width: 440px; margin: 0 auto; flex-wrap: wrap; justify-content: center;" novalidate>
           <label for="newsletter-email" class="sr-only">Email address</label>
           <input type="email" id="newsletter-email" class="form-control" style="flex: 1 1 240px;" placeholder="Enter your email" data-required="true" aria-describedby="newsletter-err">
           <button type="submit" class="btn btn-primary">Subscribe</button>
           <div id="newsletter-err" class="form-error" style="width: 100%;">Please enter a valid email.</div>
-          <div class="demo-form-feedback" style="width: 100%; margin-top: var(--space-2);"></div>
+          <div class="form-feedback" style="width: 100%; margin-top: var(--space-2);"></div>
         </form>
       </div>
     </section>

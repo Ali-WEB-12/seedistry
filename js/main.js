@@ -59,7 +59,7 @@
           return `
             <article class="category-tile">
               <div>
-                <img src="${Seedistry.escapeHtml(g.bannerImage)}" alt="${Seedistry.escapeHtml(g.title)}" width="400" height="240" style="border-radius: var(--radius-md); margin-bottom: var(--space-3);" loading="lazy">
+                <img src="${Seedistry.escapeHtml(g.bannerImage)}" alt="${Seedistry.escapeHtml(g.title)}" width="400" height="225" style="border-radius: var(--radius-md); margin-bottom: var(--space-3); width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm);" loading="lazy">
                 <span class="badge badge-sage">${Seedistry.escapeHtml(g.category)}</span>
                 <span class="badge badge-harvest" style="margin-left: 4px;">${Seedistry.escapeHtml(g.readTime)}</span>
                 <h3 style="font-size: var(--text-lg); margin-top: 8px;">
@@ -152,7 +152,7 @@
             </div>
             <h1>${Seedistry.escapeHtml(guide.title)}</h1>
             <p style="font-size: var(--text-md); color: var(--color-text-muted); margin-bottom: var(--space-6);">${Seedistry.escapeHtml(guide.subtitle)}</p>
-            <img src="${Seedistry.escapeHtml(guide.bannerImage)}" alt="${Seedistry.escapeHtml(guide.title)}" width="800" height="480" style="border-radius: var(--radius-lg); margin-bottom: var(--space-6);">
+            <img src="${Seedistry.escapeHtml(guide.bannerImage)}" alt="${Seedistry.escapeHtml(guide.title)}" width="1200" height="675" style="border-radius: var(--radius-lg); margin-bottom: var(--space-6); width: 100%; height: auto; border: 1px solid var(--color-border); box-shadow: var(--shadow-md);">
 
             <div class="spec-table" style="padding: var(--space-6); margin-bottom: var(--space-6);">
               <h3>1. Overview</h3><p>${Seedistry.escapeHtml(guide.overview)}</p>

@@ -264,8 +264,8 @@
                 <li><a href="shipping-returns.html">Shipping &amp; Returns</a></li>
                 <li><a href="privacy.html">Privacy</a></li>
               </ul>
-              <div style="margin-top: var(--space-3);">
-                <button type="button" class="btn btn-sm btn-secondary" id="footer-reset-demo-btn">Reset Demo Data</button>
+              <div style="margin-top: var(--space-3); font-size: var(--text-xs); color: var(--color-text-inverse-muted); display: flex; align-items: center; gap: 6px;">
+                <span>🔒</span> <span>Direct Islamabad Sowing Standard</span>
               </div>
             </div>
           </div>
@@ -294,16 +294,5 @@
         </div>
       </div>
     `;
-
-    const resetBtn = document.getElementById('footer-reset-demo-btn');
-    if (resetBtn) {
-      resetBtn.addEventListener('click', function () {
-        Seedistry.storage.clearDemoState();
-        if (Seedistry.cart && Seedistry.cart.updateHeaderCount) Seedistry.cart.updateHeaderCount();
-        if (Seedistry.wishlist && Seedistry.wishlist.updateHeaderCount) Seedistry.wishlist.updateHeaderCount();
-        Seedistry.showToast('Cart, wishlist, and saved guides have been reset.');
-        setTimeout(function () { window.location.reload(); }, 700);
-      });
-    }
   };
 })();

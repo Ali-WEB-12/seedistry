@@ -4,12 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Checkout — Seedistry Islamabad</title>
-  <meta name="description" content="Complete your seed order with convenient delivery across Islamabad sectors.">
-  <!-- OpenGraph / Share Metadata Note: Static reusable pages require server-side PHP rendering in WordPress for dynamic per-product crawler previews -->
+  <title>Checkout — Seedistry Islamabad Online Seed Store</title>
+  <meta name="description" content="Complete your seed order with Cash on Delivery (COD), JazzCash, Easypaisa, or bank transfer in Islamabad.">
   <meta property="og:title" content="Checkout — Seedistry Islamabad">
-  <meta property="og:description" content="Complete your seed order with convenient delivery across Islamabad sectors.">
+  <meta property="og:description" content="Complete your seed order with Cash on Delivery (COD), JazzCash, Easypaisa, or bank transfer in Islamabad.">
   <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
@@ -40,7 +42,7 @@
         </div>
 
         <div class="cart-layout">
-          <form id="demo-checkout-form" class="spec-table" style="padding: var(--space-6);" novalidate>
+          <form id="checkout-form" class="spec-table" style="padding: var(--space-6);" novalidate>
             <h2>1. Customer &amp; Delivery Details (Islamabad)</h2>
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3);">
               <div class="form-group">
@@ -79,19 +81,19 @@
             </p>
             <div style="display: flex; flex-direction: column; gap: var(--space-2); margin-bottom: var(--space-5);">
               <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
-                <span><input type="radio" name="demo_payment" value="cod" checked> <strong>Cash on Delivery (COD)</strong> — Pay upon packet delivery across Islamabad</span>
+                <span><input type="radio" name="payment_method" value="cod" checked> <strong>Cash on Delivery (COD)</strong> — Pay upon packet delivery across Islamabad</span>
               </label>
               <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
-                <span><input type="radio" name="demo_payment" value="jazzcash"> <strong>JazzCash Mobile Wallet</strong> (Instant mobile checkout)</span>
+                <span><input type="radio" name="payment_method" value="jazzcash"> <strong>JazzCash Mobile Wallet</strong> (Instant mobile checkout)</span>
               </label>
               <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
-                <span><input type="radio" name="demo_payment" value="easypaisa"> <strong>Easypaisa Mobile Wallet</strong> (Instant mobile checkout)</span>
+                <span><input type="radio" name="payment_method" value="easypaisa"> <strong>Easypaisa Mobile Wallet</strong> (Instant mobile checkout)</span>
               </label>
               <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
-                <span><input type="radio" name="demo_payment" value="bank"> <strong>Direct Bank Transfer</strong> (Meezan / HBL / Faysal Bank IBAN)</span>
+                <span><input type="radio" name="payment_method" value="bank"> <strong>Direct Bank Transfer</strong> (Meezan / HBL / Faysal Bank IBAN)</span>
               </label>
               <label class="category-tile" style="padding: var(--space-3); cursor: pointer;">
-                <span><input type="radio" name="demo_payment" value="card"> <strong>Debit / Credit Cards</strong> (Visa / Mastercard via Secure Portal)</span>
+                <span><input type="radio" name="payment_method" value="card"> <strong>Debit / Credit Cards</strong> (Visa / Mastercard via Secure Portal)</span>
               </label>
             </div>
 

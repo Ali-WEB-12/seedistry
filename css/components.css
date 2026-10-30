@@ -8,7 +8,7 @@
   color: var(--color-text-inverse);
   font-size: var(--text-sm);
   padding: var(--space-2) 0;
-  border-bottom: 1px solid rgba(232, 191, 88, 0.25);
+  border-bottom: 1px solid rgba(229, 169, 60, 0.25);
 }
 
 .announcement-inner {
@@ -52,7 +52,7 @@
   position: sticky;
   top: 0;
   z-index: var(--z-header);
-  background-color: rgba(250, 247, 239, 0.97);
+  background-color: rgba(250, 251, 249, 0.97);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--color-border);
   box-shadow: var(--shadow-sm);
@@ -432,6 +432,13 @@
 .badge-terracotta { background: var(--color-terracotta); color: var(--color-bg-white); }
 .badge-draft { background: var(--color-status-warn-bg); color: var(--color-status-warn-text); border: 1px dashed var(--color-terracotta); }
 
+/* Category-Themed Badges */
+.badge-cat-veg { background: var(--cat-veg-bg); color: var(--cat-veg-color); border: 1px solid var(--cat-veg-border); }
+.badge-cat-fruit { background: var(--cat-fruit-bg); color: var(--cat-fruit-color); border: 1px solid var(--cat-fruit-border); }
+.badge-cat-herb { background: var(--cat-herb-bg); color: var(--cat-herb-color); border: 1px solid var(--cat-herb-border); }
+.badge-cat-flower { background: var(--cat-flower-bg); color: var(--cat-flower-color); border: 1px solid var(--cat-flower-border); }
+.badge-cat-crop { background: var(--cat-crop-bg); color: var(--cat-crop-color); border: 1px solid var(--cat-crop-border); }
+
 /* 4. Reusable Product Card */
 .product-grid {
   display: grid;
@@ -532,12 +539,27 @@
   position: absolute;
   top: var(--space-3);
   left: var(--space-3);
-  background: rgba(23, 63, 53, 0.9);
+  background: rgba(13, 59, 46, 0.9);
   color: var(--color-bg-cream);
   padding: 3px 10px;
   border-radius: var(--radius-pill);
   font-size: 0.72rem;
   font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.badge-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-sprout);
+  box-shadow: 0 0 6px var(--color-sprout);
+  display: inline-block;
 }
 
 .product-card-body {
@@ -549,11 +571,17 @@
 }
 
 .product-card-cat {
-  font-size: var(--text-xs);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  align-self: flex-start;
+  font-size: 0.70rem;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--color-leaf-dark);
+  letter-spacing: 0.05em;
   font-weight: 700;
+  padding: 3px 8px;
+  border-radius: var(--radius-pill);
+  line-height: 1.2;
 }
 
 .product-card-title {
@@ -739,7 +767,7 @@
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(16, 45, 38, 0.65);
+  background: rgba(7, 38, 29, 0.65);
   z-index: var(--z-modal);
   display: none;
   align-items: center;
@@ -801,7 +829,7 @@
   grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
   gap: var(--space-8);
   padding-bottom: var(--space-8);
-  border-bottom: 1px solid rgba(223, 233, 216, 0.2);
+  border-bottom: 1px solid rgba(191, 215, 200, 0.25);
 }
 
 .footer-brand-badge {

@@ -89,13 +89,22 @@
       const isSaved = Seedistry.wishlist && Seedistry.wishlist.hasProduct(p.id);
       const seasonsBadge = (p.seasons || []).join(' • ');
 
+      const catMeta = {
+        'Vegetable Seeds': { cls: 'badge-cat-veg', icon: '🍅' },
+        'Fruit Seeds': { cls: 'badge-cat-fruit', icon: '🍋' },
+        'Herb Seeds': { cls: 'badge-cat-herb', icon: '🌿' },
+        'Herbs & Ornamental-Plant Seeds': { cls: 'badge-cat-herb', icon: '🌿' },
+        'Flower Seeds': { cls: 'badge-cat-flower', icon: '🌸' },
+        'Field-Crop Seeds': { cls: 'badge-cat-crop', icon: '🌾' }
+      }[p.category] || { cls: 'badge-sage', icon: '🌱' };
+
       return `
         <article class="product-card" data-product-id="${Seedistry.escapeHtml(p.id)}">
           <div class="product-card-media">
             <a href="product.html?slug=${encodeURIComponent(p.slug)}" tabindex="-1" aria-hidden="true">
               <img src="${Seedistry.escapeHtml(p.images[0].url)}" alt="${Seedistry.escapeHtml(p.images[0].alt)}" width="320" height="400" loading="lazy">
             </a>
-            <span class="product-card-badge">${Seedistry.escapeHtml(seasonsBadge)}</span>
+            <span class="product-card-badge"><span class="badge-live-dot" aria-hidden="true"></span> ${Seedistry.escapeHtml(seasonsBadge)}</span>
             <button type="button" class="product-card-wishlist ${isSaved ? 'is-saved' : ''}"
               data-wishlist-toggle="${Seedistry.escapeHtml(p.id)}"
               aria-label="${isSaved ? 'Remove ' + Seedistry.escapeHtml(p.name) + ' from wishlist' : 'Save ' + Seedistry.escapeHtml(p.name) + ' to wishlist'}"
@@ -104,7 +113,7 @@
             </button>
           </div>
           <div class="product-card-body">
-            <div class="product-card-cat">${Seedistry.escapeHtml(p.category)}</div>
+            <div class="product-card-cat ${catMeta.cls}"><span aria-hidden="true">${catMeta.icon}</span> ${Seedistry.escapeHtml(p.category)}</div>
             <h3 class="product-card-title">
               <a href="product.html?slug=${encodeURIComponent(p.slug)}">${Seedistry.escapeHtml(p.name)}</a>
             </h3>
