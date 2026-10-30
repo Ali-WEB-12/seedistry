@@ -113,7 +113,7 @@
             </div>
             <div class="product-card-meta">
               <span class="badge badge-sage">${Seedistry.escapeHtml(p.growingSpaces[0])}</span>
-              <span class="badge badge-harvest">Packets: ${Seedistry.escapeHtml(packSummary)}</span>
+              <span class="badge badge-harvest">${Seedistry.escapeHtml(packSummary)}</span>
             </div>
             <div class="product-card-footer">
               <div class="product-card-price-row">

@@ -31,69 +31,69 @@
 
     <section class="section-sm">
       <div class="container">
-        <h1>Interactive Seed Finder</h1>
+        <h1>Seed Finder</h1>
         <p style="color: var(--color-text-muted); margin-bottom: var(--space-4);">
-          Select your growing space, intended season, sunlight exposure, category interest, experience level, and packet budget to discover matching varieties from our curated seed catalogue.
+          Find the best seeds for your space, season, and sunlight.
         </p>
 
         <form id="seed-finder-form" class="spec-table" style="padding: var(--space-5); margin-bottom: var(--space-6);">
           <div class="category-grid">
             <div class="form-group">
-              <label for="finder-space" class="form-label">1. Growing Space</label>
+              <label for="finder-space" class="form-label">Growing Space</label>
               <select id="finder-space" class="form-select">
-                <option value="Any">Any Growing Space</option>
-                <option value="Balcony & Terrace Pots">Balcony &amp; Terrace Pots</option>
-                <option value="Kitchen Garden Beds">Kitchen Garden Beds</option>
-                <option value="Lawns & Courtyards">Lawns &amp; Courtyards</option>
-                <option value="Farm & Field Plots">Farm &amp; Field Plots</option>
+                <option value="Any">Any Space</option>
+                <option value="Balcony & Terrace Pots">Balcony &amp; Pots</option>
+                <option value="Kitchen Garden Beds">Kitchen Beds</option>
+                <option value="Lawns & Courtyards">Lawns &amp; Borders</option>
+                <option value="Farm & Field Plots">Farm Plots</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label for="finder-season" class="form-label">2. Intended Sowing Season</label>
+              <label for="finder-season" class="form-label">Season</label>
               <select id="finder-season" class="form-select">
-                <option value="Any">Any Season (Year-Round)</option>
-                <option value="Rabi">Rabi (Autumn / Winter — Sept to Dec)</option>
-                <option value="Spring">Spring (Feb to Mar)</option>
-                <option value="Kharif">Kharif (Summer / Monsoon — Apr to Jul)</option>
+                <option value="Any">Any Season</option>
+                <option value="Rabi">Rabi (Winter)</option>
+                <option value="Spring">Spring</option>
+                <option value="Kharif">Kharif (Monsoon)</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label for="finder-sun" class="form-label">3. Daily Sunlight Exposure</label>
+              <label for="finder-sun" class="form-label">Sunlight</label>
               <select id="finder-sun" class="form-select">
-                <option value="Any">Any Sunlight Level</option>
-                <option value="Full">Full Sun (6–8+ hours direct sun)</option>
-                <option value="Partial">Partial Sun / Bright Shade (3–6 hours)</option>
+                <option value="Any">Any Sunlight</option>
+                <option value="Full">Full Sun (6+ hrs)</option>
+                <option value="Partial">Partial Sun (3–6 hrs)</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label for="finder-category" class="form-label">4. Seed Category Interest</label>
+              <label for="finder-category" class="form-label">Category</label>
               <select id="finder-category" class="form-select">
-                <option value="Any">All 5 Seed Categories</option>
-                <option value="Vegetable Seeds">Vegetable Seeds</option>
+                <option value="Any">All Categories</option>
+                <option value="Vegetable Seeds">Vegetables</option>
                 <option value="Herbs & Ornamental-Plant Seeds">Herbs &amp; Ornamentals</option>
-                <option value="Flower Seeds">Flower Seeds</option>
-                <option value="Fruit Seeds">Fruit Seeds</option>
-                <option value="Field-Crop Seeds">Field-Crop Seeds</option>
+                <option value="Flower Seeds">Flowers</option>
+                <option value="Fruit Seeds">Fruits</option>
+                <option value="Field-Crop Seeds">Field Crops</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label for="finder-experience" class="form-label">5. Grower Experience Level</label>
+              <label for="finder-experience" class="form-label">Experience Level</label>
               <select id="finder-experience" class="form-select">
-                <option value="Any">All Experience Levels</option>
-                <option value="Beginner">Beginner (Easy direct or tray seeds)</option>
+                <option value="Any">All Levels</option>
+                <option value="Beginner">Beginner</option>
                 <option value="Intermediate">Intermediate</option>
-                <option value="Advanced">Advanced (Long-term tree/rootstock seeds)</option>
+                <option value="Advanced">Advanced</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label for="finder-budget" class="form-label">6. Max Starting Packet Budget (PKR)</label>
+              <label for="finder-budget" class="form-label">Max Price (PKR)</label>
               <select id="finder-budget" class="form-select">
-                <option value="1000">Up to PKR 1,000 (All Packets)</option>
+                <option value="1000">Any Price (Up to PKR 1,000)</option>
                 <option value="250">Up to PKR 250</option>
                 <option value="180">Up to PKR 180</option>
                 <option value="140">Up to PKR 140</option>

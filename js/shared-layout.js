@@ -110,13 +110,13 @@
       <div class="announcement-bar" role="region" aria-label="Storefront notice">
         <div class="container announcement-inner">
           <div>
-            <span class="announcement-badge">Seasonal Sowing</span>
-            <span><strong>Seedistry Islamabad:</strong> Free delivery across Islamabad on seed orders over PKR 1,500 • <em>Beej se Bagh Tak</em></span>
+            <span class="announcement-badge">Notice</span>
+            <span>Free delivery in Islamabad on orders over PKR 1,500</span>
           </div>
           <div class="announcement-links">
-            <a href="sowing-calendar.html">Islamabad Sowing Calendar</a>
+            <a href="sowing-calendar.html">Sowing Calendar</a>
             <a href="seed-finder.html">Seed Finder</a>
-            <a href="bulk-business.html">Bulk Seed Supply (B2B)</a>
+            <a href="bulk-business.html">Bulk Supply</a>
           </div>
         </div>
       </div>
@@ -127,15 +127,15 @@
             <img src="assets/images/brand/seedistry-logo-header.webp" alt="Seedistry logo" class="brand-logo-img" width="145" height="79">
             <div class="brand-tagline-mini">
               <strong>Grow Green. Grow Local.</strong>
-              <span>Islamabad Online Seed Store</span>
+              <span>Islamabad Seed Store</span>
             </div>
           </a>
 
           <div class="header-search-wrap">
             <form class="header-search-form" id="global-search-form" action="shop.html" method="get" role="search">
-              <label for="global-search-input" class="sr-only">Search seeds by common name, botanical name, or Urdu name</label>
+              <label for="global-search-input" class="sr-only">Search seeds</label>
               <input type="search" id="global-search-input" name="q" class="header-search-input"
-                placeholder="Search seeds (e.g., Tamatar, Palak, Marigold, Wheat)..." autocomplete="off">
+                placeholder="Search seeds (e.g., Tomato, Palak, Marigold)..." autocomplete="off">
               <button type="submit" class="header-search-btn">Search</button>
             </form>
             <div id="global-search-suggestions" class="search-suggestions-dropdown" role="listbox" aria-label="Search suggestions"></div>
@@ -171,10 +171,10 @@
               </li>
               <li class="main-nav-item">
                 <a href="shop.html" class="main-nav-link ${activeClass('shop.html')}" aria-haspopup="true">
-                  Shop Seeds (25) <span aria-hidden="true">▾</span>
+                  Shop Seeds <span aria-hidden="true">▾</span>
                 </a>
                 <ul class="nav-dropdown-menu" aria-label="Seed categories">
-                  <li><a href="shop.html"><span>All 25 Seed Varieties</span> <span class="badge badge-sage">25</span></a></li>
+                  <li><a href="shop.html"><span>All Seeds</span> <span class="badge badge-sage">25</span></a></li>
                   <li><a href="shop.html?category=Fruit+Seeds"><span>Fruit Seeds</span> <span class="badge badge-sage">5</span></a></li>
                   <li><a href="shop.html?category=Vegetable+Seeds"><span>Vegetable Seeds</span> <span class="badge badge-sage">5</span></a></li>
                   <li><a href="shop.html?category=Field-Crop+Seeds"><span>Field-Crop Seeds</span> <span class="badge badge-sage">5</span></a></li>
@@ -186,7 +186,7 @@
                 <a href="seasonal-picks.html" class="main-nav-link ${activeClass('seasonal-picks.html')}">Seasonal Picks</a>
               </li>
               <li class="main-nav-item">
-                <a href="sowing-calendar.html" class="main-nav-link ${activeClass('sowing-calendar.html')}">Islamabad Sowing Calendar</a>
+                <a href="sowing-calendar.html" class="main-nav-link ${activeClass('sowing-calendar.html')}">Sowing Calendar</a>
               </li>
               <li class="main-nav-item">
                 <a href="seed-finder.html" class="main-nav-link ${activeClass('seed-finder.html')}">Seed Finder</a>
@@ -195,10 +195,10 @@
                 <a href="growing-guides.html" class="main-nav-link ${activeClass('growing-guides.html')}">Growing Guides</a>
               </li>
               <li class="main-nav-item">
-                <a href="starter-kits.html" class="main-nav-link ${activeClass('starter-kits.html')}">Starter Kits &amp; Seed Box</a>
+                <a href="starter-kits.html" class="main-nav-link ${activeClass('starter-kits.html')}">Starter Kits</a>
               </li>
               <li class="main-nav-item">
-                <a href="bulk-business.html" class="main-nav-link ${activeClass('bulk-business.html')}">Bulk Supply (B2B)</a>
+                <a href="bulk-business.html" class="main-nav-link ${activeClass('bulk-business.html')}">Bulk Supply</a>
               </li>
               <li class="main-nav-item">
                 <a href="about.html" class="main-nav-link ${activeClass('about.html')}">About</a>
@@ -224,58 +224,58 @@
               <div class="footer-brand-badge">
                 <img src="assets/images/brand/seedistry-logo-header.webp" alt="Seedistry logo" width="135" height="73" loading="lazy">
               </div>
-              <p><strong>Grow Green. Grow Local.</strong><br><em>Beej se Bagh Tak — From Seed to Garden.</em></p>
+              <p><strong>Grow Green. Grow Local.</strong><br><em>Beej se Bagh Tak</em></p>
               <p style="font-size: var(--text-xs); color: var(--color-text-inverse-muted);">
-                Islamabad-focused online seed store featuring 25 premium seed varieties across 5 specialist categories, linked growing guides, and bulk seed supply.
+                Quality seeds and growing guides for Islamabad growers.
               </p>
             </div>
 
             <div class="footer-col">
               <h3>Seed Categories</h3>
               <ul class="footer-links">
-                <li><a href="shop.html?category=Fruit+Seeds">Fruit Seeds (5)</a></li>
-                <li><a href="shop.html?category=Vegetable+Seeds">Vegetable Seeds (5)</a></li>
-                <li><a href="shop.html?category=Field-Crop+Seeds">Field-Crop Seeds (5)</a></li>
-                <li><a href="shop.html?category=Flower+Seeds">Flower Seeds (5)</a></li>
-                <li><a href="shop.html?category=Herbs+%26+Ornamental-Plant+Seeds">Herbs &amp; Ornamental Seeds (5)</a></li>
-                <li><a href="starter-kits.html">Starter Kits &amp; Seed Boxes</a></li>
+                <li><a href="shop.html?category=Fruit+Seeds">Fruit Seeds</a></li>
+                <li><a href="shop.html?category=Vegetable+Seeds">Vegetable Seeds</a></li>
+                <li><a href="shop.html?category=Field-Crop+Seeds">Field-Crop Seeds</a></li>
+                <li><a href="shop.html?category=Flower+Seeds">Flower Seeds</a></li>
+                <li><a href="shop.html?category=Herbs+%26+Ornamental-Plant+Seeds">Herbs &amp; Ornamentals</a></li>
+                <li><a href="starter-kits.html">Starter Kits</a></li>
               </ul>
             </div>
 
             <div class="footer-col">
-              <h3>Planning &amp; Education</h3>
+              <h3>Guides &amp; Tools</h3>
               <ul class="footer-links">
-                <li><a href="sowing-calendar.html">Islamabad Sowing Calendar</a></li>
-                <li><a href="seasonal-picks.html">Seasonal Picks (Rabi / Spring / Kharif)</a></li>
-                <li><a href="seed-finder.html">Interactive Seed Finder</a></li>
-                <li><a href="growing-guides.html">QR Growing Guides Hub</a></li>
-                <li><a href="bulk-business.html">Bulk Seed Supply (B2B Enquiry)</a></li>
-                <li><a href="green-pledge.html">Seedistry Green Pledge</a></li>
+                <li><a href="sowing-calendar.html">Sowing Calendar</a></li>
+                <li><a href="seasonal-picks.html">Seasonal Picks</a></li>
+                <li><a href="seed-finder.html">Seed Finder</a></li>
+                <li><a href="growing-guides.html">Growing Guides</a></li>
+                <li><a href="bulk-business.html">Bulk Supply (B2B)</a></li>
+                <li><a href="green-pledge.html">Green Pledge</a></li>
               </ul>
             </div>
 
             <div class="footer-col">
-              <h3>Store Policies &amp; Info</h3>
+              <h3>Information</h3>
               <ul class="footer-links">
-                <li><a href="about.html">About Seedistry</a></li>
-                <li><a href="contact.html">Contact &amp; Grower Enquiries</a></li>
-                <li><a href="faq.html">Frequently Asked Questions</a></li>
-                <li><a href="germination-promise.html">Germination Promise Policy</a></li>
-                <li><a href="shipping-returns.html">Shipping &amp; Returns Policy</a></li>
-                <li><a href="privacy.html">Privacy Notice</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Support</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="germination-promise.html">Germination Promise</a></li>
+                <li><a href="shipping-returns.html">Shipping &amp; Returns</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
               </ul>
               <div style="margin-top: var(--space-3);">
-                <button type="button" class="btn btn-sm btn-secondary" id="footer-reset-demo-btn">Reset Cart &amp; Preferences</button>
+                <button type="button" class="btn btn-sm btn-secondary" id="footer-reset-demo-btn">Reset Demo Data</button>
               </div>
             </div>
           </div>
 
           <div class="footer-bottom">
             <div>
-              &copy; 2026 Seedistry. Islamabad, Pakistan • <code>seedistry.store</code>
+              &copy; 2026 Seedistry • Islamabad, Pakistan
             </div>
             <div>
-              <strong>Grow Green. Grow Local.</strong> Serving home gardeners, kitchen farms, and green spaces across Islamabad &amp; Rawalpindi.
+              Serving home gardeners and urban farms across Islamabad &amp; Rawalpindi.
             </div>
           </div>
         </div>

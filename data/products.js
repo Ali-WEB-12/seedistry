@@ -95,22 +95,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 40,
     "images": [
       {
-        "url": "assets/images/products/papaya-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Papaya Seeds (Carica papaya)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/papaya-seeds-detail.webp",
-        "alt": "Seed morphology reference for Papaya Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/papaya-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Papaya",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/papaya-seeds.webp",
+        "alt": "Papaya Seeds (Carica papaya)",
+        "caption": "Papaya Seeds (Papeeta (پپیتا)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -223,22 +211,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 53,
     "images": [
       {
-        "url": "assets/images/products/watermelon-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Watermelon Seeds (Citrullus lanatus)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/watermelon-seeds-detail.webp",
-        "alt": "Seed morphology reference for Watermelon Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/watermelon-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Watermelon",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/watermelon-seeds.webp",
+        "alt": "Watermelon Seeds (Citrullus lanatus)",
+        "caption": "Watermelon Seeds (Tarbooz (تربوز)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -347,22 +323,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 45,
     "images": [
       {
-        "url": "assets/images/products/sweet-melon-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Sweet Melon (Musk Melon) Seeds (Cucumis melo)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/sweet-melon-seeds-detail.webp",
-        "alt": "Seed morphology reference for Sweet Melon (Musk Melon) Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/sweet-melon-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Sweet Melon (Musk Melon)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/sweet-melon-seeds.webp",
+        "alt": "Sweet Melon (Musk Melon) Seeds (Cucumis melo)",
+        "caption": "Sweet Melon (Musk Melon) Seeds (Kharbooza (خربوزہ)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -461,22 +425,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 22,
     "images": [
       {
-        "url": "assets/images/products/cape-gooseberry-rasbhari-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Cape Gooseberry (Rasbhari) Seeds (Physalis peruviana)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/cape-gooseberry-rasbhari-seeds-detail.webp",
-        "alt": "Seed morphology reference for Cape Gooseberry (Rasbhari) Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/cape-gooseberry-rasbhari-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Cape Gooseberry (Rasbhari)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/cape-gooseberry-rasbhari-seeds.webp",
+        "alt": "Cape Gooseberry (Rasbhari) Seeds (Physalis peruviana)",
+        "caption": "Cape Gooseberry (Rasbhari) Seeds (Rasbhari (رس بھری)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -574,22 +526,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 19,
     "images": [
       {
-        "url": "assets/images/products/guava-seedling-propagation-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Guava Seeds (Seedling & Rootstock Propagation) (Psidium guajava)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/guava-seedling-propagation-seeds-detail.webp",
-        "alt": "Seed morphology reference for Guava Seeds (Seedling & Rootstock Propagation)",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/guava-seedling-propagation-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Guava (Seedling & Rootstock Propagation)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/guava-seedling-propagation-seeds.webp",
+        "alt": "Guava Seeds (Seedling & Rootstock Propagation) (Psidium guajava)",
+        "caption": "Guava Seeds (Seedling & Rootstock Propagation) (Amrood (امرود)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -701,22 +641,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 65,
     "images": [
       {
-        "url": "assets/images/products/tomato-kitchen-garden-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Tomato Seeds (Kitchen Garden Type) (Solanum lycopersicum)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/tomato-kitchen-garden-seeds-detail.webp",
-        "alt": "Seed morphology reference for Tomato Seeds (Kitchen Garden Type)",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/tomato-kitchen-garden-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Tomato (Kitchen Garden Type)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/tomato-kitchen-garden-seeds.webp",
+        "alt": "Tomato Seeds (Kitchen Garden Type) (Solanum lycopersicum)",
+        "caption": "Tomato Seeds (Kitchen Garden Type) (Tamatar (ٹماٹر)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -827,22 +755,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 58,
     "images": [
       {
-        "url": "assets/images/products/hot-green-chili-pepper-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Hot Green Chili Pepper Seeds (Capsicum annuum)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/hot-green-chili-pepper-seeds-detail.webp",
-        "alt": "Seed morphology reference for Hot Green Chili Pepper Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/hot-green-chili-pepper-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Hot Green Chili Pepper",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/hot-green-chili-pepper-seeds.webp",
+        "alt": "Hot Green Chili Pepper Seeds (Capsicum annuum)",
+        "caption": "Hot Green Chili Pepper Seeds (Hari Mirch (ہری مرچ)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -955,22 +871,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 75,
     "images": [
       {
-        "url": "assets/images/products/okra-bhindi-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Okra (Ladyfinger) Seeds (Abelmoschus esculentus)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/okra-bhindi-seeds-detail.webp",
-        "alt": "Seed morphology reference for Okra (Ladyfinger) Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/okra-bhindi-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Okra (Ladyfinger)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/okra-bhindi-seeds.webp",
+        "alt": "Okra (Ladyfinger) Seeds (Abelmoschus esculentus)",
+        "caption": "Okra (Ladyfinger) Seeds (Bhindi (بھنڈی)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -1083,22 +987,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 90,
     "images": [
       {
-        "url": "assets/images/products/spinach-palak-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Spinach (Palak) Seeds (Spinacia oleracea)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/spinach-palak-seeds-detail.webp",
-        "alt": "Seed morphology reference for Spinach (Palak) Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/spinach-palak-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Spinach (Palak)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/spinach-palak-seeds.webp",
+        "alt": "Spinach (Palak) Seeds (Spinacia oleracea)",
+        "caption": "Spinach (Palak) Seeds (Palak (پالک)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -1207,22 +1099,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 58,
     "images": [
       {
-        "url": "assets/images/products/carrot-gajar-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Carrot Seeds (Daucus carota subsp. sativus)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/carrot-gajar-seeds-detail.webp",
-        "alt": "Seed morphology reference for Carrot Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/carrot-gajar-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Carrot",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/carrot-gajar-seeds.webp",
+        "alt": "Carrot Seeds (Daucus carota subsp. sativus)",
+        "caption": "Carrot Seeds (Gajar (گاجر)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -1330,22 +1210,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 50,
     "images": [
       {
-        "url": "assets/images/products/bread-wheat-field-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Bread Wheat Seeds (Field Trial & Farm Pack) (Triticum aestivum)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/bread-wheat-field-seeds-detail.webp",
-        "alt": "Seed morphology reference for Bread Wheat Seeds (Field Trial & Farm Pack)",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/bread-wheat-field-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Bread Wheat (Field Trial & Farm Pack)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/bread-wheat-field-seeds.webp",
+        "alt": "Bread Wheat Seeds (Field Trial & Farm Pack) (Triticum aestivum)",
+        "caption": "Bread Wheat Seeds (Field Trial & Farm Pack) (Gandum (گندم)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -1457,22 +1325,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 50,
     "images": [
       {
-        "url": "assets/images/products/grain-maize-corn-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Grain Maize (Corn) Seeds (Zea mays)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/grain-maize-corn-seeds-detail.webp",
-        "alt": "Seed morphology reference for Grain Maize (Corn) Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/grain-maize-corn-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Grain Maize (Corn)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/grain-maize-corn-seeds.webp",
+        "alt": "Grain Maize (Corn) Seeds (Zea mays)",
+        "caption": "Grain Maize (Corn) Seeds (Makai (مکئی)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -1579,22 +1435,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 39,
     "images": [
       {
-        "url": "assets/images/products/desi-chickpea-gram-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Desi Chickpea (Gram) Seeds (Cicer arietinum)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/desi-chickpea-gram-seeds-detail.webp",
-        "alt": "Seed morphology reference for Desi Chickpea (Gram) Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/desi-chickpea-gram-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Desi Chickpea (Gram)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/desi-chickpea-gram-seeds.webp",
+        "alt": "Desi Chickpea (Gram) Seeds (Cicer arietinum)",
+        "caption": "Desi Chickpea (Gram) Seeds (Kala Chana (کالا چنا)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -1703,22 +1547,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 60,
     "images": [
       {
-        "url": "assets/images/products/yellow-mustard-sarson-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Yellow Mustard (Sarson) Seeds (Brassica rapa)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/yellow-mustard-sarson-seeds-detail.webp",
-        "alt": "Seed morphology reference for Yellow Mustard (Sarson) Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/yellow-mustard-sarson-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Yellow Mustard (Sarson)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/yellow-mustard-sarson-seeds.webp",
+        "alt": "Yellow Mustard (Sarson) Seeds (Brassica rapa)",
+        "caption": "Yellow Mustard (Sarson) Seeds (Sarson (سرسوں)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -1826,22 +1658,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 32,
     "images": [
       {
-        "url": "assets/images/products/groundnut-peanut-field-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Groundnut (Peanut) Sowing Seeds (Arachis hypogaea)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/groundnut-peanut-field-seeds-detail.webp",
-        "alt": "Seed morphology reference for Groundnut (Peanut) Sowing Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/groundnut-peanut-field-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Groundnut (Peanut) Sowing",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/groundnut-peanut-field-seeds.webp",
+        "alt": "Groundnut (Peanut) Sowing Seeds (Arachis hypogaea)",
+        "caption": "Groundnut (Peanut) Sowing Seeds (Moong Phali (مونگ پھلی)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -1956,22 +1776,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 75,
     "images": [
       {
-        "url": "assets/images/products/french-marigold-seeds-packet.webp",
-        "alt": "Seedistry seed packet for French Marigold Seeds (Tagetes patula)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/french-marigold-seeds-detail.webp",
-        "alt": "Seed morphology reference for French Marigold Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/french-marigold-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature French Marigold",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/french-marigold-seeds.webp",
+        "alt": "French Marigold Seeds (Tagetes patula)",
+        "caption": "French Marigold Seeds (Gainda (گیندا)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -2083,22 +1891,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 55,
     "images": [
       {
-        "url": "assets/images/products/zinnia-elegans-mixed-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Zinnia Elegans Mixed Seeds (Zinnia elegans)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/zinnia-elegans-mixed-seeds-detail.webp",
-        "alt": "Seed morphology reference for Zinnia Elegans Mixed Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/zinnia-elegans-mixed-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Zinnia Elegans Mixed",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/zinnia-elegans-mixed-seeds.webp",
+        "alt": "Zinnia Elegans Mixed Seeds (Zinnia elegans)",
+        "caption": "Zinnia Elegans Mixed Seeds (Zinnia (زینیا)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -2194,22 +1990,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 38,
     "images": [
       {
-        "url": "assets/images/products/garden-petunia-mixed-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Garden Petunia Mixed Seeds (Petunia × atkinsiana)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/garden-petunia-mixed-seeds-detail.webp",
-        "alt": "Seed morphology reference for Garden Petunia Mixed Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/garden-petunia-mixed-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Garden Petunia Mixed",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/garden-petunia-mixed-seeds.webp",
+        "alt": "Garden Petunia Mixed Seeds (Petunia × atkinsiana)",
+        "caption": "Garden Petunia Mixed Seeds (Petunia (پیٹونیا)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -2320,22 +2104,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 58,
     "images": [
       {
-        "url": "assets/images/products/pot-marigold-calendula-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Pot Marigold (Calendula) Seeds (Calendula officinalis)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/pot-marigold-calendula-seeds-detail.webp",
-        "alt": "Seed morphology reference for Pot Marigold (Calendula) Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/pot-marigold-calendula-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Pot Marigold (Calendula)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/pot-marigold-calendula-seeds.webp",
+        "alt": "Pot Marigold (Calendula) Seeds (Calendula officinalis)",
+        "caption": "Pot Marigold (Calendula) Seeds (Gul-e-Ashrafi (گل اشرفی)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -2431,22 +2203,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 26,
     "images": [
       {
-        "url": "assets/images/products/sweet-pea-ornamental-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Sweet Pea (Ornamental Climbing) Seeds (Lathyrus odoratus)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/sweet-pea-ornamental-seeds-detail.webp",
-        "alt": "Seed morphology reference for Sweet Pea (Ornamental Climbing) Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/sweet-pea-ornamental-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Sweet Pea (Ornamental Climbing)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/sweet-pea-ornamental-seeds.webp",
+        "alt": "Sweet Pea (Ornamental Climbing) Seeds (Lathyrus odoratus)",
+        "caption": "Sweet Pea (Ornamental Climbing) Seeds (Meethi Matar Phool (میٹھی مٹر پھول)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -2559,22 +2319,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 97,
     "images": [
       {
-        "url": "assets/images/products/coriander-dhania-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Coriander (Cilantro) Sowing Seeds (Coriandrum sativum)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/coriander-dhania-seeds-detail.webp",
-        "alt": "Seed morphology reference for Coriander (Cilantro) Sowing Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/coriander-dhania-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Coriander (Cilantro) Sowing",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/coriander-dhania-seeds.webp",
+        "alt": "Coriander (Cilantro) Sowing Seeds (Coriandrum sativum)",
+        "caption": "Coriander (Cilantro) Sowing Seeds (Dhania (دھنیا)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -2674,22 +2422,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 40,
     "images": [
       {
-        "url": "assets/images/products/common-mint-pudina-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Common Mint Seeds (Mentha spicata)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/common-mint-pudina-seeds-detail.webp",
-        "alt": "Seed morphology reference for Common Mint Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/common-mint-pudina-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Common Mint",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/common-mint-pudina-seeds.webp",
+        "alt": "Common Mint Seeds (Mentha spicata)",
+        "caption": "Common Mint Seeds (Pudina (پودینہ)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -2801,22 +2537,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 66,
     "images": [
       {
-        "url": "assets/images/products/sweet-basil-niazbo-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Sweet Basil Seeds (Ocimum basilicum)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/sweet-basil-niazbo-seeds-detail.webp",
-        "alt": "Seed morphology reference for Sweet Basil Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/sweet-basil-niazbo-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Sweet Basil",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/sweet-basil-niazbo-seeds.webp",
+        "alt": "Sweet Basil Seeds (Ocimum basilicum)",
+        "caption": "Sweet Basil Seeds (Niazbo (نیازبو)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": true,
@@ -2927,22 +2651,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 79,
     "images": [
       {
-        "url": "assets/images/products/fenugreek-methi-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Fenugreek (Methi) Sowing Seeds (Trigonella foenum-graecum)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/fenugreek-methi-seeds-detail.webp",
-        "alt": "Seed morphology reference for Fenugreek (Methi) Sowing Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/fenugreek-methi-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Fenugreek (Methi) Sowing",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/fenugreek-methi-seeds.webp",
+        "alt": "Fenugreek (Methi) Sowing Seeds (Trigonella foenum-graecum)",
+        "caption": "Fenugreek (Methi) Sowing Seeds (Methi (میتھی)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,
@@ -3040,22 +2752,10 @@ window.Seedistry.PRODUCTS = [
     "stock": 25,
     "images": [
       {
-        "url": "assets/images/products/rainbow-coleus-ornamental-seeds-packet.webp",
-        "alt": "Seedistry seed packet for Rainbow Coleus (Ornamental Foliage) Seeds (Coleus scutellarioides)",
-        "caption": "Seedistry Moisture-Barrier Seed Packet — Foil-sealed for freshness and viability during transit.",
-        "type": "Seedistry packet"
-      },
-      {
-        "url": "assets/images/products/rainbow-coleus-ornamental-seeds-detail.webp",
-        "alt": "Seed morphology reference for Rainbow Coleus (Ornamental Foliage) Seeds",
-        "caption": "Seed Morphology Reference — Educational botanical diagram for grower reference.",
-        "type": "Seed reference diagram"
-      },
-      {
-        "url": "assets/images/products/rainbow-coleus-ornamental-seeds-plant.webp",
-        "alt": "Representative botanical illustration of mature Rainbow Coleus (Ornamental Foliage)",
-        "caption": "Botanical Species Reference — Illustrates typical plant habit for home and garden growers.",
-        "type": "Representative plant image"
+        "url": "assets/images/products/rainbow-coleus-ornamental-seeds.webp",
+        "alt": "Rainbow Coleus (Ornamental Foliage) Seeds (Coleus scutellarioides)",
+        "caption": "Rainbow Coleus (Ornamental Foliage) Seeds (Coleus (کولیس آرائشی پودا)) — Plant & produce view.",
+        "type": "Plant / Crop View"
       }
     ],
     "featured": false,

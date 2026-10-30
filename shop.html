@@ -23,7 +23,7 @@
   <nav class="breadcrumb-bar" aria-label="Breadcrumb">
     <div class="container">
       <ol class="breadcrumb-list">
-        <li><a href="index.html">Home</a></li><li aria-current="page"><strong>Shop Seeds (25 Varieties)</strong></li>
+        <li><a href="index.html">Home</a></li><li aria-current="page"><strong>Shop Seeds</strong></li>
       </ol>
     </div>
   </nav>
@@ -33,24 +33,24 @@
     <section class="section-sm">
       <div class="container">
         <div class="notice-banner" style="background: var(--color-bg-stone); border-left: 4px solid var(--color-forest);">
-          <strong>Islamabad Seed Catalogue:</strong> 25 verified seed varieties with explicit packet weights, germination specifications, and seasonal sowing windows.
+          25 verified seed varieties for Islamabad gardens and farms.
         </div>
 
         <div class="shop-layout">
           <!-- Filter Sidebar -->
           <aside class="filter-sidebar" id="shop-filter-sidebar" aria-label="Seed catalogue filters">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3);">
-              <h2 style="font-size: var(--text-lg); margin: 0;">Filter Seeds</h2>
+              <h2 style="font-size: var(--text-lg); margin: 0;">Filters</h2>
               <button type="button" class="btn btn-sm btn-secondary" id="mobile-filter-close-btn" style="display: none;">Close ✕</button>
             </div>
 
             <div class="filter-group">
-              <label for="shop-filter-search" class="filter-group-title">Keyword / Urdu Search</label>
-              <input type="search" id="shop-filter-search" class="form-control" placeholder="e.g., Palak, Gajar, Tomato, Sarson...">
+              <label for="shop-filter-search" class="filter-group-title">Search Catalogue</label>
+              <input type="search" id="shop-filter-search" class="form-control" placeholder="e.g., Tomato, Palak, Marigold...">
             </div>
 
             <div class="filter-group">
-              <div class="filter-group-title">Seed Category (OR within group)</div>
+              <div class="filter-group-title">Category</div>
               <ul class="filter-checkbox-list">
                 <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="category" value="Fruit Seeds"> Fruit Seeds (5)</label></li>
                 <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="category" value="Vegetable Seeds"> Vegetable Seeds (5)</label></li>
@@ -63,34 +63,33 @@
             <div class="filter-group">
               <div class="filter-group-title">Sowing Season</div>
               <ul class="filter-checkbox-list">
-                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="season" value="Rabi"> Rabi (Autumn / Winter)</label></li>
-                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="season" value="Spring"> Spring (Feb – Mar)</label></li>
-                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="season" value="Kharif"> Kharif (Apr – Jul)</label></li>
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="season" value="Rabi"> Rabi (Winter)</label></li>
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="season" value="Spring"> Spring</label></li>
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="season" value="Kharif"> Kharif (Monsoon)</label></li>
               </ul>
             </div>
 
             <div class="filter-group">
               <div class="filter-group-title">Growing Space</div>
               <ul class="filter-checkbox-list">
-                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="space" value="Balcony & Terrace Pots"> Balcony &amp; Terrace Pots</label></li>
-                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="space" value="Kitchen Garden Beds"> Kitchen Garden Beds</label></li>
-                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="space" value="Lawns & Courtyards"> Lawns &amp; Courtyards</label></li>
-                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="space" value="Farm & Field Plots"> Farm &amp; Field Plots</label></li>
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="space" value="Balcony & Terrace Pots"> Balcony &amp; Pots</label></li>
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="space" value="Kitchen Garden Beds"> Kitchen Beds</label></li>
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="space" value="Lawns & Courtyards"> Lawns &amp; Borders</label></li>
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="space" value="Farm & Field Plots"> Farm Plots</label></li>
               </ul>
             </div>
 
             <div class="filter-group">
-              <div class="filter-group-title">Packet Measurement Format</div>
-              <p style="font-size: 0.72rem; color: var(--color-text-muted); margin-bottom: 6px;">Seed count and weight are separated to avoid misleading numeric comparisons.</p>
+              <div class="filter-group-title">Packet Format</div>
               <ul class="filter-checkbox-list">
-                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="packFormat" value="count"> By Seed Count (Seeds)</label></li>
-                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="packFormat" value="weight"> By Weight (g / kg)</label></li>
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="packFormat" value="count"> Seed Count</label></li>
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="packFormat" value="weight"> By Weight</label></li>
               </ul>
             </div>
 
             <div class="filter-group">
               <label for="shop-price-range" class="filter-group-title">
-                Max Starting Packet Price: <span id="shop-price-display">PKR 1,000</span>
+                Max Price: <span id="shop-price-display">PKR 1,000</span>
               </label>
               <input type="range" id="shop-price-range" min="100" max="1000" step="20" value="1000" style="width: 100%;">
             </div>
@@ -101,12 +100,12 @@
             <div class="shop-toolbar">
               <div>
                 <button type="button" class="btn btn-sm btn-secondary" id="mobile-filter-drawer-btn" style="margin-right: 8px;">☰ Filters</button>
-                <strong id="shop-result-count-top" aria-live="polite">Showing 12 of 25 matching seed varieties</strong>
+                <strong id="shop-result-count-top" aria-live="polite">Showing 12 of 25 seeds</strong>
               </div>
               <div style="display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap;">
-                <label for="shop-sort-select" style="font-size: var(--text-xs); font-weight: 700;">Sort by:</label>
+                <label for="shop-sort-select" style="font-size: var(--text-xs); font-weight: 700;">Sort:</label>
                 <select id="shop-sort-select" class="form-select" style="width: auto; padding: 0.4rem 0.75rem; font-size: var(--text-xs);">
-                  <option value="featured">Featured First</option>
+                  <option value="featured">Featured</option>
                   <option value="price-asc">Price: Low to High</option>
                   <option value="price-desc">Price: High to Low</option>
                   <option value="name-asc">Name: A to Z</option>
@@ -125,7 +124,7 @@
 
             <div style="text-align: center; margin-top: var(--space-8);">
               <p id="shop-result-count-bottom" style="font-size: var(--text-sm); color: var(--color-text-muted); margin-bottom: var(--space-3);"></p>
-              <button type="button" class="btn btn-primary" id="shop-load-more-btn">Load More Seed Varieties</button>
+              <button type="button" class="btn btn-primary" id="shop-load-more-btn">Load More</button>
             </div>
           </div>
         </div>

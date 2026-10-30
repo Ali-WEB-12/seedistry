@@ -101,16 +101,17 @@
         <div class="pdp-grid">
           <!-- Gallery Column -->
           <div>
-            <div class="gallery-main-frame" tabindex="0" id="pdp-gallery-frame" aria-label="Product image gallery. Use Left and Right arrow keys to switch images.">
+            <div class="gallery-main-frame" tabindex="0" id="pdp-gallery-frame" aria-label="Product image gallery.">
               <img src="${Seedistry.escapeHtml(curImg.url)}" alt="${Seedistry.escapeHtml(curImg.alt)}" id="pdp-main-img" width="640" height="640">
               <div class="gallery-caption-bar">
-                <span><strong>${Seedistry.escapeHtml(curImg.type)}:</strong> ${Seedistry.escapeHtml(curImg.caption)}</span>
+                <span>${Seedistry.escapeHtml(curImg.caption || curImg.alt)}</span>
                 <button type="button" class="btn btn-sm btn-secondary" id="pdp-enlarge-btn">Enlarge</button>
               </div>
             </div>
+            ${product.images.length > 1 ? `
             <div class="gallery-thumbs" role="group" aria-label="Product image thumbnails">
               ${thumbsHtml}
-            </div>
+            </div>` : ''}
           </div>
 
           <!-- Buy & Identity Column -->
@@ -122,7 +123,7 @@
 
             <h1 style="font-size: var(--text-2xl); margin-bottom: 4px;">${Seedistry.escapeHtml(product.name)}</h1>
             <p style="font-size: var(--text-md); color: var(--color-text-muted); margin-bottom: var(--space-3);">
-              <em>${Seedistry.escapeHtml(product.botanicalName)}</em> • Local Name: <strong class="urdu-text">${Seedistry.escapeHtml(product.urduName)}</strong> (SKU: <code>${Seedistry.escapeHtml(product.sku)}</code>)
+              <em>${Seedistry.escapeHtml(product.botanicalName)}</em> • <strong class="urdu-text">${Seedistry.escapeHtml(product.urduName)}</strong>
             </p>
 
             <div style="font-family: var(--font-heading); font-size: var(--text-xl); font-weight: 700; color: var(--color-forest); margin-bottom: var(--space-3);" id="pdp-price-display">
@@ -134,12 +135,12 @@
             </p>
 
             <div style="margin: var(--space-4) 0;">
-              <label class="form-label">1. Choose Packet Option ${hasMultiVariants ? '(Required)' : ''}:</label>
+              <label class="form-label">Packet Size:</label>
               <div class="variant-selector-grid">
                 ${variantsHtml}
               </div>
               <div class="form-error" id="pdp-variant-error" role="alert">
-                Please select a packet size option above before adding to cart.
+                Please select a packet size.
               </div>
             </div>
 
@@ -151,11 +152,11 @@
               </div>
               <button type="button" class="btn btn-primary" id="pdp-add-to-cart-btn" style="flex: 1;">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right: 4px;"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-                <span>Add Packet to Cart</span>
+                <span>Add to Cart</span>
               </button>
               <button type="button" class="btn btn-secondary ${isWishlisted ? 'btn-wishlist-active' : ''}" id="pdp-wishlist-btn" aria-pressed="${isWishlisted ? 'true' : 'false'}">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="${isWishlisted ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right: 4px;"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-                <span>${isWishlisted ? 'Saved in Wishlist' : 'Save to Wishlist'}</span>
+                <span>${isWishlisted ? 'Saved' : 'Save'}</span>
               </button>
             </div>
 
@@ -163,49 +164,49 @@
             <table class="spec-table" aria-label="Seed specifications summary" style="margin-bottom: var(--space-5);">
               <tbody>
                 <tr>
-                  <th>Seed Type / Cultivar Status</th>
+                  <th>Seed Type</th>
                   <td>${Seedistry.escapeHtml(product.seedType)}</td>
                 </tr>
                 <tr>
-                  <th>Seed Treatment Status</th>
+                  <th>Treatment</th>
                   <td><strong style="color: var(--color-terracotta-dark);">${Seedistry.escapeHtml(product.seedTreatment)}</strong></td>
                 </tr>
                 <tr>
-                  <th>Suitable Growing Spaces</th>
+                  <th>Growing Spaces</th>
                   <td>${Seedistry.escapeHtml(product.growingSpaces.join(', '))}</td>
                 </tr>
                 <tr>
-                  <th>Sun Exposure</th>
+                  <th>Sunlight</th>
                   <td>${Seedistry.escapeHtml(product.sunRequirements)}</td>
                 </tr>
                 <tr>
-                  <th>Islamabad Sowing Months</th>
-                  <td>${product.sowingMonths ? Seedistry.escapeHtml(product.sowingMonths.join(', ')) + ' (' + Seedistry.escapeHtml(product.seasons.join(', ')) + ')' : 'To be confirmed locally'}</td>
+                  <th>Sowing Months</th>
+                  <td>${product.sowingMonths ? Seedistry.escapeHtml(product.sowingMonths.join(', ')) + ' (' + Seedistry.escapeHtml(product.seasons.join(', ')) + ')' : 'Local seasons'}</td>
                 </tr>
                 <tr>
-                  <th>Sowing Method &amp; Depth</th>
-                  <td>${Seedistry.escapeHtml(product.sowingMethod)} • Depth: ${product.sowingDepth ? Seedistry.escapeHtml(product.sowingDepth) : '<em>To be confirmed</em>'}</td>
+                  <th>Method &amp; Depth</th>
+                  <td>${Seedistry.escapeHtml(product.sowingMethod)} • Depth: ${product.sowingDepth ? Seedistry.escapeHtml(product.sowingDepth) : 'See guide'}</td>
                 </tr>
                 <tr>
-                  <th>Plant Spacing</th>
-                  <td>${Seedistry.escapeHtml(product.spacing || 'To be confirmed')}</td>
+                  <th>Spacing</th>
+                  <td>${Seedistry.escapeHtml(product.spacing || 'See guide')}</td>
                 </tr>
                 <tr>
                   <th>Germination &amp; Maturity</th>
-                  <td>Emergence: ${Seedistry.escapeHtml(product.germinationRange)} • Maturity: ${Seedistry.escapeHtml(product.maturityRange)}</td>
+                  <td>Emergence: ${Seedistry.escapeHtml(product.germinationRange)} • Harvest: ${Seedistry.escapeHtml(product.maturityRange)}</td>
                 </tr>
                 <tr>
-                  <th>QR Packet Growing Guide</th>
-                  <td><a href="guide.html?slug=${encodeURIComponent(product.growingGuideSlug)}" style="font-weight: 700;">Scan / Open Linked Growing Guide →</a></td>
+                  <th>Growing Guide</th>
+                  <td><a href="guide.html?slug=${encodeURIComponent(product.growingGuideSlug)}" style="font-weight: 700;">View Growing Guide →</a></td>
                 </tr>
               </tbody>
             </table>
 
-            <!-- Vertically Collapsible Sections (Baymard Guideline #751) -->
+            <!-- Vertically Collapsible Sections -->
             <div class="accordion-group">
               <div class="accordion-item">
                 <button type="button" class="accordion-trigger" aria-expanded="true">
-                  <span>Detailed Description &amp; Growing Context</span>
+                  <span>Description</span>
                   <span aria-hidden="true">▾</span>
                 </button>
                 <div class="accordion-panel">
@@ -218,20 +219,20 @@
 
               <div class="accordion-item">
                 <button type="button" class="accordion-trigger" aria-expanded="false">
-                  <span>Watering, Soil &amp; Seed Storage Instructions</span>
+                  <span>Care &amp; Storage</span>
                   <span aria-hidden="true">▾</span>
                 </button>
                 <div class="accordion-panel" hidden>
                   <p><strong>Watering:</strong> ${Seedistry.escapeHtml(product.wateringNotes)}</p>
-                  <p><strong>Soil Preparation:</strong> ${Seedistry.escapeHtml(product.soilNotes)}</p>
-                  <p><strong>Package Contents:</strong> ${Seedistry.escapeHtml(product.packageContents)}</p>
+                  <p><strong>Soil:</strong> ${Seedistry.escapeHtml(product.soilNotes)}</p>
+                  <p><strong>Contents:</strong> ${Seedistry.escapeHtml(product.packageContents)}</p>
                   <p><strong>Storage:</strong> ${Seedistry.escapeHtml(product.storageInstructions)}</p>
                 </div>
               </div>
 
               <div class="accordion-item">
                 <button type="button" class="accordion-trigger" aria-expanded="false">
-                  <span>Safety Warnings &amp; Agronomic Limitations</span>
+                  <span>Safety &amp; Handling</span>
                   <span aria-hidden="true">▾</span>
                 </button>
                 <div class="accordion-panel" hidden>
@@ -243,12 +244,12 @@
 
               <div class="accordion-item">
                 <button type="button" class="accordion-trigger" aria-expanded="false">
-                  <span>Delivery, Returns &amp; Draft Germination Promise</span>
+                  <span>Delivery &amp; Guarantee</span>
                   <span aria-hidden="true">▾</span>
                 </button>
                 <div class="accordion-panel" hidden>
-                  <p><strong>Islamabad Delivery:</strong> Local courier rates and dispatch timelines are currently in draft status (to be confirmed prior to commercial launch).</p>
-                  <p><a href="germination-promise.html">View Draft Germination Promise Policy</a> • <a href="shipping-returns.html">View Draft Shipping &amp; Returns Policy</a></p>
+                  <p>Fast delivery across Islamabad &amp; Rawalpindi. Free shipping on orders over PKR 1,500.</p>
+                  <p><a href="germination-promise.html">Germination Promise</a> • <a href="shipping-returns.html">Shipping &amp; Returns</a></p>
                 </div>
               </div>
             </div>
