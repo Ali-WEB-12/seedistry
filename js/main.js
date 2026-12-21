@@ -55,6 +55,12 @@
       navBackdrop.addEventListener('click', closeMobileNav);
     }
 
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && navBar && navBar.classList.contains('is-open')) {
+        closeMobileNav();
+      }
+    });
+
     // Auto-close menu when a navigation item is clicked
     if (navBar) {
       navBar.querySelectorAll('.main-nav-link, .nav-dropdown-menu a').forEach(function (link) {
@@ -64,11 +70,17 @@
       });
     }
 
-    /* 3. Homepage Featured Grid */
+    /* 3. Homepage Featured Grid & Dedicated Category Grids */
     const homeFeaturedMount = document.getElementById('home-featured-grid');
     if (homeFeaturedMount && Seedistry.productUI) {
       const featured = (Seedistry.PRODUCTS || []).filter(function (p) { return p.featured; }).slice(0, 8);
       Seedistry.productUI.renderGrid(homeFeaturedMount, featured);
+    }
+
+    const vegCatMount = document.getElementById('category-vegetable-grid');
+    if (vegCatMount && Seedistry.productUI) {
+      const vegList = (Seedistry.PRODUCTS || []).filter(function (p) { return p.category === 'Vegetable Seeds'; });
+      Seedistry.productUI.renderGrid(vegCatMount, vegList);
     }
 
     /* 4. Seasonal Picks Page Grids */
@@ -96,6 +108,16 @@
           if (q && (g.title + ' ' + g.subtitle + ' ' + g.overview).toLowerCase().indexOf(q) === -1) return false;
           return true;
         });
+
+        if (filtered.length === 0) {
+          guidesHubMount.innerHTML = `
+            <div class="notice-banner warn" style="grid-column: 1 / -1; text-align: center; padding: var(--space-8);">
+              <h3>No Growing Guides Match Your Search</h3>
+              <p>Try clearing the search box or switching the category filter back to "All Categories".</p>
+            </div>
+          `;
+          return;
+        }
 
         guidesHubMount.innerHTML = filtered.map(function (g) {
           const isSaved = Seedistry.wishlist && Seedistry.wishlist.hasGuide(g.slug);
@@ -161,13 +183,13 @@
             <p>We could not find an educational growing guide matching "<strong>${Seedistry.escapeHtml(requestedSlug || '')}</strong>".</p>
             <div style="display: flex; justify-content: center; gap: var(--space-3); margin-top: var(--space-4); flex-wrap: wrap;">
               <a href="growing-guides.html" class="btn btn-primary">Browse All Growing Guides</a>
-              <a href="shop.html" class="btn btn-secondary">Explore 25 Seed Varieties</a>
+              <a href="shop.html" class="btn btn-secondary">Explore 50 Seed Varieties</a>
             </div>
           </div>
         `;
         const guideRelatedGrid = document.getElementById('guide-linked-products');
-        if (guideRelatedGrid && guideRelatedGrid.closest('section')) {
-          guideRelatedGrid.closest('section').style.display = 'none';
+        if (guideRelatedGrid && guideRelatedGrid.parentElement) {
+          guideRelatedGrid.parentElement.style.display = 'none';
         }
         return;
       }

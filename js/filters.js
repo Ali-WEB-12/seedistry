@@ -170,8 +170,9 @@
         pills.push({ type: 'price', val: state.maxPrice, label: 'Max Base Price: ' + Seedistry.formatPKR(state.maxPrice) });
       }
 
+      const totalCatalog = (Seedistry.PRODUCTS || []).length;
       if (pills.length === 0) {
-        bar.innerHTML = '<span style="font-size: var(--text-xs); color: var(--color-text-muted);">Showing all 25 seed varieties across 5 categories.</span>';
+        bar.innerHTML = '<span style="font-size: var(--text-xs); color: var(--color-text-muted);">Showing all ' + totalCatalog + ' seed varieties across 5 categories.</span>';
         return;
       }
 
@@ -185,7 +186,11 @@
         chip.addEventListener('click', function () {
           const t = chip.getAttribute('data-remove-type');
           const v = chip.getAttribute('data-remove-val');
-          if (t === 'q') { state.q = ''; if (searchInput) searchInput.value = ''; }
+          if (t === 'q') {
+            state.q = '';
+            if (searchInput) searchInput.value = '';
+            if (globalSearchInput) globalSearchInput.value = '';
+          }
           if (t === 'category') state.categories = state.categories.filter(function (x) { return x !== v; });
           if (t === 'season') state.seasons = state.seasons.filter(function (x) { return x !== v; });
           if (t === 'space') state.spaces = state.spaces.filter(function (x) { return x !== v; });
@@ -212,6 +217,7 @@
       state.sortBy = 'featured';
       visibleLimit = PAGE_SIZE;
       if (searchInput) searchInput.value = '';
+      if (globalSearchInput) globalSearchInput.value = '';
       syncCheckboxesFromState();
       updateView();
     }
@@ -223,8 +229,9 @@
       const loadMoreBtn = document.getElementById('shop-load-more-btn');
       const sliced = matched.slice(0, visibleLimit);
 
+      const totalCatalog = (Seedistry.PRODUCTS || []).length;
       if (topCount) {
-        topCount.textContent = 'Showing ' + sliced.length + ' of ' + matched.length + ' matching seed varieties (25 total in catalogue)';
+        topCount.textContent = 'Showing ' + sliced.length + ' of ' + matched.length + ' matching seed varieties (' + totalCatalog + ' total in catalogue)';
       }
       if (bottomCount) {
         bottomCount.textContent = 'Displaying ' + sliced.length + ' of ' + matched.length + ' matched seed products';
@@ -354,6 +361,12 @@
     if (filterBackdrop) {
       filterBackdrop.addEventListener('click', closeFilterDrawer);
     }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && sidebar && sidebar.classList.contains('is-open')) {
+        closeFilterDrawer();
+      }
+    });
 
     syncCheckboxesFromState();
     updateView();

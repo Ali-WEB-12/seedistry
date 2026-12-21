@@ -5,7 +5,8 @@
 (function () {
   window.Seedistry = window.Seedistry || {};
   const STORAGE_KEY = 'seedistry_cart_v1';
-  const SHIPPING_TEST_KEY = 'seedistry_shipping_test_v1';
+  const FREE_SHIPPING_THRESHOLD_PKR = 1500;
+  const STANDARD_SHIPPING_PKR = 200;
 
   function getProductsMap() {
     const map = {};
@@ -93,7 +94,7 @@
     },
 
     /* Calculate totals using integer minor units (paisas: PKR * 100) */
-    getDetailedCart: function (useSampleShipping) {
+    getDetailedCart: function () {
       const pMap = getProductsMap();
       const rawItems = this.getItems();
       const lines = [];
@@ -121,15 +122,22 @@
         });
       });
 
-      const sampleShippingMinor = (useSampleShipping && lines.length > 0) ? 200 * 100 : 0;
-      const grandTotalMinor = subtotalMinor + sampleShippingMinor;
+      const thresholdMinor = FREE_SHIPPING_THRESHOLD_PKR * 100;
+      const qualifiesForFreeShipping = lines.length > 0 && subtotalMinor >= thresholdMinor;
+      const shippingMinor = (lines.length > 0 && !qualifiesForFreeShipping) ? STANDARD_SHIPPING_PKR * 100 : 0;
+      const grandTotalMinor = subtotalMinor + shippingMinor;
+      const remainingForFreePKR = qualifiesForFreeShipping ? 0 : Math.max(0, (thresholdMinor - subtotalMinor) / 100);
 
       return {
         lines: lines,
         totalUnits: totalUnits,
         subtotalPKR: subtotalMinor / 100,
-        shippingStatus: useSampleShipping ? 'PKR 200 (Standard Local Courier)' : (subtotalMinor >= 1500 * 100 ? 'FREE (Orders over PKR 1,500)' : 'PKR 200 (Calculated at Checkout)'),
-        shippingPKR: sampleShippingMinor / 100,
+        qualifiesForFreeShipping: qualifiesForFreeShipping,
+        remainingForFreePKR: remainingForFreePKR,
+        shippingStatus: lines.length === 0
+          ? 'PKR 0'
+          : (qualifiesForFreeShipping ? 'FREE (Orders over PKR 1,500)' : 'PKR 200 (Standard Islamabad Courier)'),
+        shippingPKR: shippingMinor / 100,
         grandTotalPKR: grandTotalMinor / 100
       };
     },
@@ -137,7 +145,7 @@
     updateHeaderCount: function () {
       const badge = document.getElementById('header-cart-count');
       if (!badge) return;
-      const details = this.getDetailedCart(false);
+      const details = this.getDetailedCart();
       badge.textContent = String(details.totalUnits);
     },
 
@@ -145,17 +153,15 @@
       const mount = document.getElementById('cart-page-mount');
       if (!mount) return;
 
-      let sampleShippingActive = Seedistry.storage ? Seedistry.storage.get(SHIPPING_TEST_KEY, false) : false;
-
       function draw() {
-        const cartData = cartApi.getDetailedCart(sampleShippingActive);
+        const cartData = cartApi.getDetailedCart();
         if (cartData.lines.length === 0) {
           mount.innerHTML = `
             <div class="notice-banner" style="text-align: center; padding: var(--space-10);">
               <h2>Your Shopping Cart is Empty</h2>
-              <p>Explore our 25 Islamabad seed varieties across fruits, vegetables, field crops, flowers, and herbs.</p>
+              <p>Explore our 50 Islamabad seed varieties across fruits, vegetables, field crops, flowers, and herbs.</p>
               <div style="display: flex; justify-content: center; gap: var(--space-3); margin-top: var(--space-4); flex-wrap: wrap;">
-                <a href="shop.html" class="btn btn-primary">Shop All 25 Seeds</a>
+                <a href="shop.html" class="btn btn-primary">Shop All 50 Seeds</a>
                 <a href="seed-finder.html" class="btn btn-secondary">Try the Seed Finder</a>
               </div>
             </div>
@@ -217,14 +223,12 @@
                 <span>Islamabad Delivery</span>
                 <strong>${Seedistry.escapeHtml(cartData.shippingStatus)}</strong>
               </div>
-              <div style="padding: var(--space-3) 0; border-bottom: 1px solid var(--color-bg-stone); font-size: var(--text-xs);">
-                <label style="display: flex; align-items: flex-start; gap: 8px; cursor: pointer;">
-                  <input type="checkbox" id="toggle-sample-shipping" ${sampleShippingActive ? 'checked' : ''} style="margin-top: 3px;">
-                  <span>Add <strong>PKR 200</strong> express Islamabad courier delivery</span>
-                </label>
-              </div>
+              ${!cartData.qualifiesForFreeShipping ? `
+              <div style="padding: var(--space-2) 0; border-bottom: 1px solid var(--color-bg-stone); font-size: var(--text-xs); color: var(--color-leaf-dark);">
+                Add <strong>${Seedistry.formatPKR(cartData.remainingForFreePKR)}</strong> more to unlock FREE delivery in Islamabad.
+              </div>` : ''}
               <div class="summary-total">
-                <span>Estimated Total</span>
+                <span>Order Total</span>
                 <span>${Seedistry.formatPKR(cartData.grandTotalPKR)}</span>
               </div>
               <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-2);">
@@ -232,32 +236,82 @@
               </p>
               <div style="margin-top: var(--space-4); display: flex; flex-direction: column; gap: var(--space-2);">
                 <a href="checkout.html" class="btn btn-primary btn-block">Proceed to Checkout</a>
+                <button type="button" class="btn btn-whatsapp btn-block" id="cart-whatsapp-order-btn">Order via WhatsApp (COD)</button>
                 <a href="shop.html" class="btn btn-secondary btn-block">Continue Shopping Seeds</a>
+              </div>
+              <div class="cart-partner-box" aria-label="FloraMesh planting partner upsell">
+                <div class="cart-partner-eyebrow">Need Pots, Soil or Setup?</div>
+                <strong>Seedistry &times; FloraMesh</strong>
+                <p>Pair these seeds with artisan Taxila pots, organic potting mix, IoT sensors, or on-site balcony planting in ISB/RWP.</p>
+                <div class="cart-partner-actions">
+                  <a href="${Seedistry.escapeHtml(Seedistry.buildPartnerUrl ? Seedistry.buildPartnerUrl('', 'cart_upsell', 'browse_partner') : 'https://floramesh.regongches.store/')}" target="_blank" rel="noopener" class="btn btn-sm btn-secondary btn-block">Browse FloraMesh ↗</a>
+                  <button type="button" class="btn btn-sm btn-forest-outline btn-block" id="cart-floramesh-setup-btn">Request Partner Setup Quote</button>
+                </div>
               </div>
             </aside>
           </div>
         `;
 
-        const shipCheckbox = document.getElementById('toggle-sample-shipping');
-        if (shipCheckbox) {
-          shipCheckbox.addEventListener('change', function () {
-            sampleShippingActive = shipCheckbox.checked;
-            if (Seedistry.storage) Seedistry.storage.set(SHIPPING_TEST_KEY, sampleShippingActive);
-            draw();
-          });
-        }
-
         const clearBtn = document.getElementById('clear-cart-btn');
         if (clearBtn) {
           clearBtn.addEventListener('click', function () {
             cartApi.clear();
+            Seedistry.showToast('Cleared all items from your shopping cart.');
             draw();
+          });
+        }
+
+        const waCartBtn = document.getElementById('cart-whatsapp-order-btn');
+        if (waCartBtn) {
+          waCartBtn.addEventListener('click', function () {
+            const linesText = cartData.lines.map(function (l, idx) {
+              return (idx + 1) + '. ' + l.product.name + ' (' + l.variant.label + ', SKU: ' + l.variant.sku + ') × ' + l.qty + ' = ' + Seedistry.formatPKR(l.lineTotalPKR);
+            }).join('\n');
+            const msg = [
+              'Assalam o Alaikum Seedistry! I would like to place a Cash on Delivery (COD) order for Islamabad/Rawalpindi:',
+              '',
+              linesText,
+              '',
+              'Packets Subtotal: ' + Seedistry.formatPKR(cartData.subtotalPKR),
+              'Delivery: ' + cartData.shippingStatus,
+              'Order Total: ' + Seedistry.formatPKR(cartData.grandTotalPKR),
+              '',
+              'My Sector/Address: [Please enter your sector & street]'
+            ].join('\n');
+            window.open(Seedistry.buildWhatsAppUrl(msg), '_blank', 'noopener');
+          });
+        }
+
+        const fmSetupBtn = document.getElementById('cart-floramesh-setup-btn');
+        if (fmSetupBtn) {
+          fmSetupBtn.addEventListener('click', function () {
+            const linesText = cartData.lines.map(function (l, idx) {
+              return (idx + 1) + '. ' + l.product.name + ' (' + l.variant.label + ') × ' + l.qty;
+            }).join('\n');
+            const msg = [
+              'Assalam o Alaikum FloraMesh! I am ordering these seeds from Seedistry and would like a quote for matching pots, organic soil mix, or on-site planting in Islamabad/Rawalpindi:',
+              '',
+              linesText,
+              '',
+              'Seed Subtotal: ' + Seedistry.formatPKR(cartData.subtotalPKR),
+              'My Space (Balcony / Terrace / Lawn / Office): [Please specify]'
+            ].join('\n');
+            const openPartnerWa = Seedistry.buildPartnerWhatsAppUrl
+              ? Seedistry.buildPartnerWhatsAppUrl(msg)
+              : ('https://wa.me/923228518118?text=' + encodeURIComponent(msg));
+            window.open(openPartnerWa, '_blank', 'noopener');
           });
         }
 
         mount.querySelectorAll('.cart-item-row').forEach(function (row) {
           const pid = row.getAttribute('data-pid');
           const vid = row.getAttribute('data-vid');
+          const matchedLine = cartData.lines.find(function (l) {
+            return l.product.id === pid && l.variant.id === vid;
+          });
+          const itemLabel = matchedLine
+            ? (matchedLine.product.name + ' (' + matchedLine.variant.label + ')')
+            : 'item';
           const input = row.querySelector('.qty-input');
           const decBtn = row.querySelector('[data-action="dec"]');
           const incBtn = row.querySelector('[data-action="inc"]');
@@ -285,7 +339,7 @@
           });
           row.querySelector('[data-action="remove"]').addEventListener('click', function () {
             cartApi.removeItem(pid, vid);
-            Seedistry.showToast('Removed ' + p.name + ' (' + v.label + ') from your cart.');
+            Seedistry.showToast('Removed ' + itemLabel + ' from your cart.');
             draw();
           });
         });

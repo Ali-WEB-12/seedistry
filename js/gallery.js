@@ -11,7 +11,8 @@
 
     const params = new URLSearchParams(window.location.search);
     const requestedSlug = params.get('slug');
-    const slug = requestedSlug || 'tomato-kitchen-garden-seeds';
+    const staticSlug = document.body.getAttribute('data-product-slug');
+    const slug = requestedSlug || staticSlug || 'tomato-kitchen-garden-seeds';
     const all = Seedistry.PRODUCTS || [];
     const product = all.find(function (p) { return p.slug === slug; });
 
@@ -31,7 +32,7 @@
           <h2>Seed Variety Not Found</h2>
           <p>We could not find a seed variety matching "<strong>${Seedistry.escapeHtml(requestedSlug || '')}</strong>" in our catalogue.</p>
           <div style="display: flex; justify-content: center; gap: var(--space-3); margin-top: var(--space-4); flex-wrap: wrap;">
-            <a href="shop.html" class="btn btn-primary">Browse All 25 Seed Varieties</a>
+            <a href="shop.html" class="btn btn-primary">Browse All 50 Seed Varieties</a>
             <a href="seed-finder.html" class="btn btn-secondary">Try the Seed Finder</a>
           </div>
         </div>
@@ -40,16 +41,63 @@
       if (relatedGrid && relatedGrid.closest('section')) {
         relatedGrid.closest('section').style.display = 'none';
       }
+      const reviewsMount = document.getElementById('pdp-reviews-mount');
+      if (reviewsMount && reviewsMount.closest('section')) {
+        reviewsMount.closest('section').style.display = 'none';
+      }
       return;
     }
 
-    document.title = product.name + ' (' + product.botanicalName + ') — Seedistry Islamabad';
+    if (!staticSlug) {
+      document.title = product.name + ' — PKR ' + product.price + ' | Seedistry Islamabad';
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc && product.shortDescription) {
+        metaDesc.setAttribute('content', product.shortDescription.slice(0, 158));
+      }
+      /* Inject valid Product JSON-LD schema dynamically on generic product.html?slug=... */
+      if (!document.querySelector('script[data-dynamic-product-schema]')) {
+        const opts = product.packOptions || [];
+        const prices = opts.map(function (o) { return Number(o.price); });
+        const schemaObj = {
+          '@context': 'https://schema.org/',
+          '@type': 'Product',
+          name: product.name + ' — ' + product.romanUrdu,
+          image: ['https://seedistry.store/' + product.images[0].url],
+          description: product.shortDescription,
+          sku: product.sku,
+          brand: { '@type': 'Brand', name: 'Seedistry' },
+          category: product.category,
+          offers: opts.length > 1 ? {
+            '@type': 'AggregateOffer',
+            priceCurrency: 'PKR',
+            lowPrice: String(Math.min.apply(null, prices)),
+            highPrice: String(Math.max.apply(null, prices)),
+            offerCount: String(opts.length),
+            availability: 'https://schema.org/InStock'
+          } : {
+            '@type': 'Offer',
+            priceCurrency: 'PKR',
+            price: String(product.price),
+            availability: 'https://schema.org/InStock',
+            url: 'https://seedistry.store/product.html?slug=' + encodeURIComponent(product.slug)
+          }
+        };
+        const ld = document.createElement('script');
+        ld.type = 'application/ld+json';
+        ld.setAttribute('data-dynamic-product-schema', 'true');
+        ld.textContent = JSON.stringify(schemaObj);
+        document.head.appendChild(ld);
+      }
+    }
     const bcList = document.querySelector('.breadcrumb-bar .breadcrumb-list');
     if (bcList) {
+      const catHref = product.category === 'Vegetable Seeds'
+        ? 'vegetable-seeds.html'
+        : ('shop.html?category=' + encodeURIComponent(product.category));
       bcList.innerHTML = `
         <li><a href="index.html">Home</a></li>
         <li><a href="shop.html">Shop Seeds</a></li>
-        <li><a href="shop.html?category=${encodeURIComponent(product.category)}">${Seedistry.escapeHtml(product.category)}</a></li>
+        <li><a href="${catHref}">${Seedistry.escapeHtml(product.category)}</a></li>
         <li aria-current="page" id="pdp-breadcrumb-current"><strong>${Seedistry.escapeHtml(product.name)}</strong></li>
       `;
     }
@@ -59,29 +107,123 @@
     const hasMultiVariants = product.packOptions.length > 1;
     let selectedVariantId = hasMultiVariants ? null : product.packOptions[0].id;
 
+    const pouchPhotoUrl = (product.category === 'Flower Seeds')
+      ? 'assets/images/packaging/pack-flower-seeds.jpg'
+      : 'assets/images/packaging/pack-vegetable-seeds.jpg';
+
+    const galleryItems = [
+      {
+        kind: 'photo',
+        type: 'Plant Photo',
+        url: product.images[0].url,
+        alt: product.images[0].alt,
+        caption: product.images[0].caption || (product.name + ' growing in Islamabad climate')
+      },
+      {
+        kind: 'packet',
+        type: 'Seed Packet',
+        url: product.images[0].url,
+        alt: product.name + ' Seedistry moisture-barrier seed packet mockup',
+        caption: 'Moisture-barrier packet • SKU ' + product.sku + ' • QR growing guide included'
+      },
+      {
+        kind: 'photo',
+        type: 'Pouch & Seeds',
+        url: pouchPhotoUrl,
+        alt: 'Seedistry matte emerald moisture-barrier foil pouch beside terracotta bowl of seeds',
+        caption: 'Zip-seal foil packaging built for Islamabad monsoon humidity'
+      }
+    ];
+
+    function buildPacketMockupHtml(isEnlarged) {
+      const months = product.sowingMonths && product.sowingMonths.length
+        ? product.sowingMonths.slice(0, 4).join(', ') + (product.sowingMonths.length > 4 ? '…' : '')
+        : ((product.seasons || []).join(', ') || 'Seasonal');
+      const shortSun = (product.sunRequirements || 'Full Sun').split('(')[0].trim();
+      const selOpt = getSelectedVariant() || product.packOptions[0];
+      const packLabel = selOpt ? selOpt.label : 'Standard Pack';
+      return `
+        <div class="seed-packet-stage ${isEnlarged ? 'is-enlarged' : ''}" role="img" aria-label="${Seedistry.escapeHtml(product.name)} Seedistry packet design">
+          <div class="seed-packet-pouch">
+            <div class="sp-notch-bar" aria-hidden="true"><span></span><span></span></div>
+            <div class="sp-top">
+              <div class="sp-brand">
+                <img src="assets/images/brand/seedistry-logo-header.webp" alt="Seedistry" width="90" height="49">
+              </div>
+              <span class="sp-seal">ISB Tested</span>
+            </div>
+            <div class="sp-window">
+              <img src="${Seedistry.escapeHtml(product.images[0].url)}" alt="${Seedistry.escapeHtml(product.name)}" width="320" height="240">
+              <span class="sp-cat-chip">${Seedistry.escapeHtml(product.category.replace(' Seeds', ''))}</span>
+            </div>
+            <div class="sp-title-block">
+              <div class="sp-name">${Seedistry.escapeHtml(product.name)}</div>
+              <div class="sp-sub"><em>${Seedistry.escapeHtml(product.botanicalName)}</em> • <span class="urdu-text">${Seedistry.escapeHtml(product.urduName)}</span></div>
+            </div>
+            <div class="sp-specs">
+              <div><span>Sow</span><strong>${Seedistry.escapeHtml(months)}</strong></div>
+              <div><span>Sprout</span><strong>${Seedistry.escapeHtml(product.germinationRange)}</strong></div>
+              <div><span>Sun</span><strong>${Seedistry.escapeHtml(shortSun)}</strong></div>
+            </div>
+            <div class="sp-footer">
+              <div class="sp-qr" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="#0D3B2E">
+                  <rect x="2" y="2" width="7" height="7" rx="1"/><rect x="4" y="4" width="3" height="3" fill="#FFFFFF"/>
+                  <rect x="15" y="2" width="7" height="7" rx="1"/><rect x="17" y="4" width="3" height="3" fill="#FFFFFF"/>
+                  <rect x="2" y="15" width="7" height="7" rx="1"/><rect x="4" y="17" width="3" height="3" fill="#FFFFFF"/>
+                  <rect x="11" y="3" width="2" height="2"/><rect x="11" y="7" width="2" height="4"/>
+                  <rect x="3" y="11" width="4" height="2"/><rect x="9" y="11" width="4" height="2"/>
+                  <rect x="15" y="11" width="2" height="2"/><rect x="19" y="11" width="3" height="2"/>
+                  <rect x="11" y="15" width="3" height="3"/><rect x="16" y="15" width="2" height="5"/>
+                  <rect x="20" y="15" width="2" height="2"/><rect x="11" y="20" width="3" height="2"/><rect x="19" y="19" width="3" height="3"/>
+                </svg>
+              </div>
+              <div class="sp-qr-text">
+                <strong>Plant it. Scan it. Grow it.</strong>
+                <span>${Seedistry.escapeHtml(packLabel)} • ${Seedistry.escapeHtml(product.sku)}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     function getSelectedVariant() {
       return product.packOptions.find(function (o) { return o.id === selectedVariantId; }) || null;
     }
 
     function renderPDP() {
-      const curImg = product.images[activeImgIdx] || product.images[0];
+      const curImg = galleryItems[activeImgIdx] || galleryItems[0];
       const selVar = getSelectedVariant();
+      const maxQty = selVar && selVar.stock ? selVar.stock : 50;
+      if (currentQty > maxQty) currentQty = maxQty;
       const isWishlisted = Seedistry.wishlist && Seedistry.wishlist.hasProduct(product.id);
       const displayPrice = selVar
         ? Seedistry.formatPKR(selVar.price)
         : ('From ' + Seedistry.formatPKR(product.price) + ' (Select packet size below)');
 
-      const thumbsHtml = product.images.map(function (im, idx) {
+      const thumbsHtml = galleryItems.map(function (im, idx) {
+        const thumbVisual = im.kind === 'packet'
+          ? `<div class="gallery-thumb-packet" aria-hidden="true">
+               <span class="gtp-brand">SEEDISTRY</span>
+               <img src="${Seedistry.escapeHtml(im.url)}" alt="" width="120" height="90">
+               <span class="gtp-qr">QR Pack</span>
+             </div>`
+          : `<img src="${Seedistry.escapeHtml(im.url)}" alt="${Seedistry.escapeHtml(im.alt)}" width="160" height="120">`;
         return `
           <button type="button" class="gallery-thumb-btn ${idx === activeImgIdx ? 'is-active' : ''}"
             data-img-idx="${idx}" aria-label="View image ${idx + 1}: ${Seedistry.escapeHtml(im.type)}">
-            <img src="${Seedistry.escapeHtml(im.url)}" alt="${Seedistry.escapeHtml(im.alt)}" width="160" height="160">
-            <div style="font-size: 0.7rem; padding: 4px; font-weight: 700; color: var(--color-forest);">
+            ${thumbVisual}
+            <div class="gallery-thumb-label">
               ${Seedistry.escapeHtml(im.type)}
             </div>
           </button>
         `;
       }).join('');
+
+      const mainVisualHtml = curImg.kind === 'packet'
+        ? buildPacketMockupHtml(false)
+        : `<img src="${Seedistry.escapeHtml(curImg.url)}" alt="${Seedistry.escapeHtml(curImg.alt)}" id="pdp-main-img" width="640" height="480" fetchpriority="high">`;
 
       const variantsHtml = product.packOptions.map(function (opt) {
         const isSel = opt.id === selectedVariantId;
@@ -101,30 +243,30 @@
         <div class="pdp-grid">
           <!-- Gallery Column -->
           <div>
-            <div class="gallery-main-frame" tabindex="0" id="pdp-gallery-frame" aria-label="Product image gallery.">
-              <img src="${Seedistry.escapeHtml(curImg.url)}" alt="${Seedistry.escapeHtml(curImg.alt)}" id="pdp-main-img" width="640" height="640">
+            <div class="gallery-main-frame" tabindex="0" id="pdp-gallery-frame" aria-label="Product image gallery. Use left and right arrow keys to browse.">
+              <div id="pdp-main-visual">${mainVisualHtml}</div>
               <div class="gallery-caption-bar">
-                <span>${Seedistry.escapeHtml(curImg.caption || curImg.alt)}</span>
+                <span>${curImg.type ? ('<strong>' + Seedistry.escapeHtml(curImg.type) + ':</strong> ') : ''}${Seedistry.escapeHtml(curImg.caption || curImg.alt)}</span>
                 <button type="button" class="btn btn-sm btn-secondary" id="pdp-enlarge-btn">Enlarge</button>
               </div>
             </div>
-            ${product.images.length > 1 ? `
             <div class="gallery-thumbs" role="group" aria-label="Product image thumbnails">
               ${thumbsHtml}
-            </div>` : ''}
+            </div>
           </div>
 
           <!-- Buy & Identity Column -->
           <div>
             <div style="display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-2);">
               <a href="shop.html?category=${encodeURIComponent(product.category)}" class="badge badge-sage">${Seedistry.escapeHtml(product.category)}</a>
-              <span class="badge badge-forest" style="color: #fff;">${Seedistry.escapeHtml(product.verificationStatus)}</span>
+              <span class="badge badge-forest">${Seedistry.escapeHtml(product.verificationStatus)}</span>
             </div>
 
             <h1 style="font-size: var(--text-2xl); margin-bottom: 4px;">${Seedistry.escapeHtml(product.name)}</h1>
-            <p style="font-size: var(--text-md); color: var(--color-text-muted); margin-bottom: var(--space-3);">
+            <p style="font-size: var(--text-md); color: var(--color-text-muted); margin-bottom: var(--space-2);">
               <em>${Seedistry.escapeHtml(product.botanicalName)}</em> • <strong class="urdu-text">${Seedistry.escapeHtml(product.urduName)}</strong>
             </p>
+            <div id="pdp-rating-summary" style="font-size: var(--text-sm); margin-bottom: var(--space-3);"></div>
 
             <div style="font-family: var(--font-heading); font-size: var(--text-xl); font-weight: 700; color: var(--color-forest); margin-bottom: var(--space-3);" id="pdp-price-display">
               ${displayPrice}
@@ -144,10 +286,10 @@
               </div>
             </div>
 
-            <div style="display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; margin-bottom: var(--space-5);">
+            <div style="display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; margin-bottom: var(--space-3);">
               <div class="qty-control">
                 <button type="button" class="qty-btn" id="pdp-qty-dec" aria-label="Decrease quantity">−</button>
-                <input type="number" id="pdp-qty-input" class="qty-input" value="${currentQty}" min="1" max="50" aria-label="Quantity">
+                <input type="number" id="pdp-qty-input" class="qty-input" value="${currentQty}" min="1" max="${maxQty}" aria-label="Quantity">
                 <button type="button" class="qty-btn" id="pdp-qty-inc" aria-label="Increase quantity">+</button>
               </div>
               <button type="button" class="btn btn-primary" id="pdp-add-to-cart-btn" style="flex: 1;">
@@ -159,6 +301,37 @@
                 <span>${isWishlisted ? 'Saved' : 'Save'}</span>
               </button>
             </div>
+            <div style="margin-bottom: var(--space-4);">
+              <button type="button" class="btn btn-whatsapp btn-block" id="pdp-whatsapp-btn">
+                Order / Ask Advisor on WhatsApp (+92 348 1054538)
+              </button>
+            </div>
+
+            ${(function () {
+              const addon = Seedistry.getPartnerAddonForProduct ? Seedistry.getPartnerAddonForProduct(product) : null;
+              if (!addon) return '';
+              const partnerUrl = Seedistry.buildPartnerUrl
+                ? Seedistry.buildPartnerUrl(addon.path || '', 'pdp_addon', product.slug)
+                : 'https://floramesh.regongches.store/';
+              const partnerWaUrl = Seedistry.buildPartnerWhatsAppUrl
+                ? Seedistry.buildPartnerWhatsAppUrl('Assalam o Alaikum FloraMesh! I am looking at "' + product.name + '" on Seedistry and would like advice/pricing on matching pots, soil mix, or planting setup in Islamabad/Rawalpindi.')
+                : 'https://wa.me/923228518118';
+              return `
+                <aside class="pdp-partner-card" aria-label="FloraMesh partner add-on suggestion">
+                  <div class="pdp-partner-head">
+                    <span class="badge badge-harvest">Seedistry &times; FloraMesh</span>
+                    <span class="pdp-partner-price">${Seedistry.escapeHtml(addon.price)}</span>
+                  </div>
+                  <h3>Complete Your Setup: ${Seedistry.escapeHtml(addon.title)}</h3>
+                  <p>${Seedistry.escapeHtml(addon.desc)}</p>
+                  <div class="pdp-partner-actions">
+                    <a href="${Seedistry.escapeHtml(partnerUrl)}" target="_blank" rel="noopener" class="btn btn-sm btn-secondary">Explore on FloraMesh ↗</a>
+                    <a href="${Seedistry.escapeHtml(partnerWaUrl)}" target="_blank" rel="noopener" class="btn btn-sm btn-forest-outline">WhatsApp FloraMesh</a>
+                    <span class="pdp-partner-note">14-day survival guarantee • ISB &amp; RWP</span>
+                  </div>
+                </aside>
+              `;
+            })()}
 
             <!-- Priority Spec Table -->
             <table class="spec-table" aria-label="Seed specifications summary" style="margin-bottom: var(--space-5);">
@@ -262,13 +435,14 @@
       `;
 
       function switchImage(newIdx) {
-        activeImgIdx = (newIdx + product.images.length) % product.images.length;
-        const targetImg = product.images[activeImgIdx] || product.images[0];
-        const mainImg = document.getElementById('pdp-main-img');
+        activeImgIdx = (newIdx + galleryItems.length) % galleryItems.length;
+        const targetImg = galleryItems[activeImgIdx] || galleryItems[0];
+        const visualHost = document.getElementById('pdp-main-visual');
         const captionBar = pdpMount.querySelector('.gallery-caption-bar span');
-        if (mainImg) {
-          mainImg.src = targetImg.url;
-          mainImg.alt = targetImg.alt;
+        if (visualHost) {
+          visualHost.innerHTML = targetImg.kind === 'packet'
+            ? buildPacketMockupHtml(false)
+            : `<img src="${Seedistry.escapeHtml(targetImg.url)}" alt="${Seedistry.escapeHtml(targetImg.alt)}" id="pdp-main-img" width="640" height="480">`;
         }
         if (captionBar) {
           captionBar.innerHTML = '<strong>' + Seedistry.escapeHtml(targetImg.type) + ':</strong> ' + Seedistry.escapeHtml(targetImg.caption);
@@ -302,8 +476,31 @@
       const enlargeBtn = document.getElementById('pdp-enlarge-btn');
       if (enlargeBtn) {
         enlargeBtn.addEventListener('click', function () {
-          const cur = product.images[activeImgIdx] || product.images[0];
-          window.open(cur.url, '_blank', 'noopener');
+          const cur = galleryItems[activeImgIdx] || galleryItems[0];
+          if (cur.kind !== 'packet') {
+            window.open(cur.url, '_blank', 'noopener');
+            return;
+          }
+          let modal = document.getElementById('pdp-packet-modal');
+          if (!modal) {
+            modal = document.createElement('div');
+            modal.id = 'pdp-packet-modal';
+            modal.className = 'modal-backdrop';
+            modal.setAttribute('role', 'dialog');
+            modal.setAttribute('aria-modal', 'true');
+            modal.setAttribute('aria-label', 'Enlarged Seed Packet Preview');
+            document.body.appendChild(modal);
+          }
+          modal.innerHTML = `
+            <div class="modal-dialog" style="max-width: 440px; padding: var(--space-4); text-align: center;">
+              ${buildPacketMockupHtml(true)}
+              <button type="button" class="btn btn-sm btn-secondary" id="pdp-packet-modal-close" style="margin-top: var(--space-3);">Close Preview</button>
+            </div>
+          `;
+          modal.classList.add('is-open');
+          modal.onclick = function (ev) { if (ev.target === modal) modal.classList.remove('is-open'); };
+          const closeBtn = document.getElementById('pdp-packet-modal-close');
+          if (closeBtn) closeBtn.onclick = function () { modal.classList.remove('is-open'); };
         });
       }
 
@@ -319,7 +516,7 @@
       const qtyInput = document.getElementById('pdp-qty-input');
       if (qtyInput) {
         qtyInput.addEventListener('change', function () {
-          currentQty = Math.max(1, Math.min(50, parseInt(qtyInput.value, 10) || 1));
+          currentQty = Math.max(1, Math.min(maxQty, parseInt(qtyInput.value, 10) || 1));
           qtyInput.value = currentQty;
         });
         const decBtn = document.getElementById('pdp-qty-dec');
@@ -332,7 +529,7 @@
         const incBtn = document.getElementById('pdp-qty-inc');
         if (incBtn) {
           incBtn.addEventListener('click', function () {
-            currentQty = Math.min(50, currentQty + 1);
+            currentQty = Math.min(maxQty, currentQty + 1);
             qtyInput.value = currentQty;
           });
         }
@@ -354,6 +551,29 @@
         Seedistry.wishlist.toggleProduct(product.id);
         renderPDP();
       });
+
+      /* WhatsApp Order / Seed Advisor button */
+      const waBtn = document.getElementById('pdp-whatsapp-btn');
+      if (waBtn && Seedistry.buildWhatsAppUrl) {
+        waBtn.addEventListener('click', function () {
+          const chosen = getSelectedVariant() || product.packOptions[0];
+          const qtyVal = Math.max(1, parseInt(currentQty, 10) || 1);
+          const estTotal = chosen ? (chosen.price * qtyVal) : (product.price * qtyVal);
+          const msg = [
+            'Assalam o Alaikum Seedistry! I want to order / ask about this seed:',
+            'Seed: ' + product.name + ' (' + product.romanUrdu + ')',
+            'Packet: ' + (chosen ? (chosen.label + ' — SKU: ' + chosen.sku) : product.sku),
+            'Quantity: ' + qtyVal + ' (Est. ' + Seedistry.formatPKR(estTotal) + ')',
+            'Link: ' + window.location.href
+          ].join('\n');
+          window.open(Seedistry.buildWhatsAppUrl(msg), '_blank', 'noopener');
+        });
+      }
+
+      /* Render interactive Grower Reviews & update top rating badge */
+      if (Seedistry.reviews) {
+        Seedistry.reviews.renderReviewsSection(product);
+      }
 
       /* Accordions */
       pdpMount.querySelectorAll('.accordion-trigger').forEach(function (trig) {

@@ -76,11 +76,22 @@
     if (e.key === 'Escape') closeVariantModal();
   });
 
+  const DEDICATED_PRODUCT_PAGES = {
+    'tomato-kitchen-garden-seeds': 'tomato-kitchen-garden-seeds.html',
+    'spinach-palak-seeds': 'spinach-palak-seeds.html'
+  };
+
+  function getProductUrl(slug) {
+    return DEDICATED_PRODUCT_PAGES[slug] || ('product.html?slug=' + encodeURIComponent(slug));
+  }
+
   Seedistry.productUI = {
+    getProductUrl: getProductUrl,
     openVariantModal: openVariantModal,
     closeVariantModal: closeVariantModal,
 
     createCardHTML: function (p) {
+      const productUrl = getProductUrl(p.slug);
       const opts = p.packOptions || [];
       const hasMultiple = opts.length > 1;
       const minPrice = Math.min.apply(null, opts.map(function (o) { return o.price; }));
@@ -101,7 +112,7 @@
       return `
         <article class="product-card" data-product-id="${Seedistry.escapeHtml(p.id)}">
           <div class="product-card-media">
-            <a href="product.html?slug=${encodeURIComponent(p.slug)}" tabindex="-1" aria-hidden="true">
+            <a href="${productUrl}" tabindex="-1" aria-hidden="true">
               <img src="${Seedistry.escapeHtml(p.images[0].url)}" alt="${Seedistry.escapeHtml(p.images[0].alt)}" width="320" height="400" loading="lazy">
             </a>
             <span class="product-card-badge"><span class="badge-live-dot" aria-hidden="true"></span> ${Seedistry.escapeHtml(seasonsBadge)}</span>
@@ -115,23 +126,23 @@
           <div class="product-card-body">
             <div class="product-card-cat ${catMeta.cls}"><span aria-hidden="true">${catMeta.icon}</span> ${Seedistry.escapeHtml(p.category)}</div>
             <h3 class="product-card-title">
-              <a href="product.html?slug=${encodeURIComponent(p.slug)}">${Seedistry.escapeHtml(p.name)}</a>
+              <a href="${productUrl}">${Seedistry.escapeHtml(p.name)}</a>
             </h3>
             <div class="product-card-botanical">
               <span class="urdu-text" style="font-size: 0.95rem; font-weight: 600; color: var(--color-leaf-dark);">${Seedistry.escapeHtml(p.urduName)}</span>
               <span style="color: var(--color-text-muted); font-size: var(--text-xs); margin-left: 6px;">(${Seedistry.escapeHtml(p.romanUrdu)})</span>
             </div>
             <div class="product-card-meta">
-              <span class="badge badge-sage">${Seedistry.escapeHtml(p.growingSpaces[0])}</span>
+              ${(p.growingSpaces && p.growingSpaces[0]) ? ('<span class="badge badge-sage">' + Seedistry.escapeHtml(p.growingSpaces[0]) + '</span>') : ''}
               <span class="badge badge-harvest">${Seedistry.escapeHtml(packSummary)}</span>
             </div>
             <div class="product-card-footer">
               <div class="product-card-price-row">
                 <span class="product-card-price">${priceLabel}</span>
-                <span class="product-card-pack-label">${hasMultiple ? opts.length + ' Pack Sizes' : opts[0].label}</span>
+                <span class="product-card-pack-label">${hasMultiple ? opts.length + ' Pack Sizes' : (opts[0] ? opts[0].label : '')}</span>
               </div>
               <div class="product-card-actions">
-                <a href="product.html?slug=${encodeURIComponent(p.slug)}" class="btn btn-sm btn-secondary">View Details</a>
+                <a href="${productUrl}" class="btn btn-sm btn-secondary">View Details</a>
                 <button type="button" class="btn btn-sm ${hasMultiple ? 'btn-terracotta' : 'btn-primary'}"
                   data-card-action="${hasMultiple ? 'choose-variant' : 'direct-add'}"
                   data-pid="${Seedistry.escapeHtml(p.id)}">
@@ -152,9 +163,12 @@
       container.querySelectorAll('[data-wishlist-toggle]').forEach(function (btn) {
         btn.addEventListener('click', function () {
           const pid = btn.getAttribute('data-wishlist-toggle');
+          const prod = pMap[pid];
+          const prodName = prod ? prod.name : 'seed';
           const nowSaved = Seedistry.wishlist.toggleProduct(pid);
           btn.classList.toggle('is-saved', nowSaved);
           btn.setAttribute('aria-pressed', nowSaved ? 'true' : 'false');
+          btn.setAttribute('aria-label', nowSaved ? ('Remove ' + prodName + ' from wishlist') : ('Save ' + prodName + ' to wishlist'));
           const svg = btn.querySelector('svg');
           if (svg) svg.setAttribute('fill', nowSaved ? 'currentColor' : 'none');
         });

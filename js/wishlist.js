@@ -80,7 +80,7 @@
             <h2>No Saved Seeds or Guides Yet</h2>
             <p>Use the heart icon on any seed packet card or bookmark a growing guide to save items in your browser.</p>
             <div style="display: flex; justify-content: center; gap: var(--space-3); margin-top: var(--space-4);">
-              <a href="shop.html" class="btn btn-primary">Explore 25 Seed Varieties</a>
+              <a href="shop.html" class="btn btn-primary">Explore 50 Seed Varieties</a>
               <a href="growing-guides.html" class="btn btn-secondary">Browse Growing Guides</a>
             </div>
           </div>

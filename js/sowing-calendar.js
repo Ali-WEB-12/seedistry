@@ -87,7 +87,7 @@
             <article class="category-tile">
               <div>
                 <span class="badge badge-sage">${Seedistry.escapeHtml(p.category)}</span>
-                <span class="badge badge-forest" style="margin-left: 4px; color: #fff;">Optimal Window</span>
+                <span class="badge badge-forest" style="margin-left: 4px;">Optimal Window</span>
                 <h3 style="font-size: var(--text-md); margin-top: 8px;">
                   <a href="product.html?slug=${encodeURIComponent(p.slug)}">${Seedistry.escapeHtml(p.name)}</a>
                 </h3>
@@ -155,16 +155,26 @@
     if (catSelect) catSelect.addEventListener('change', function () { selectedCategory = catSelect.value; renderCalendar(); });
     if (methodSelect) methodSelect.addEventListener('change', function () { selectedMethod = methodSelect.value; renderCalendar(); });
     if (matrixViewBtn && listViewBtn) {
+      matrixViewBtn.setAttribute('aria-pressed', 'true');
+      listViewBtn.setAttribute('aria-pressed', 'false');
       matrixViewBtn.addEventListener('click', function () {
         viewFormat = 'matrix';
-        matrixViewBtn.classList.replace('btn-secondary', 'btn-primary');
-        listViewBtn.classList.replace('btn-primary', 'btn-secondary');
+        matrixViewBtn.classList.add('btn-primary');
+        matrixViewBtn.classList.remove('btn-secondary');
+        matrixViewBtn.setAttribute('aria-pressed', 'true');
+        listViewBtn.classList.add('btn-secondary');
+        listViewBtn.classList.remove('btn-primary');
+        listViewBtn.setAttribute('aria-pressed', 'false');
         renderCalendar();
       });
       listViewBtn.addEventListener('click', function () {
         viewFormat = 'list';
-        listViewBtn.classList.replace('btn-secondary', 'btn-primary');
-        matrixViewBtn.classList.replace('btn-primary', 'btn-secondary');
+        listViewBtn.classList.add('btn-primary');
+        listViewBtn.classList.remove('btn-secondary');
+        listViewBtn.setAttribute('aria-pressed', 'true');
+        matrixViewBtn.classList.add('btn-secondary');
+        matrixViewBtn.classList.remove('btn-primary');
+        matrixViewBtn.setAttribute('aria-pressed', 'false');
         renderCalendar();
       });
     }

@@ -22,6 +22,16 @@
       if (fieldValid && field.type === 'tel') {
         fieldValid = /^[0-9+\-\s()]{7,18}$/.test(val);
       }
+      if (fieldValid && field.type === 'number') {
+        const num = Number(val);
+        fieldValid = !isNaN(num) && isFinite(num);
+        if (fieldValid && field.min !== '' && num < Number(field.min)) {
+          fieldValid = false;
+        }
+        if (fieldValid && field.max !== '' && num > Number(field.max)) {
+          fieldValid = false;
+        }
+      }
 
       if (!fieldValid) {
         valid = false;
@@ -73,8 +83,7 @@
 
     function renderCheckoutSummary() {
       if (!checkoutSummaryMount || !Seedistry.cart) return;
-      const useSampleShipping = Seedistry.storage ? Seedistry.storage.get('seedistry_shipping_test_v1', false) : false;
-      const details = Seedistry.cart.getDetailedCart(useSampleShipping);
+      const details = Seedistry.cart.getDetailedCart();
 
       if (details.lines.length === 0) {
         checkoutSummaryMount.innerHTML = `
@@ -103,16 +112,22 @@
           </div>`;
         }).join('') + `
           <div class="summary-line">
+            <span>Packets Subtotal</span>
+            <strong>${Seedistry.formatPKR(details.subtotalPKR)}</strong>
+          </div>
+          <div class="summary-line">
             <span>Islamabad Delivery</span>
             <strong>${Seedistry.escapeHtml(details.shippingStatus)}</strong>
           </div>
           <div class="summary-total">
-            <span>${useSampleShipping ? 'Order Total' : 'Estimated Packet Subtotal'}</span>
+            <span>Order Total</span>
             <span>${Seedistry.formatPKR(details.grandTotalPKR)}</span>
           </div>
         `;
       }
     }
+
+    Seedistry.renderCheckoutSummary = renderCheckoutSummary;
 
     if (checkoutSummaryMount) {
       renderCheckoutSummary();
