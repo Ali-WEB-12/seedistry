@@ -1898,3 +1898,139 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* 15. Instructional Care Micro-Video Card */
+.care-video-card {
+  margin: var(--space-3) 0;
+  background: #F6F4EE;
+  border: 1px solid #D9D2C4;
+  border-left: 4px solid var(--color-forest);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+}
+
+.care-video-card.is-compact {
+  padding: var(--space-3);
+}
+
+.cvc-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: var(--space-2);
+}
+
+.cvc-head strong {
+  font-size: var(--text-sm);
+  color: var(--color-forest);
+}
+
+.cvc-hub-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 380px) 1fr;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.cvc-player {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #0D3B2E;
+  border: 1px solid var(--color-border-strong);
+  aspect-ratio: 16 / 9;
+}
+
+.cvc-player video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cvc-caption {
+  margin-top: var(--space-2);
+}
+
+.care-video-card.is-hub .cvc-caption {
+  margin-top: 0;
+}
+
+.cvc-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.cvc-pill {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+}
+
+.cvc-pill.is-wet {
+  background: #FDF0ED;
+  color: #9B2C2C;
+  border-color: #F5C2B8;
+}
+
+.cvc-pill.is-dry {
+  background: #FDF5E6;
+  color: #92400E;
+  border-color: #F5D59B;
+}
+
+.cvc-pill.is-ok {
+  background: #E2EDE6;
+  color: #0D3B2E;
+  border-color: #B3C7BC;
+}
+
+.cvc-caption p {
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.cvc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: var(--space-3);
+}
+
+.cvc-tab-btn {
+  appearance: none;
+  border: 1px solid #C9C1B0;
+  background: #FFFFFF;
+  color: var(--color-forest);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.36rem 0.85rem;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.cvc-tab-btn:hover {
+  border-color: var(--color-forest);
+  background: var(--color-bg-sage);
+}
+
+.cvc-tab-btn.is-active {
+  background: #0D3B2E;
+  border-color: #0D3B2E;
+  color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+  .cvc-hub-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+}

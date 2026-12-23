@@ -48,6 +48,38 @@
           <a href="how-to-grow-tomatoes-in-pots-islamabad.html" class="btn btn-sm btn-primary">Read Full Guide →</a>
         </div>
 
+        <figure class="care-video-card is-hub" id="guides-video-hub" style="margin: var(--space-5) 0 var(--space-6);">
+          <div class="cvc-head">
+            <span class="badge badge-sage">8-Sec Visual Demos</span>
+            <strong>5 Common Sowing Mistakes — Fixed in 8 Seconds</strong>
+          </div>
+          <div class="cvc-tabs" role="tablist" aria-label="Choose a quick 8-second gardening demo">
+            <button type="button" role="tab" aria-selected="true" class="cvc-tab-btn is-active" data-demo-key="moisture">Soil Moisture Test</button>
+            <button type="button" role="tab" aria-selected="false" class="cvc-tab-btn" data-demo-key="mistVsPour">Mist vs. Pour</button>
+            <button type="button" role="tab" aria-selected="false" class="cvc-tab-btn" data-demo-key="sowingDepth">3-Point Sowing Depth</button>
+            <button type="button" role="tab" aria-selected="false" class="cvc-tab-btn" data-demo-key="rootPlug">Pop the Root Plug</button>
+            <button type="button" role="tab" aria-selected="false" class="cvc-tab-btn" data-demo-key="crackCoriander">Crack Dhania Seeds</button>
+          </div>
+          <div class="cvc-hub-grid">
+            <div class="cvc-player">
+              <video id="cvc-hub-video" autoplay muted loop playsinline controls preload="metadata" poster="assets/images/guides/balcony-pot-depth.webp" aria-label="8-second demonstration of the soil moisture hand squeeze test: muddy dripping wet soil, powdery dry soil, and properly moist soil that holds a soft clump without dripping">
+                <source id="cvc-hub-source" src="assets/videos/soil-moisture-squeeze-test.mp4" type="video/mp4">
+              </video>
+            </div>
+            <figcaption class="cvc-caption">
+              <strong id="cvc-hub-title" style="display: block; font-size: var(--text-md); color: var(--color-forest); margin-bottom: 6px;">Soil Moisture Check: The Hand Squeeze Test</strong>
+              <div class="cvc-pills" id="cvc-hub-pills">
+                <span class="cvc-pill is-wet">0–2s: Dripping = Too Wet</span>
+                <span class="cvc-pill is-dry">3–4s: Dusty = Too Dry</span>
+                <span class="cvc-pill is-ok">5–7s: Soft Clump = Just Right</span>
+              </div>
+              <p id="cvc-hub-desc">
+                Before sowing or watering, squeeze a handful of potting mix firmly. If muddy water drips out, hold off on watering so seeds do not rot; if it falls apart like dry dust, mist gently. Soil is ready when it holds a soft clump with zero drips and crumbles lightly when pressed.
+              </p>
+            </figcaption>
+          </div>
+        </figure>
+
         <div class="shop-toolbar" style="margin-bottom: var(--space-6);">
           <div style="flex: 1 1 280px;">
             <label for="guides-search-input" class="sr-only">Search growing guides</label>
@@ -84,5 +116,49 @@
   <script defer src="js/product-ui.js"></script>
   <script defer src="js/search.js"></script>
   <script defer src="js/main.js"></script>
+  <script defer>
+    document.addEventListener('DOMContentLoaded', function () {
+      var hub = document.getElementById('guides-video-hub');
+      if (!hub || !window.Seedistry || !Seedistry.CARE_VIDEOS) return;
+      var videoEl = document.getElementById('cvc-hub-video');
+      var sourceEl = document.getElementById('cvc-hub-source');
+      var titleEl = document.getElementById('cvc-hub-title');
+      var pillsEl = document.getElementById('cvc-hub-pills');
+      var descEl = document.getElementById('cvc-hub-desc');
+      var esc = Seedistry.escapeHtml;
+
+      hub.querySelectorAll('.cvc-tab-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-demo-key');
+          var data = Seedistry.CARE_VIDEOS[key];
+          if (!data) return;
+
+          hub.querySelectorAll('.cvc-tab-btn').forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+
+          if (titleEl) titleEl.textContent = data.title;
+          if (descEl) descEl.textContent = data.desc;
+          if (pillsEl) {
+            pillsEl.innerHTML = data.pills.map(function (p) {
+              return '<span class="cvc-pill ' + p.cls + '">' + esc(p.text) + '</span>';
+            }).join('');
+          }
+          if (videoEl && sourceEl) {
+            videoEl.setAttribute('poster', data.poster);
+            videoEl.setAttribute('aria-label', data.aria);
+            sourceEl.setAttribute('src', data.src);
+            videoEl.load();
+            var playPromise = videoEl.play();
+            if (playPromise && typeof playPromise.catch === 'function') {
+              playPromise.catch(function () {});
+            }
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>

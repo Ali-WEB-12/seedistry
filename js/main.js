@@ -224,8 +224,11 @@
               <h3 style="margin-top: var(--space-4);">2. Before Sowing</h3><p>${Seedistry.escapeHtml(guide.beforeSowing)}</p>
               <h3 style="margin-top: var(--space-4);">3. Growing Location &amp; Sunlight</h3><p>${Seedistry.escapeHtml(guide.growingLocation)}</p>
               <h3 style="margin-top: var(--space-4);">4. Sowing Instructions</h3><p>${Seedistry.escapeHtml(guide.sowingInstructions)}</p>
+              ${Seedistry.renderCareVideoCard ? Seedistry.renderCareVideoCard(guide.slug === 'culinary-herbs-ornamentals-guide' ? 'crackCoriander' : 'sowingDepth', false) : ''}
               <h3 style="margin-top: var(--space-4);">5. Watering</h3><p>${Seedistry.escapeHtml(guide.watering)}</p>
+              ${Seedistry.renderCareVideoCard ? (Seedistry.renderCareVideoCard('mistVsPour', false) + Seedistry.renderCareVideoCard('moisture', false)) : ''}
               <h3 style="margin-top: var(--space-4);">6. Transplanting</h3><p>${Seedistry.escapeHtml(guide.transplanting)}</p>
+              ${(Seedistry.renderCareVideoCard && /solanaceous|fruiting|flowers|herbs/i.test(guide.slug)) ? Seedistry.renderCareVideoCard('rootPlug', false) : ''}
               <h3 style="margin-top: var(--space-4);">7. General Care</h3><p>${Seedistry.escapeHtml(guide.generalCare)}</p>
               <h3 style="margin-top: var(--space-4);">8. Common Problems</h3><p>${Seedistry.escapeHtml(guide.commonProblems)}</p>
               <h3 style="margin-top: var(--space-4);">9. Harvest &amp; Flowering Notes</h3><p>${Seedistry.escapeHtml(guide.harvestOrFlowering)}</p>

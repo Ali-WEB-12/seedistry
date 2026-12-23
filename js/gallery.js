@@ -402,6 +402,13 @@
                 <div class="accordion-panel" hidden>
                   <p><strong>Watering:</strong> ${Seedistry.escapeHtml(product.wateringNotes)}</p>
                   <p><strong>Soil:</strong> ${Seedistry.escapeHtml(product.soilNotes)}</p>
+                  ${(function () {
+                    if (!Seedistry.renderCareVideoCard) return '';
+                    const isCoriander = product.slug === 'coriander-dhania-seeds';
+                    const isTransplant = /transplant|tray/i.test(product.sowingMethod || '');
+                    const primaryKey = isCoriander ? 'crackCoriander' : (isTransplant ? 'rootPlug' : 'mistVsPour');
+                    return Seedistry.renderCareVideoCard(primaryKey, true) + Seedistry.renderCareVideoCard('moisture', true);
+                  })()}
                   <p><strong>Contents:</strong> ${Seedistry.escapeHtml(product.packageContents)}</p>
                   <p><strong>Storage:</strong> ${Seedistry.escapeHtml(product.storageInstructions)}</p>
                 </div>

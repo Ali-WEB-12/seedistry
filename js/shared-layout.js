@@ -88,6 +88,102 @@
     return base + cleanPath + '?' + params.join('&');
   };
 
+  /* Centralized 8-Second Instructional Micro-Video Catalog */
+  Seedistry.CARE_VIDEOS = {
+    moisture: {
+      src: 'assets/videos/soil-moisture-squeeze-test.mp4',
+      poster: 'assets/images/guides/balcony-pot-depth.webp',
+      badge: '8-Sec Demo',
+      title: 'Soil Moisture Check: The Hand Squeeze Test',
+      aria: '8-second demonstration of the soil moisture hand squeeze test: muddy dripping wet soil, powdery dry soil, and properly moist soil that holds a soft clump without dripping',
+      pills: [
+        { cls: 'is-wet', text: '0–2s: Dripping = Too Wet' },
+        { cls: 'is-dry', text: '3–4s: Dusty = Too Dry' },
+        { cls: 'is-ok', text: '5–7s: Soft Clump = Just Right' }
+      ],
+      desc: 'Before sowing or watering, squeeze a handful of potting mix firmly. If muddy water drips out, hold off on watering so seeds do not rot; if it falls apart like dry dust, mist gently. Soil is ready when it holds a soft clump with zero drips and crumbles lightly when pressed.'
+    },
+    mistVsPour: {
+      src: 'assets/videos/mist-vs-pour-watering.mp4',
+      poster: 'assets/images/guides/seed-starting-trays.webp',
+      badge: '8-Sec Demo',
+      title: 'Watering Newly Sown Seeds: Mist vs. Pour',
+      aria: '8-second comparison showing a mug stream washing newly sown seeds away versus a fine spray bottle misting them gently in place',
+      pills: [
+        { cls: 'is-wet', text: '0–2s: Mug Stream = Washes Seeds Away' },
+        { cls: 'is-ok', text: '4–7s: Gentle Mist = Seeds Stay Put' }
+      ],
+      desc: 'Never pour water straight from a mug or hose over newly sown seeds — a heavy stream craters the soil and pushes seeds into one corner. Use a fine spray bottle to mist gently until the top layer darkens evenly while every seed stays undisturbed.'
+    },
+    rootPlug: {
+      src: 'assets/videos/pop-root-plug-transplant.mp4',
+      poster: 'assets/images/guides/seed-starting-trays.webp',
+      badge: '8-Sec Demo',
+      title: 'Safe Transplanting: Pop the Root Plug Intact',
+      aria: '8-second demonstration showing how to lift an intact tomato seedling root plug from a nursery tray and place it gently into a terracotta pot',
+      pills: [
+        { cls: 'is-dry', text: '0–2s: Support Base (Never Yank Stem)' },
+        { cls: 'is-ok', text: '3–7s: Lift Intact Plug & Firm Soil' }
+      ],
+      desc: 'Avoid pulling seedlings upward by their delicate stem, which snaps feeder roots and causes transplant shock. Gently loosen the cell from underneath so the entire soil-and-root plug slides out intact, then set it straight into your pre-dug pot hole and firm lightly.'
+    },
+    crackCoriander: {
+      src: 'assets/videos/crack-coriander-seeds.mp4',
+      poster: 'assets/images/products/coriander-dhania-seeds.webp',
+      badge: '8-Sec Demo',
+      title: 'Dhania Prep: Crack Gently, Do Not Crush',
+      aria: '8-second demonstration showing light rolling of round coriander seeds into crisp split halves using a wooden rolling pin',
+      pills: [
+        { cls: 'is-dry', text: '0–1s: Whole Round Husks' },
+        { cls: 'is-ok', text: '2–7s: Light Roll = Clean Split Halves' }
+      ],
+      desc: 'Each round coriander (dhania) husk actually holds two seeds inside. Before sowing, roll the dry seeds very lightly with a wooden rolling pin until they crack into clean halves (never crush to powder) — this simple step dramatically improves sprouting speed and evenness.'
+    },
+    sowingDepth: {
+      src: 'assets/videos/three-point-sowing-depth.mp4',
+      poster: 'assets/images/guides/direct-sowing-beds.webp',
+      badge: '8-Sec Demo',
+      title: 'The 3-Point Sowing Depth Rule',
+      aria: '8-second side-angle demonstration of three seed sowing depths: surface press for tiny seeds, 1 cm dent for medium seeds, and 2.5 cm hole for large seeds',
+      pills: [
+        { cls: 'is-ok', text: '0–1s: Surface Press (Tiny Seeds)' },
+        { cls: 'is-dry', text: '2–3s: ~1 cm Dent (Tomato/Chili)' },
+        { cls: 'is-wet', text: '4–7s: ~2.5 cm Hole (Pea/Okra)' }
+      ],
+      desc: 'Burying seeds too deep is a top reason sprouts never emerge. Press tiny seeds (mint, strawberry, petunia) right onto the surface, tuck medium seeds (tomato, chili, palak) ~1 cm deep, and plant large seeds (peas, okra, beans) about 2.5 cm deep — roughly twice the seed width.'
+    }
+  };
+
+  Seedistry.renderCareVideoCard = function (videoKey, isCompact) {
+    const v = Seedistry.CARE_VIDEOS[videoKey] || Seedistry.CARE_VIDEOS.moisture;
+    const pillsHtml = v.pills.map(function (p) {
+      return '<span class="cvc-pill ' + p.cls + '">' + Seedistry.escapeHtml(p.text) + '</span>';
+    }).join('');
+    return `
+      <figure class="care-video-card ${isCompact ? 'is-compact' : ''}">
+        <div class="cvc-head">
+          <span class="badge badge-sage">${Seedistry.escapeHtml(v.badge)}</span>
+          <strong>${Seedistry.escapeHtml(v.title)}</strong>
+        </div>
+        <div class="cvc-player">
+          <video autoplay muted loop playsinline controls preload="metadata" poster="${Seedistry.escapeHtml(v.poster)}" aria-label="${Seedistry.escapeHtml(v.aria)}">
+            <source src="${Seedistry.escapeHtml(v.src)}" type="video/mp4">
+            Your browser does not support embedded video playback.
+          </video>
+        </div>
+        <figcaption class="cvc-caption">
+          <div class="cvc-pills">${pillsHtml}</div>
+          <p>${Seedistry.escapeHtml(v.desc)}</p>
+        </figcaption>
+      </figure>
+    `;
+  };
+
+  /* Backwards-compatible alias */
+  Seedistry.renderMoistureVideoCard = function (isCompact) {
+    return Seedistry.renderCareVideoCard('moisture', isCompact);
+  };
+
   /* Return category-aware FloraMesh add-on recommendation for a Seedistry product */
   Seedistry.getPartnerAddonForProduct = function (product) {
     const addons = (Seedistry.CONFIG && Seedistry.CONFIG.partner && Seedistry.CONFIG.partner.addons)
