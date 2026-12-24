@@ -44,7 +44,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "count",
                                 "price":  180,
                                 "stock":  28,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  230
                             },
                             {
                                 "id":  "SEED-FRU-001-100S",
@@ -55,7 +56,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "count",
                                 "price":  520,
                                 "stock":  12,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  650
                             }
                         ],
         "seedTreatment":  "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -115,7 +117,9 @@ window.Seedistry.PRODUCTS = [
                             "url":  "https://agripunjab.gov.pk/research_inst"
                         }
                     ],
-        "demoData":  true
+        "demoData":  true,
+        "onSale":  true,
+        "regularPrice":  230
     },
     {
         "id":  "prod-fru-002",
@@ -590,7 +594,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "count",
                                 "price":  140,
                                 "stock":  45,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  180
                             },
                             {
                                 "id":  "SEED-VEG-001-5G",
@@ -601,7 +606,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "weight",
                                 "price":  350,
                                 "stock":  20,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  450
                             }
                         ],
         "seedTreatment":  "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -661,7 +667,9 @@ window.Seedistry.PRODUCTS = [
                             "url":  "https://agripunjab.gov.pk/research_inst"
                         }
                     ],
-        "demoData":  true
+        "demoData":  true,
+        "onSale":  true,
+        "regularPrice":  180
     },
     {
         "id":  "prod-veg-002",
@@ -936,7 +944,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "weight",
                                 "price":  120,
                                 "stock":  60,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  150
                             },
                             {
                                 "id":  "SEED-VEG-004-50G",
@@ -947,7 +956,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "weight",
                                 "price":  320,
                                 "stock":  30,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  400
                             }
                         ],
         "seedTreatment":  "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -1007,7 +1017,9 @@ window.Seedistry.PRODUCTS = [
                             "url":  "https://agripunjab.gov.pk/research_inst"
                         }
                     ],
-        "demoData":  true
+        "demoData":  true,
+        "onSale":  true,
+        "regularPrice":  150
     },
     {
         "id":  "prod-veg-005",
@@ -1723,7 +1735,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "count",
                                 "price":  130,
                                 "stock":  55,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  170
                             },
                             {
                                 "id":  "SEED-FLW-001-5G",
@@ -1734,7 +1747,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "weight",
                                 "price":  320,
                                 "stock":  20,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  400
                             }
                         ],
         "seedTreatment":  "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -1796,7 +1810,9 @@ window.Seedistry.PRODUCTS = [
                             "url":  "https://agripunjab.gov.pk/research_inst"
                         }
                     ],
-        "demoData":  true
+        "demoData":  true,
+        "onSale":  true,
+        "regularPrice":  170
     },
     {
         "id":  "prod-flw-002",
@@ -2268,7 +2284,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "weight",
                                 "price":  110,
                                 "stock":  65,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  140
                             },
                             {
                                 "id":  "SEED-HRB-001-50G",
@@ -2279,7 +2296,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "weight",
                                 "price":  260,
                                 "stock":  32,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  330
                             }
                         ],
         "seedTreatment":  "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -2339,7 +2357,9 @@ window.Seedistry.PRODUCTS = [
                             "url":  "https://agripunjab.gov.pk/research_inst"
                         }
                     ],
-        "demoData":  true
+        "demoData":  true,
+        "onSale":  true,
+        "regularPrice":  140
     },
     {
         "id":  "prod-hrb-002",
@@ -2816,7 +2836,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "count",
                                 "price":  220,
                                 "stock":  26,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  280
                             },
                             {
                                 "id":  "SEED-FRU-006-150S",
@@ -2827,7 +2848,8 @@ window.Seedistry.PRODUCTS = [
                                 "unitType":  "count",
                                 "price":  540,
                                 "stock":  12,
-                                "verificationStatus":  "Seedistry Packet"
+                                "verificationStatus":  "Seedistry Packet",
+                                "regularPrice":  680
                             }
                         ],
         "seedTreatment":  "Unknown — pending supplier batch verification (do not assume untreated)",
@@ -2883,7 +2905,9 @@ window.Seedistry.PRODUCTS = [
                             "title":  "Agriculture Department Government of the Punjab — Research Institutes"
                         }
                     ],
-        "demoData":  true
+        "demoData":  true,
+        "onSale":  true,
+        "regularPrice":  280
     },
     {
         "id":  "prod-fru-007",

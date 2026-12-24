@@ -95,10 +95,16 @@
       const opts = p.packOptions || [];
       const hasMultiple = opts.length > 1;
       const minPrice = Math.min.apply(null, opts.map(function (o) { return o.price; }));
+      const regularBase = Number(p.regularPrice || (opts[0] && opts[0].regularPrice) || 0);
+      const isSale = Boolean(p.onSale && regularBase > minPrice);
+      const savePct = isSale ? Math.round(((regularBase - minPrice) / regularBase) * 100) : 0;
       const priceLabel = hasMultiple ? ('From ' + Seedistry.formatPKR(minPrice)) : Seedistry.formatPKR(minPrice);
       const packSummary = opts.map(function (o) { return o.quantity + ' ' + o.unit; }).join(' / ');
       const isSaved = Seedistry.wishlist && Seedistry.wishlist.hasProduct(p.id);
       const seasonsBadge = (p.seasons || []).join(' • ');
+      const ratingStats = (Seedistry.reviews && Seedistry.reviews.getProductStats)
+        ? Seedistry.reviews.getProductStats(p.id)
+        : null;
 
       const catMeta = {
         'Vegetable Seeds': { cls: 'badge-cat-veg', icon: '🍅' },
@@ -116,6 +122,7 @@
               <img src="${Seedistry.escapeHtml(p.images[0].url)}" alt="${Seedistry.escapeHtml(p.images[0].alt)}" width="320" height="400" loading="lazy">
             </a>
             <span class="product-card-badge"><span class="badge-live-dot" aria-hidden="true"></span> ${Seedistry.escapeHtml(seasonsBadge)}</span>
+            ${isSale ? ('<span class="product-sale-badge">SAVE ' + savePct + '%</span>') : ''}
             <button type="button" class="product-card-wishlist ${isSaved ? 'is-saved' : ''}"
               data-wishlist-toggle="${Seedistry.escapeHtml(p.id)}"
               aria-label="${isSaved ? 'Remove ' + Seedistry.escapeHtml(p.name) + ' from wishlist' : 'Save ' + Seedistry.escapeHtml(p.name) + ' to wishlist'}"
@@ -124,7 +131,10 @@
             </button>
           </div>
           <div class="product-card-body">
-            <div class="product-card-cat ${catMeta.cls}"><span aria-hidden="true">${catMeta.icon}</span> ${Seedistry.escapeHtml(p.category)}</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
+              <div class="product-card-cat ${catMeta.cls}"><span aria-hidden="true">${catMeta.icon}</span> ${Seedistry.escapeHtml(p.category)}</div>
+              ${ratingStats && ratingStats.count > 0 ? ('<span class="card-rating-chip" aria-label="Rated ' + ratingStats.average + ' out of 5">★ ' + Number(ratingStats.average).toFixed(1) + '</span>') : ''}
+            </div>
             <h3 class="product-card-title">
               <a href="${productUrl}">${Seedistry.escapeHtml(p.name)}</a>
             </h3>
@@ -138,7 +148,9 @@
             </div>
             <div class="product-card-footer">
               <div class="product-card-price-row">
-                <span class="product-card-price">${priceLabel}</span>
+                <span class="product-card-price">
+                  ${isSale ? ('<del class="price-regular">' + Seedistry.formatPKR(regularBase) + '</del> ') : ''}${priceLabel}
+                </span>
                 <span class="product-card-pack-label">${hasMultiple ? opts.length + ' Pack Sizes' : (opts[0] ? opts[0].label : '')}</span>
               </div>
               <div class="product-card-actions">

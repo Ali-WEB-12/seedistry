@@ -115,6 +115,10 @@
             <span>Packets Subtotal</span>
             <strong>${Seedistry.formatPKR(details.subtotalPKR)}</strong>
           </div>
+          ${details.discountPKR > 0 ? `<div class="summary-line" style="color: var(--color-leaf-dark);">
+            <span>Discount (${Seedistry.escapeHtml(details.couponCode)})</span>
+            <strong>−${Seedistry.formatPKR(details.discountPKR)}</strong>
+          </div>` : ''}
           <div class="summary-line">
             <span>Islamabad Delivery</span>
             <strong>${Seedistry.escapeHtml(details.shippingStatus)}</strong>

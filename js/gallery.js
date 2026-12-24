@@ -111,6 +111,12 @@
       ? 'assets/images/packaging/pack-flower-seeds.jpg'
       : 'assets/images/packaging/pack-vegetable-seeds.jpg';
 
+    const sowGuidePhotoUrl = (product.category === 'Fruit Seeds' || product.category === 'Flower Seeds' || /tomato|chili|brinjal|tray|transplant/i.test((product.name || '') + ' ' + (product.sowingMethod || '')))
+      ? 'assets/images/guides/seed-starting-trays.webp'
+      : ((product.category === 'Herbs & Ornamental-Plant Seeds' || (product.growingSpaces || []).join(' ').indexOf('Balcony') !== -1)
+        ? 'assets/images/guides/balcony-pot-depth.webp'
+        : 'assets/images/guides/direct-sowing-beds.webp');
+
     const galleryItems = [
       {
         kind: 'photo',
@@ -132,6 +138,20 @@
         url: pouchPhotoUrl,
         alt: 'Seedistry matte emerald moisture-barrier foil pouch beside terracotta bowl of seeds',
         caption: 'Zip-seal foil packaging built for Islamabad monsoon humidity'
+      },
+      {
+        kind: 'photo',
+        type: 'Sowing Guide',
+        url: sowGuidePhotoUrl,
+        alt: product.name + ' recommended sowing depth and tray/pot infographic',
+        caption: 'Step-by-step sowing depth & germination setup for Islamabad'
+      },
+      {
+        kind: 'photo',
+        type: 'Storage & Care',
+        url: 'assets/images/guides/seed-storage-islamabad.webp',
+        alt: 'Seedistry monsoon seed storage and preservation guide for Islamabad',
+        caption: 'Monsoon-safe storage guide to keep leftover seeds viable'
       }
     ];
 
@@ -201,6 +221,15 @@
       const displayPrice = selVar
         ? Seedistry.formatPKR(selVar.price)
         : ('From ' + Seedistry.formatPKR(product.price) + ' (Select packet size below)');
+      const activeRegPrice = selVar
+        ? Number(selVar.regularPrice || 0)
+        : Number(product.regularPrice || 0);
+      const activeSalePrice = selVar ? Number(selVar.price) : Number(product.price);
+      const showSale = Boolean(activeRegPrice > activeSalePrice);
+      const savePct = showSale ? Math.round(((activeRegPrice - activeSalePrice) / activeRegPrice) * 100) : 0;
+      const totalStock = (product.packOptions || []).reduce(function (s, o) { return s + (Number(o.stock) || 0); }, 0);
+      const activeSku = selVar ? selVar.sku : product.sku;
+      const tagsList = Array.isArray(product.tags) ? product.tags : [];
 
       const thumbsHtml = galleryItems.map(function (im, idx) {
         const thumbVisual = im.kind === 'packet'
@@ -227,11 +256,15 @@
 
       const variantsHtml = product.packOptions.map(function (opt) {
         const isSel = opt.id === selectedVariantId;
+        const optReg = Number(opt.regularPrice || 0);
+        const optOnSale = optReg > Number(opt.price);
         return `
           <button type="button" class="variant-option-btn ${isSel ? 'is-selected' : ''}" data-select-vid="${Seedistry.escapeHtml(opt.id)}"
             aria-pressed="${isSel ? 'true' : 'false'}">
             <div style="font-weight: 700; color: var(--color-forest);">${Seedistry.escapeHtml(opt.label)}</div>
-            <div style="font-size: var(--text-md); font-weight: 700; color: var(--color-terracotta-dark);">${Seedistry.formatPKR(opt.price)}</div>
+            <div style="font-size: var(--text-md); font-weight: 700; color: var(--color-terracotta-dark);">
+              ${optOnSale ? ('<del class="price-regular">' + Seedistry.formatPKR(optReg) + '</del> ') : ''}${Seedistry.formatPKR(opt.price)}
+            </div>
             <div style="font-size: var(--text-xs); color: var(--color-text-muted);">
               Quantity: ${opt.quantity} ${Seedistry.escapeHtml(opt.unit)} • In Stock: ${opt.stock}
             </div>
@@ -266,10 +299,18 @@
             <p style="font-size: var(--text-md); color: var(--color-text-muted); margin-bottom: var(--space-2);">
               <em>${Seedistry.escapeHtml(product.botanicalName)}</em> • <strong class="urdu-text">${Seedistry.escapeHtml(product.urduName)}</strong>
             </p>
-            <div id="pdp-rating-summary" style="font-size: var(--text-sm); margin-bottom: var(--space-3);"></div>
+            <div class="pdp-meta-strip">
+              <div id="pdp-rating-summary" style="font-size: var(--text-sm);"></div>
+              <span>•</span>
+              <span>SKU: <strong>${Seedistry.escapeHtml(activeSku)}</strong></span>
+              <span>•</span>
+              <span style="color: var(--color-leaf-dark); font-weight: 700;">${totalStock > 0 ? ('✓ In Stock (' + totalStock + ')') : 'Out of Stock'}</span>
+            </div>
 
-            <div style="font-family: var(--font-heading); font-size: var(--text-xl); font-weight: 700; color: var(--color-forest); margin-bottom: var(--space-3);" id="pdp-price-display">
-              ${displayPrice}
+            <div class="pdp-price-sale-row" style="font-family: var(--font-heading); font-size: var(--text-xl); font-weight: 700; color: var(--color-forest); margin-bottom: var(--space-3);" id="pdp-price-display">
+              ${showSale ? ('<del class="price-regular" style="font-size: var(--text-md);">' + Seedistry.formatPKR(activeRegPrice) + '</del>') : ''}
+              <span>${displayPrice}</span>
+              ${showSale ? ('<span class="pdp-save-pill">SAVE ' + savePct + '%</span>') : ''}
             </div>
 
             <p style="font-size: var(--text-sm); background: var(--color-bg-stone); padding: var(--space-3); border-radius: var(--radius-md);">
@@ -296,6 +337,7 @@
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right: 4px;"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
                 <span>Add to Cart</span>
               </button>
+              <button type="button" class="btn btn-terracotta" id="pdp-buy-now-btn">Buy Now</button>
               <button type="button" class="btn btn-secondary ${isWishlisted ? 'btn-wishlist-active' : ''}" id="pdp-wishlist-btn" aria-pressed="${isWishlisted ? 'true' : 'false'}">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="${isWishlisted ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right: 4px;"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
                 <span>${isWishlisted ? 'Saved' : 'Save'}</span>
@@ -333,8 +375,22 @@
               `;
             })()}
 
+            ${tagsList.length > 0 ? `
+            <div class="pdp-tags-row" aria-label="Product tags">
+              <strong style="color: var(--color-forest);">Tags:</strong>
+              ${tagsList.map(function (t) { return '<span class="pdp-tag-pill">' + Seedistry.escapeHtml(t) + '</span>'; }).join('')}
+            </div>` : ''}
+
+            <!-- Quick Section Tabs Strip -->
+            <nav class="pdp-tabs-bar" aria-label="Product details sections">
+              <button type="button" class="pdp-tab-btn is-active" data-pdp-jump="specs">Specifications</button>
+              <button type="button" class="pdp-tab-btn" data-pdp-jump="desc">Description</button>
+              <button type="button" class="pdp-tab-btn" data-pdp-jump="care">Care &amp; Videos</button>
+              <a href="#pdp-reviews-mount" class="pdp-tab-btn">Reviews</a>
+            </nav>
+
             <!-- Priority Spec Table -->
-            <table class="spec-table" aria-label="Seed specifications summary" style="margin-bottom: var(--space-5);">
+            <table class="spec-table" id="pdp-specs-table" aria-label="Seed specifications summary" style="margin-bottom: var(--space-5);">
               <tbody>
                 <tr>
                   <th>Botanical Name</th>
@@ -551,6 +607,39 @@
         }
         if (errEl) errEl.classList.remove('is-visible');
         Seedistry.cart.addItem(product.id, selectedVariantId, currentQty);
+      });
+
+      /* Buy Now — auto-picks first variant if none selected and jumps straight to Checkout */
+      const buyNowBtn = document.getElementById('pdp-buy-now-btn');
+      if (buyNowBtn) {
+        buyNowBtn.addEventListener('click', function () {
+          const chosenId = selectedVariantId || (product.packOptions[0] && product.packOptions[0].id);
+          if (!chosenId) return;
+          Seedistry.cart.addItem(product.id, chosenId, currentQty);
+          window.location.href = 'checkout.html';
+        });
+      }
+
+      /* Quick Section Tabs Strip */
+      pdpMount.querySelectorAll('[data-pdp-jump]').forEach(function (tabBtn) {
+        tabBtn.addEventListener('click', function () {
+          const target = tabBtn.getAttribute('data-pdp-jump');
+          pdpMount.querySelectorAll('.pdp-tab-btn').forEach(function (b) { b.classList.remove('is-active'); });
+          tabBtn.classList.add('is-active');
+          if (target === 'specs') {
+            const el = document.getElementById('pdp-specs-table');
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          } else {
+            const triggers = pdpMount.querySelectorAll('.accordion-trigger');
+            const idx = target === 'desc' ? 0 : 1;
+            const trig = triggers[idx];
+            if (trig) {
+              trig.setAttribute('aria-expanded', 'true');
+              if (trig.nextElementSibling) trig.nextElementSibling.removeAttribute('hidden');
+              trig.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          }
+        });
       });
 
       /* Wishlist toggle */

@@ -50,7 +50,7 @@
       }
     },
     clearDemoState: function () {
-      const keys = ['seedistry_cart_v1', 'seedistry_wishlist_v1', 'seedistry_guides_v1', 'seedistry_ui_prefs_v1', 'seedistry_shipping_test_v1', 'seedistry_reviews_v1'];
+      const keys = ['seedistry_cart_v1', 'seedistry_coupon_v1', 'seedistry_wishlist_v1', 'seedistry_guides_v1', 'seedistry_ui_prefs_v1', 'seedistry_shipping_test_v1', 'seedistry_reviews_v1'];
       keys.forEach(function (k) {
         delete memoryStore[k];
         try { window.localStorage.removeItem(k); } catch (e) {}

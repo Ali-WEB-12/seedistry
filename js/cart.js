@@ -5,8 +5,15 @@
 (function () {
   window.Seedistry = window.Seedistry || {};
   const STORAGE_KEY = 'seedistry_cart_v1';
+  const COUPON_KEY = 'seedistry_coupon_v1';
   const FREE_SHIPPING_THRESHOLD_PKR = 1500;
   const STANDARD_SHIPPING_PKR = 200;
+
+  const COUPONS = {
+    'WELCOME10': { code: 'WELCOME10', pct: 10, minSubtotalPKR: 0, label: '10% Welcome Discount' },
+    'SEEDFM10': { code: 'SEEDFM10', pct: 10, minSubtotalPKR: 0, label: '10% Seedistry × FloraMesh Partner Discount' },
+    'SPRING15': { code: 'SPRING15', pct: 15, minSubtotalPKR: 1000, label: '15% Spring Sale (Orders ≥ PKR 1,000)' }
+  };
 
   function getProductsMap() {
     const map = {};
@@ -91,6 +98,31 @@
 
     clear: function () {
       this.saveItems([]);
+      this.removeCoupon();
+    },
+
+    getAppliedCoupon: function () {
+      const code = Seedistry.storage.get(COUPON_KEY, '');
+      return (code && COUPONS[code]) ? COUPONS[code] : null;
+    },
+
+    applyCoupon: function (rawCode) {
+      const clean = String(rawCode || '').trim().toUpperCase();
+      if (!clean) return { ok: false, message: 'Please enter a coupon code (e.g., WELCOME10).' };
+      const spec = COUPONS[clean];
+      if (!spec) {
+        return { ok: false, message: 'Invalid coupon code "' + clean + '". Try WELCOME10, SEEDFM10, or SPRING15.' };
+      }
+      const cartData = this.getDetailedCart();
+      if (spec.minSubtotalPKR && cartData.subtotalPKR < spec.minSubtotalPKR) {
+        return { ok: false, message: spec.code + ' requires a subtotal of at least ' + Seedistry.formatPKR(spec.minSubtotalPKR) + '.' };
+      }
+      Seedistry.storage.set(COUPON_KEY, spec.code);
+      return { ok: true, message: spec.code + ' applied: ' + spec.label + '!' };
+    },
+
+    removeCoupon: function () {
+      Seedistry.storage.set(COUPON_KEY, '');
     },
 
     /* Calculate totals using integer minor units (paisas: PKR * 100) */
@@ -123,15 +155,25 @@
       });
 
       const thresholdMinor = FREE_SHIPPING_THRESHOLD_PKR * 100;
+      const appliedCoupon = this.getAppliedCoupon();
+      let activeCoupon = null;
+      let discountMinor = 0;
+      if (appliedCoupon && lines.length > 0 && (subtotalMinor / 100) >= (appliedCoupon.minSubtotalPKR || 0)) {
+        activeCoupon = appliedCoupon;
+        discountMinor = Math.round(subtotalMinor * (appliedCoupon.pct / 100));
+      }
       const qualifiesForFreeShipping = lines.length > 0 && subtotalMinor >= thresholdMinor;
       const shippingMinor = (lines.length > 0 && !qualifiesForFreeShipping) ? STANDARD_SHIPPING_PKR * 100 : 0;
-      const grandTotalMinor = subtotalMinor + shippingMinor;
+      const grandTotalMinor = Math.max(0, subtotalMinor - discountMinor) + shippingMinor;
       const remainingForFreePKR = qualifiesForFreeShipping ? 0 : Math.max(0, (thresholdMinor - subtotalMinor) / 100);
 
       return {
         lines: lines,
         totalUnits: totalUnits,
         subtotalPKR: subtotalMinor / 100,
+        couponCode: activeCoupon ? activeCoupon.code : '',
+        couponLabel: activeCoupon ? activeCoupon.label : '',
+        discountPKR: discountMinor / 100,
         qualifiesForFreeShipping: qualifiesForFreeShipping,
         remainingForFreePKR: remainingForFreePKR,
         shippingStatus: lines.length === 0
@@ -219,6 +261,21 @@
                 <span>Packets Subtotal (${cartData.totalUnits})</span>
                 <strong>${Seedistry.formatPKR(cartData.subtotalPKR)}</strong>
               </div>
+              <div class="coupon-box">
+                <label for="cart-coupon-input" class="coupon-label">Coupon Code</label>
+                <div class="coupon-input-row">
+                  <input type="text" id="cart-coupon-input" class="form-control" placeholder="WELCOME10 / SEEDFM10" value="${Seedistry.escapeHtml(cartData.couponCode || '')}" autocomplete="off">
+                  <button type="button" class="btn btn-sm btn-primary" id="cart-apply-coupon-btn">Apply</button>
+                </div>
+                <div id="cart-coupon-feedback" class="coupon-feedback" aria-live="polite">
+                  ${cartData.couponCode ? ('<span class="coupon-ok">✓ ' + Seedistry.escapeHtml(cartData.couponLabel) + ' applied (−' + Seedistry.formatPKR(cartData.discountPKR) + ')</span> <button type="button" class="coupon-remove-btn" id="cart-remove-coupon-btn">Remove</button>') : '<span class="coupon-hint">Try: <code>WELCOME10</code>, <code>SEEDFM10</code>, or <code>SPRING15</code></span>'}
+                </div>
+              </div>
+              ${cartData.discountPKR > 0 ? `
+              <div class="summary-line" style="color: var(--color-leaf-dark);">
+                <span>Discount (${Seedistry.escapeHtml(cartData.couponCode)})</span>
+                <strong>−${Seedistry.formatPKR(cartData.discountPKR)}</strong>
+              </div>` : ''}
               <div class="summary-line">
                 <span>Islamabad Delivery</span>
                 <strong>${Seedistry.escapeHtml(cartData.shippingStatus)}</strong>
@@ -261,6 +318,36 @@
           });
         }
 
+        const applyCouponBtn = document.getElementById('cart-apply-coupon-btn');
+        const couponInput = document.getElementById('cart-coupon-input');
+        const couponFeedback = document.getElementById('cart-coupon-feedback');
+        if (applyCouponBtn && couponInput) {
+          applyCouponBtn.addEventListener('click', function () {
+            const res = cartApi.applyCoupon(couponInput.value);
+            if (res.ok) {
+              Seedistry.showToast(res.message);
+              draw();
+            } else if (couponFeedback) {
+              couponFeedback.innerHTML = '<span class="coupon-err">' + Seedistry.escapeHtml(res.message) + '</span>';
+            }
+          });
+          couponInput.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+              e.preventDefault();
+              applyCouponBtn.click();
+            }
+          });
+        }
+
+        const removeCouponBtn = document.getElementById('cart-remove-coupon-btn');
+        if (removeCouponBtn) {
+          removeCouponBtn.addEventListener('click', function () {
+            cartApi.removeCoupon();
+            Seedistry.showToast('Coupon removed from cart.');
+            draw();
+          });
+        }
+
         const waCartBtn = document.getElementById('cart-whatsapp-order-btn');
         if (waCartBtn) {
           waCartBtn.addEventListener('click', function () {
@@ -273,6 +360,7 @@
               linesText,
               '',
               'Packets Subtotal: ' + Seedistry.formatPKR(cartData.subtotalPKR),
+              (cartData.discountPKR > 0 ? ('Discount (' + cartData.couponCode + '): -' + Seedistry.formatPKR(cartData.discountPKR)) : ''),
               'Delivery: ' + cartData.shippingStatus,
               'Order Total: ' + Seedistry.formatPKR(cartData.grandTotalPKR),
               '',

@@ -21,6 +21,9 @@
       spaces: [],
       packFormat: [], // 'count' (Seed Count) or 'weight' (Gram/Kg Weight) — never mixed into one slider
       maxPrice: 1000,
+      inStock: true,
+      onSale: false,
+      minRating: 0,
       sortBy: 'featured'
     };
 
@@ -48,6 +51,12 @@
       const parsedP = parseInt(params.get('maxPrice'), 10);
       if (!isNaN(parsedP)) state.maxPrice = parsedP;
     }
+    if (params.get('inStock') === '0') state.inStock = false;
+    if (params.get('onSale') === '1') state.onSale = true;
+    if (params.get('minRating')) {
+      const parsedR = parseFloat(params.get('minRating'));
+      if (!isNaN(parsedR)) state.minRating = parsedR;
+    }
     if (params.get('sort')) state.sortBy = params.get('sort');
 
     function syncUrlFromState() {
@@ -60,6 +69,9 @@
         u.searchParams.delete('space');
         u.searchParams.delete('packFormat');
         u.searchParams.delete('maxPrice');
+        u.searchParams.delete('inStock');
+        u.searchParams.delete('onSale');
+        u.searchParams.delete('minRating');
         u.searchParams.delete('sort');
 
         if (state.q) u.searchParams.set('q', state.q);
@@ -68,6 +80,9 @@
         state.spaces.forEach(function (sp) { u.searchParams.append('space', sp); });
         state.packFormat.forEach(function (pf) { u.searchParams.append('packFormat', pf); });
         if (state.maxPrice < 1000) u.searchParams.set('maxPrice', String(state.maxPrice));
+        if (!state.inStock) u.searchParams.set('inStock', '0');
+        if (state.onSale) u.searchParams.set('onSale', '1');
+        if (state.minRating > 0) u.searchParams.set('minRating', String(state.minRating));
         if (state.sortBy && state.sortBy !== 'featured') u.searchParams.set('sort', state.sortBy);
 
         const newSearch = u.searchParams.toString();
@@ -100,6 +115,13 @@
       const priceVal = document.getElementById('shop-price-display');
       if (priceInput) priceInput.value = state.maxPrice;
       if (priceVal) priceVal.textContent = Seedistry.formatPKR(state.maxPrice);
+      document.querySelectorAll('[data-filter-group="availability"]').forEach(function (cb) {
+        if (cb.value === 'inStock') cb.checked = state.inStock;
+        if (cb.value === 'onSale') cb.checked = state.onSale;
+      });
+      document.querySelectorAll('[data-filter-group="minRating"]').forEach(function (rb) {
+        rb.checked = parseFloat(rb.value) === state.minRating;
+      });
       const sortSel = document.getElementById('shop-sort-select');
       if (sortSel) sortSel.value = state.sortBy;
     }
@@ -140,6 +162,25 @@
         return p.price <= state.maxPrice;
       });
 
+      if (state.inStock) {
+        list = list.filter(function (p) {
+          return (p.packOptions || []).some(function (o) { return (o.stock || 0) > 0; });
+        });
+      }
+
+      if (state.onSale) {
+        list = list.filter(function (p) {
+          return Boolean(p.onSale);
+        });
+      }
+
+      if (state.minRating > 0 && Seedistry.reviews && Seedistry.reviews.getProductStats) {
+        list = list.filter(function (p) {
+          const st = Seedistry.reviews.getProductStats(p.id);
+          return st && Number(st.average) >= state.minRating;
+        });
+      }
+
       /* Stable sorting */
       list = list.slice().sort(function (a, b) {
         if (state.sortBy === 'price-asc') return a.price - b.price || a.name.localeCompare(b.name);
@@ -169,6 +210,12 @@
       if (state.maxPrice < 1000) {
         pills.push({ type: 'price', val: state.maxPrice, label: 'Max Base Price: ' + Seedistry.formatPKR(state.maxPrice) });
       }
+      if (state.onSale) {
+        pills.push({ type: 'onSale', val: '1', label: 'On Sale' });
+      }
+      if (state.minRating > 0) {
+        pills.push({ type: 'minRating', val: String(state.minRating), label: 'Rating: ' + state.minRating + '★ & up' });
+      }
 
       const totalCatalog = (Seedistry.PRODUCTS || []).length;
       if (pills.length === 0) {
@@ -196,6 +243,8 @@
           if (t === 'space') state.spaces = state.spaces.filter(function (x) { return x !== v; });
           if (t === 'packFormat') state.packFormat = state.packFormat.filter(function (x) { return x !== v; });
           if (t === 'price') state.maxPrice = 1000;
+          if (t === 'onSale') state.onSale = false;
+          if (t === 'minRating') state.minRating = 0;
           syncCheckboxesFromState();
           updateView();
         });
@@ -214,6 +263,9 @@
       state.spaces = [];
       state.packFormat = [];
       state.maxPrice = 1000;
+      state.inStock = true;
+      state.onSale = false;
+      state.minRating = 0;
       state.sortBy = 'featured';
       visibleLimit = PAGE_SIZE;
       if (searchInput) searchInput.value = '';
@@ -277,6 +329,13 @@
         if (grp === 'season') state.seasons = checkedVals;
         if (grp === 'space') state.spaces = checkedVals;
         if (grp === 'packFormat') state.packFormat = checkedVals;
+        if (grp === 'availability') {
+          state.inStock = checkedVals.indexOf('inStock') !== -1;
+          state.onSale = checkedVals.indexOf('onSale') !== -1;
+        }
+        if (grp === 'minRating') {
+          state.minRating = parseFloat(cb.value) || 0;
+        }
         visibleLimit = PAGE_SIZE;
         updateView();
       });

@@ -99,6 +99,23 @@
               </label>
               <input type="range" id="shop-price-range" min="100" max="1000" step="20" value="1000" style="width: 100%;">
             </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Availability</div>
+              <ul class="filter-checkbox-list">
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="availability" value="inStock" checked> In Stock</label></li>
+                <li><label class="filter-checkbox-label"><input type="checkbox" data-filter-group="availability" value="onSale"> On Sale (Up to 25% Off)</label></li>
+              </ul>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Customer Rating</div>
+              <ul class="filter-checkbox-list">
+                <li><label class="filter-checkbox-label"><input type="radio" name="minRating" data-filter-group="minRating" value="0" checked> All Ratings</label></li>
+                <li><label class="filter-checkbox-label"><input type="radio" name="minRating" data-filter-group="minRating" value="4"> <span style="color:#D97706;">★★★★</span>☆ &amp; up</label></li>
+                <li><label class="filter-checkbox-label"><input type="radio" name="minRating" data-filter-group="minRating" value="4.5"> <span style="color:#D97706;">★★★★★</span> 4.5 &amp; up</label></li>
+              </ul>
+            </div>
           </aside>
 
           <!-- Main Catalogue Column -->
@@ -150,6 +167,7 @@
   <script defer src="js/wishlist.js"></script>
   <script defer src="js/product-ui.js"></script>
   <script defer src="js/search.js"></script>
+  <script defer src="js/reviews.js"></script>
   <script defer src="js/filters.js"></script>
   <script defer src="js/main.js"></script>
 </body>
